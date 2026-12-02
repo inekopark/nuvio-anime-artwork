@@ -86,6 +86,11 @@
       "name": "Transformers — Animated Movies"
     },
     {
+      "type": "series",
+      "id": "transformers__series",
+      "name": "Transformers — Series"
+    },
+    {
       "type": "movie",
       "id": "saw__movies",
       "name": "Saw — Movies"
