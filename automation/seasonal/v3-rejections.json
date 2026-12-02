@@ -1,0 +1,26 @@
+{
+  "global": {
+    "urls": [
+      "https://assets.fanart.tv/fanart/altered-carbon-5a7446a30d1e7.jpg",
+      "https://assets.fanart.tv/fanart/bodies-2023-65073df5ae38b.jpg"
+    ],
+    "hashes": [
+      "98c00ac082c062c062c0b8d084c184c986c28cd21ec268c098c090c094c36040",
+      "ce38389c189f993d6e9d6cbd4c3ea19aeb9fe8e7d7ad19d36b526b5329d39993"
+    ]
+  },
+  "jobs": {
+    "anime-archive/2011": {
+      "urls": [
+        "https://image.tmdb.org/t/p/original/buSADMJdGIngbPFk9ddoP6RQYnI.jpg",
+        "https://assets.fanart.tv/fanart/tiger--bunny-62d487b93c233.png",
+        "https://assets.fanart.tv/fanart/uta-no-prince-sama-maji-love-1000-54abea5243f6d.jpg",
+        "https://assets.fanart.tv/fanart/uta-no-prince-sama-maji-love-1000-5c180a633079a.png"
+      ],
+      "hashes": [
+        "a161c14dc44fc6184698379a4b9a781f631f6b1832301466115a38b43ac61c30",
+        "2cc30cc70d8f8e4f8cc4cdf0cf28af0922211b25034d3b04c0227bb9288bada7"
+      ]
+    }
+  }
+}

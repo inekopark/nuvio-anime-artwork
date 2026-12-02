@@ -1,0 +1,98 @@
+{
+  "a-1-pictures": {
+    "group": "anime-discover",
+    "id": "56"
+  },
+  "bones": {
+    "group": "anime-discover",
+    "id": "4"
+  },
+  "cloverworks": {
+    "group": "anime-discover",
+    "id": "1835"
+  },
+  "comix-wave-films": {
+    "group": "anime-discover",
+    "id": "291"
+  },
+  "kyoto-animation": {
+    "group": "anime-discover",
+    "id": "2"
+  },
+  "madhouse": {
+    "group": "anime-discover",
+    "id": "11"
+  },
+  "mappa": {
+    "group": "anime-discover",
+    "id": "569"
+  },
+  "pa-works": {
+    "group": "anime-discover",
+    "id": "132"
+  },
+  "production-ig": {
+    "group": "anime-discover",
+    "id": "10"
+  },
+  "shaft": {
+    "group": "anime-discover",
+    "id": "44"
+  },
+  "sunrise": {
+    "group": "anime-discover",
+    "id": "14"
+  },
+  "trigger": {
+    "group": "anime-discover",
+    "id": "803"
+  },
+  "ufotable": {
+    "group": "anime-discover",
+    "id": "43"
+  },
+  "white-fox": {
+    "group": "anime-discover",
+    "id": "314"
+  },
+  "wit-studio": {
+    "group": "anime-discover",
+    "id": "858"
+  },
+  "a24": {
+    "group": "studios",
+    "id": "41077"
+  },
+  "legendary": {
+    "group": "studios",
+    "id": "923"
+  },
+  "neon": {
+    "group": "studios",
+    "id": "90733"
+  },
+  "paramount": {
+    "group": "studios",
+    "id": "4"
+  },
+  "searchlight": {
+    "group": "studios",
+    "id": "43"
+  },
+  "sony-pictures": {
+    "group": "studios",
+    "id": "34"
+  },
+  "disney": {
+    "group": "studios",
+    "id": "2"
+  },
+  "universal": {
+    "group": "studios",
+    "id": "33"
+  },
+  "warner-bros": {
+    "group": "studios",
+    "id": "174"
+  }
+}
