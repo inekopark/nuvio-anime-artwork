@@ -1,0 +1,14 @@
+{
+  "id": "com.inekopark.nuvio.franchises.pilot",
+  "version": "0.1.0",
+  "name": "Nuvio Franchise Catalog (Pilot)",
+  "description": "Pilot for ranked movie and separately typed series catalogs; metadata supplied by AIOMetadata.",
+  "resources": ["catalog"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tmdb:"],
+  "catalogs": [
+    {"type": "movie", "id": "monsterverse_movies", "name": "MonsterVerse — Movies"},
+    {"type": "series", "id": "monsterverse_series", "name": "MonsterVerse — Series"},
+    {"type": "movie", "id": "saw_movies", "name": "Saw — Movies"}
+  ]
+}
