@@ -1,0 +1,169 @@
+{
+  "id": "com.inekopark.nuvio.franchises",
+  "version": "1.0.0",
+  "name": "Nuvio Franchise Catalog",
+  "description": "Exact ranked franchise rows, for use with AIOMetadata. Metadata supplied by AIOMetadata.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tmdb:",
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "dc_universe__dcu_movies",
+      "name": "DC Universe — DCU — Movies"
+    },
+    {
+      "type": "series",
+      "id": "dc_universe__series",
+      "name": "DC Universe — Series"
+    },
+    {
+      "type": "movie",
+      "id": "star_wars__movies",
+      "name": "Star Wars — Movies"
+    },
+    {
+      "type": "series",
+      "id": "star_wars__series",
+      "name": "Star Wars — Series"
+    },
+    {
+      "type": "movie",
+      "id": "wizarding_world__movies",
+      "name": "Wizarding World — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "star_trek__prime_timeline_movies",
+      "name": "Star Trek — Prime Timeline — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "monsterverse__movies",
+      "name": "MonsterVerse — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "alien_predator__predator_movies",
+      "name": "Alien & Predator — Predator — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "x_men__movies",
+      "name": "X-Men — Movies"
+    },
+    {
+      "type": "series",
+      "id": "x_men__series",
+      "name": "X-Men — Series"
+    },
+    {
+      "type": "series",
+      "id": "mission_impossible__series",
+      "name": "Mission: Impossible — Series"
+    },
+    {
+      "type": "movie",
+      "id": "fast_furious__movies",
+      "name": "Fast & Furious — Movies"
+    },
+    {
+      "type": "series",
+      "id": "fast_furious__series",
+      "name": "Fast & Furious — Series"
+    },
+    {
+      "type": "movie",
+      "id": "transformers__animated_movies",
+      "name": "Transformers — Animated Movies"
+    },
+    {
+      "type": "movie",
+      "id": "saw__movies",
+      "name": "Saw — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "john_wick__movies",
+      "name": "John Wick — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "planet_of_the_apes__standalone_movie",
+      "name": "Planet of the Apes — Standalone Movie"
+    },
+    {
+      "type": "series",
+      "id": "planet_of_the_apes__series",
+      "name": "Planet of the Apes — Series"
+    },
+    {
+      "type": "movie",
+      "id": "indiana_jones__movies",
+      "name": "Indiana Jones — Movies"
+    },
+    {
+      "type": "series",
+      "id": "men_in_black__series",
+      "name": "Men in Black — Series"
+    },
+    {
+      "type": "movie",
+      "id": "insidious__movies",
+      "name": "Insidious — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "resident_evil__reboot_movies",
+      "name": "Resident Evil — Reboot — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "resident_evil__animated_movies",
+      "name": "Resident Evil — Animated Movies"
+    },
+    {
+      "type": "series",
+      "id": "resident_evil__series",
+      "name": "Resident Evil — Series"
+    },
+    {
+      "type": "movie",
+      "id": "the_purge__movies",
+      "name": "The Purge — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "paranormal_activity__movies",
+      "name": "Paranormal Activity — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "shrek__movies",
+      "name": "Shrek — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "despicable_me_minions__movies",
+      "name": "Despicable Me / Minions — Movies"
+    },
+    {
+      "type": "series",
+      "id": "how_to_train_your_dragon__series",
+      "name": "How to Train Your Dragon — Series"
+    },
+    {
+      "type": "series",
+      "id": "narnia__series",
+      "name": "Narnia — Series"
+    }
+  ]
+}
