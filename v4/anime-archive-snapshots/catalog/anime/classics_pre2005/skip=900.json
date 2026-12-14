@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:2204",
+      "id": "mal:1276",
       "type": "series",
-      "name": "Sakon The Ventriloquist",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/16022l.jpg",
+      "name": "Ys",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/23207l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1989"
     },
     {
-      "id": "mal:1670",
-      "type": "movie",
-      "name": "Beyblade the Movie: Decisive Battle! Takao VS Daichi",
-      "poster": "https://cdn.myanimelist.net/images/anime/1986/97773l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:3488",
-      "type": "movie",
-      "name": "The Tale of Genji",
-      "poster": "https://cdn.myanimelist.net/images/anime/1522/145272l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1987"
-    },
-    {
-      "id": "mal:6560",
+      "id": "mal:1775",
       "type": "series",
-      "name": "Popee the Clown",
-      "poster": "https://cdn.myanimelist.net/images/anime/1152/154258l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:1376",
-      "type": "series",
-      "name": "Ojamajo Doremi Na-i-sho",
-      "poster": "https://cdn.myanimelist.net/images/anime/1986/99238l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1658",
-      "type": "series",
-      "name": "Puppet Princess",
-      "poster": "https://cdn.myanimelist.net/images/anime/1772/112908l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:1542",
-      "type": "series",
-      "name": "Brain Powerd",
-      "poster": "https://cdn.myanimelist.net/images/anime/1749/91562l.jpg",
+      "name": "Dimension Movement of Nazca",
+      "poster": "https://cdn.myanimelist.net/images/anime/1244/150827l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1998"
     },
     {
-      "id": "mal:1494",
-      "type": "movie",
-      "name": "Darkside Blues",
-      "poster": "https://cdn.myanimelist.net/images/anime/1582/95393l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:555",
+      "id": "mal:2217",
       "type": "series",
-      "name": "Steel Angel Kurumi 2",
-      "poster": "https://cdn.myanimelist.net/images/anime/1019/151452l.jpg",
+      "name": "Hand Maid May: Akiramemasen",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/34485l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:1289",
+      "id": "mal:2557",
       "type": "series",
-      "name": "Mobile Police Patlabor: The New Files",
-      "poster": "https://cdn.myanimelist.net/images/anime/1602/134832l.jpg",
+      "name": "The Trapp Family Story",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/17856l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:5462",
+      "type": "series",
+      "name": "Gunbuster! Science Lesson",
+      "poster": "https://cdn.myanimelist.net/images/anime/1889/143250l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:1502",
+      "type": "series",
+      "name": "Magical Project S",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/19979l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1124",
+      "type": "series",
+      "name": "Crest of the Stars: Birth",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/61103l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:533",
+      "type": "series",
+      "name": "Teacher's Time",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/65565l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:932",
+      "type": "series",
+      "name": "Ichigeki Sacchuu!! Hoihoi-san",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/25256l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:4503",
+      "type": "series",
+      "name": "Super Dimension Cavalry Southern Cross",
+      "poster": "https://cdn.myanimelist.net/images/anime/1564/96451l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:1437",
+      "type": "series",
+      "name": "Lupin III: Tokyo Crisis",
+      "poster": "https://cdn.myanimelist.net/images/anime/1880/105808l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1438",
+      "type": "series",
+      "name": "Lupin III: Voyage to Danger",
+      "poster": "https://cdn.myanimelist.net/images/anime/1940/146707l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:912",
+      "type": "series",
+      "name": "Ninkuu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1933/98140l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:3469",
+      "type": "series",
+      "name": "Maria Watches Over Us: Printemps",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/5782l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1069",
+      "type": "series",
+      "name": "Voltes V",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/57603l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "mal:655",
+      "type": "series",
+      "name": "Galaxy Angel X",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/75307l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:4718",
+      "type": "series",
+      "name": "AIKa: Special Trial",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/82431l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:498",
+      "type": "series",
+      "name": "Great Planet Evil-Destroyer Dangaio",
+      "poster": "https://cdn.myanimelist.net/images/anime/1262/92742l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:1443",
+      "type": "series",
+      "name": "Sol Bianca",
+      "poster": "https://cdn.myanimelist.net/images/anime/1928/150179l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1990"
     },
     {
-      "id": "mal:115",
+      "id": "mal:4069",
       "type": "series",
-      "name": "El Hazard: The Alternative World",
-      "poster": "https://cdn.myanimelist.net/images/anime/1843/139490l.jpg",
+      "name": "Pucca: Funny Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/1443/138449l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:2261",
-      "type": "series",
-      "name": "Malice@Doll",
-      "poster": "https://cdn.myanimelist.net/images/anime/1277/106345l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:2497",
-      "type": "series",
-      "name": "New Cutey Honey",
-      "poster": "https://cdn.myanimelist.net/images/anime/1133/94174l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:2014",
-      "type": "series",
-      "name": "You're Under Arrest: Fast & Furious",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/21852l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:1419",
-      "type": "movie",
-      "name": "Lupin III: Farewell to Nostradamus",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/21668l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:1191",
-      "type": "series",
-      "name": "Saber Marionette J Again",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/61135l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:961",
-      "type": "series",
-      "name": "Virtua Fighter",
-      "poster": "https://cdn.myanimelist.net/images/anime/1234/110241l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:1432",
-      "type": "movie",
-      "name": "Lupin III: The Fuma Conspiracy",
-      "poster": "https://cdn.myanimelist.net/images/anime/1142/94365l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1987"
-    },
-    {
-      "id": "mal:278",
-      "type": "series",
-      "name": "Viewtiful Joe",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/278l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:4936",
-      "type": "series",
-      "name": "Ninja Hattori-kun",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/82502l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1981"
+      "releaseInfo": "2000"
     }
   ]
 }

@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:536",
-      "type": "movie",
-      "name": "Slayers: The Motion Picture",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/2644l.jpg",
+      "id": "mal:1108",
+      "type": "series",
+      "name": "Soul Hunter",
+      "poster": "https://cdn.myanimelist.net/images/anime/1004/94169l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1995"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:247",
+      "id": "mal:2514",
       "type": "series",
-      "name": "Haruka: Beyond the Stream of Time – A Tale of the Eight Guardians",
-      "poster": "https://cdn.myanimelist.net/images/anime/1733/153550l.jpg",
+      "name": "Detective Conan OVA 04: Conan and Kid and Crystal Mother",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/31141l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:17",
+      "id": "mal:1954",
       "type": "series",
-      "name": "Hungry Heart: Wild Striker",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/49655l.jpg",
+      "name": "Rayearth",
+      "poster": "https://cdn.myanimelist.net/images/anime/1824/97041l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:2004",
+      "type": "series",
+      "name": "Hanada Shounen-shi",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/87319l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:1019",
+      "id": "mal:1517",
       "type": "series",
-      "name": "Mirage of Blaze",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/22614l.jpg",
+      "name": "Silent Möbius",
+      "poster": "https://cdn.myanimelist.net/images/anime/1768/100631l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1998"
     },
     {
-      "id": "mal:1259",
-      "type": "movie",
-      "name": "Saint Seiya: The Heaven Chapter - Overture",
-      "poster": "https://cdn.myanimelist.net/images/anime/1373/156620l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1103",
+      "id": "mal:3266",
       "type": "series",
-      "name": "Marriage of God & Soul Godannar!!",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/75451l.jpg",
+      "name": "Ai Yori Aoshi: Enishi - Miyuki",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/10173l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:2235",
+      "id": "mal:2222",
       "type": "series",
-      "name": "Aquatic Language",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/76137l.jpg",
+      "name": "Dr. Slump: Arale-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/38381l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1981"
     },
     {
-      "id": "mal:212",
-      "type": "movie",
-      "name": "Project A-Ko",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/58391l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:2229",
+      "id": "mal:30825",
       "type": "series",
-      "name": "Dragon Quest: The Adventure of Dai",
-      "poster": "https://cdn.myanimelist.net/images/anime/1963/108416l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:1006",
-      "type": "movie",
-      "name": "Tenchi Muyo! In Love",
-      "poster": "https://cdn.myanimelist.net/images/anime/1319/160316l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:340",
-      "type": "series",
-      "name": "Time of Shura",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/56847l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:831",
-      "type": "series",
-      "name": "A Little Snow Fairy Sugar",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/17101l.jpg",
+      "name": "Ghost Stories: The Headless Horsemen!! Curse of Death",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/74184l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:162",
+      "id": "mal:2108",
       "type": "series",
-      "name": "Pita-Ten",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/25205l.jpg",
+      "name": "MegaMan NT Warrior: Axess",
+      "poster": "https://cdn.myanimelist.net/images/anime/1409/133686l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:645",
+      "id": "mal:445",
       "type": "series",
-      "name": "Hikaru no Go: Hokuto Hai e no Michi",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/78453l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1164",
-      "type": "series",
-      "name": "Rune Soldier",
-      "poster": "https://cdn.myanimelist.net/images/anime/1226/137581l.jpg",
+      "name": "Tales of Eternia",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/42089l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:5760",
+      "id": "mal:978",
       "type": "series",
-      "name": "Dororo",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/12061l.jpg",
+      "name": "Getter Robo: Armageddon",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/23767l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1969"
+      "releaseInfo": "1998"
     },
     {
-      "id": "mal:495",
+      "id": "mal:266",
       "type": "series",
-      "name": "Sorcerer Hunters",
-      "poster": "https://cdn.myanimelist.net/images/anime/1607/96463l.jpg",
+      "name": "Gunparade March: A New Song for the March",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/75520l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1995"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:1533",
+      "id": "mal:1917",
       "type": "series",
-      "name": "Wedding Peach",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/20446l.jpg",
+      "name": "Mobile Suit Gundam MS IGLOO: The Hidden One Year War",
+      "poster": "https://cdn.myanimelist.net/images/anime/1897/146713l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1995"
+      "releaseInfo": "2004"
     },
     {
-      "id": "mal:1384",
+      "id": "mal:1657",
       "type": "series",
-      "name": "Vampire Princess Miyu",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/78948l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "mal:2012",
-      "type": "series",
-      "name": "Hell Teacher Nube",
-      "poster": "https://cdn.myanimelist.net/images/anime/1068/99222l.jpg",
+      "name": "Garzey's Wing",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/5440l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:2512",
+      "type": "series",
+      "name": "Detective Conan OVA 02: 16 Suspects",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/71317l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:3907",
+      "type": "series",
+      "name": "Galaxy Warring State Chronicle Rai",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/30829l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:1082",
+      "type": "series",
+      "name": "Daphne in the Brilliant Blue",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/49131l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1146",
+      "type": "series",
+      "name": "Tenchi Muyo! Ryo-Ohki: The Night Before The Carnival",
+      "poster": "https://cdn.myanimelist.net/images/anime/1357/95308l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:55",
+      "type": "series",
+      "name": "Arc the Lad",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/49041l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:2298",
+      "type": "series",
+      "name": "Mobile Suit Gundam SEED: After-Phase Between the Stars",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/28296l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
     }
   ]
 }

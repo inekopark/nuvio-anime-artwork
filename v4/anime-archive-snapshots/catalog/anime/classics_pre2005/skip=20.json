@@ -1,78 +1,6 @@
 {
   "metas": [
     {
-      "id": "mal:249",
-      "type": "series",
-      "name": "InuYasha",
-      "poster": "https://cdn.myanimelist.net/images/anime/1589/95329l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:6",
-      "type": "series",
-      "name": "Trigun",
-      "poster": "https://cdn.myanimelist.net/images/anime/1130/120002l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:437",
-      "type": "movie",
-      "name": "Perfect Blue",
-      "poster": "https://cdn.myanimelist.net/images/anime/1254/134212l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:270",
-      "type": "series",
-      "name": "Hellsing",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/19956l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:33",
-      "type": "series",
-      "name": "Berserk",
-      "poster": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:578",
-      "type": "movie",
-      "name": "Grave of the Fireflies",
-      "poster": "https://cdn.myanimelist.net/images/anime/1485/141208l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "mal:392",
-      "type": "series",
-      "name": "Yu Yu Hakusho: Ghost Files",
-      "poster": "https://cdn.myanimelist.net/images/anime/1228/111372l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:43",
-      "type": "movie",
-      "name": "Ghost in the Shell",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/82594l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:263",
-      "type": "series",
-      "name": "Fighting Spirit",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/86334l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
       "id": "mal:527",
       "type": "series",
       "name": "Pokémon",
@@ -89,14 +17,6 @@
       "releaseInfo": "1996"
     },
     {
-      "id": "mal:512",
-      "type": "movie",
-      "name": "Kiki's Delivery Service",
-      "poster": "https://cdn.myanimelist.net/images/anime/1579/140483l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
       "id": "mal:136",
       "type": "series",
       "name": "Hunter x Hunter",
@@ -111,14 +31,6 @@
       "poster": "https://cdn.myanimelist.net/images/anime/4/75204l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:513",
-      "type": "movie",
-      "name": "Castle in the Sky",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/37799l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
     },
     {
       "id": "mal:71",
@@ -159,6 +71,94 @@
       "poster": "https://cdn.myanimelist.net/images/anime/7/10240l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:268",
+      "type": "series",
+      "name": "Golden Boy",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/62867l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:185",
+      "type": "series",
+      "name": "Initial D First Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/1384/127972l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:66",
+      "type": "series",
+      "name": "Azumanga Daioh: The Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1066/117358l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:481",
+      "type": "series",
+      "name": "Yu-Gi-Oh!",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/77055l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:467",
+      "type": "series",
+      "name": "Ghost in the Shell: Stand Alone Complex",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/50857l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:552",
+      "type": "series",
+      "name": "Digimon: Digital Monsters",
+      "poster": "https://cdn.myanimelist.net/images/anime/1471/99249l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:530",
+      "type": "series",
+      "name": "Sailor Moon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1440/92258l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:384",
+      "type": "series",
+      "name": "Gantz",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/5998l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:154",
+      "type": "series",
+      "name": "Shaman King",
+      "poster": "https://cdn.myanimelist.net/images/anime/1722/99235l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:57",
+      "type": "series",
+      "name": "Beck: Mongolian Chop Squad",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/11636l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:235",
+      "type": "series",
+      "name": "Case Closed",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/75199l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
     }
   ]
 }

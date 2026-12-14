@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:2259",
+      "id": "mal:4023",
       "type": "series",
-      "name": "Dr. Rin ni Kiitemite!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1279/96440l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:1460",
-      "type": "series",
-      "name": "Tekkaman Blade II",
-      "poster": "https://cdn.myanimelist.net/images/anime/1338/99226l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:2067",
-      "type": "series",
-      "name": "Gekiganger 3",
-      "poster": "https://cdn.myanimelist.net/images/anime/1343/94110l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:2678",
-      "type": "movie",
-      "name": "Doraemon the Movie: Nobita and the Spiral City",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/72423l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:646",
-      "type": "series",
-      "name": "Haunted Junction",
-      "poster": "https://cdn.myanimelist.net/images/anime/1163/94507l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:1160",
-      "type": "movie",
-      "name": "Gundress",
-      "poster": "https://cdn.myanimelist.net/images/anime/1938/112269l.jpg",
+      "name": "Hello Kitty's Paradise",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/29203l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
-      "id": "mal:8361",
-      "type": "movie",
-      "name": "Crayon Shin-chan Movie 07: Bakuhatsu! Onsen Wakuwaku Daikessen",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/22023l.jpg",
+      "id": "mal:9491",
+      "type": "series",
+      "name": "Katsugeki Shoujo Tanteidan",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/41457l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:4375",
+      "type": "series",
+      "name": "Kyoro-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1172/101184l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
-      "id": "mal:3394",
+      "id": "mal:41340",
       "type": "series",
-      "name": "Kimagure Orange Road TV Pilot",
-      "poster": "https://cdn.myanimelist.net/images/anime/1160/94283l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1985"
-    },
-    {
-      "id": "mal:3067",
-      "type": "movie",
-      "name": "Farewell to Space Battleship Yamato: In the Name of Love",
-      "poster": "https://cdn.myanimelist.net/images/anime/1335/132347l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1978"
-    },
-    {
-      "id": "mal:1733",
-      "type": "movie",
-      "name": "eX-Driver: Nina & Rei Danger Zone",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/87659l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:2583",
-      "type": "series",
-      "name": "Armored Trooper Votoms: The Last Red Shoulder",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/24536l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1985"
-    },
-    {
-      "id": "mal:1345",
-      "type": "series",
-      "name": "Psychic Wars",
-      "poster": "https://cdn.myanimelist.net/images/anime/1871/144500l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:751",
-      "type": "series",
-      "name": "Bomberman Jetters",
-      "poster": "https://cdn.myanimelist.net/images/anime/1337/123742l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:2766",
-      "type": "series",
-      "name": "Super Doll Licca-chan",
-      "poster": "https://cdn.myanimelist.net/images/anime/1813/105492l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:3381",
-      "type": "series",
-      "name": "Nadia: Secret of Blue Water Specials",
-      "poster": "https://cdn.myanimelist.net/images/anime/1828/143218l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:571",
-      "type": "series",
-      "name": "Moldiver",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/37735l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:2231",
-      "type": "series",
-      "name": "Miyuki",
-      "poster": "https://cdn.myanimelist.net/images/anime/1081/154966l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1983"
-    },
-    {
-      "id": "mal:10822",
-      "type": "series",
-      "name": "Ranma ½: Best Memories",
-      "poster": "https://cdn.myanimelist.net/images/anime/1725/142942l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:1115",
-      "type": "series",
-      "name": "Handsome Girl",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/34835l.jpg",
+      "name": "The Cursed One-Piece",
+      "poster": "https://cdn.myanimelist.net/images/anime/1524/107399l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
     },
     {
-      "id": "mal:9646",
+      "id": "mal:2056",
       "type": "series",
-      "name": "Goddamn",
-      "poster": "https://cdn.myanimelist.net/images/anime/1499/112278l.jpg",
+      "name": "Cosmo Police Justy",
+      "poster": "https://cdn.myanimelist.net/images/anime/1087/135662l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:11411",
+      "type": "series",
+      "name": "Hell Target",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/74341l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:6792",
+      "type": "series",
+      "name": "Mobile Suit SD Gundam Mk-V",
+      "poster": "https://cdn.myanimelist.net/images/anime/1724/116813l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:7160",
+      "type": "series",
+      "name": "Leave it to Mecha-Doc",
+      "poster": "https://cdn.myanimelist.net/images/anime/1568/105522l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:1267",
+      "type": "series",
+      "name": "Ronin Warriors Message",
+      "poster": "https://cdn.myanimelist.net/images/anime/1754/94191l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1737",
+      "type": "series",
+      "name": "Space Warrior Baldios",
+      "poster": "https://cdn.myanimelist.net/images/anime/1289/145075l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:725",
+      "type": "series",
+      "name": "First Kiss Story",
+      "poster": "https://cdn.myanimelist.net/images/anime/1937/113697l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:4854",
+      "type": "series",
+      "name": "Fuuma no Kojirou: Yasha-hen",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/30871l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:5992",
+      "type": "series",
+      "name": "Tsuyoshi Shikkari Shinasai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1886/135496l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:2913",
+      "type": "series",
+      "name": "Bush Baby, Little Angel of the Great Plains",
+      "poster": "https://cdn.myanimelist.net/images/anime/1447/98818l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1236",
+      "type": "series",
+      "name": "Spaceketeers",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/45698l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:6413",
+      "type": "series",
+      "name": "Go! Go! Ackman",
+      "poster": "https://cdn.myanimelist.net/images/anime/1365/94543l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:3462",
+      "type": "series",
+      "name": "Minky Momo in the Bridge Over Dreams",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/78351l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:3561",
+      "type": "series",
+      "name": "Brain Adventure Record Webdiver",
+      "poster": "https://cdn.myanimelist.net/images/anime/1723/138550l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:3684",
+      "type": "series",
+      "name": "Dimension Loop",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/15302l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2565",
+      "type": "series",
+      "name": "Jungle Taitei: Susume Leo!",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/76173l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1966"
     }
   ]
 }

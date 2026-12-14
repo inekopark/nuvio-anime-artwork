@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:992",
+      "id": "mal:6385",
       "type": "series",
-      "name": "Dual! Parallel Trouble Adventure",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/31223l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:2253",
-      "type": "series",
-      "name": "Mazinger Z",
-      "poster": "https://cdn.myanimelist.net/images/anime/1485/144735l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "mal:884",
-      "type": "movie",
-      "name": "Blade of the Phantom Master",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/23992l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:2332",
-      "type": "series",
-      "name": "Plastic Little",
-      "poster": "https://cdn.myanimelist.net/images/anime/1960/152119l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:159",
-      "type": "series",
-      "name": "The Melody of Oblivion",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/52679l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1163",
-      "type": "series",
-      "name": "Neo Ranga",
-      "poster": "https://cdn.myanimelist.net/images/anime/1914/127616l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:13201",
-      "type": "series",
-      "name": "Monster Rancher (2000)",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/48023l.jpg",
+      "name": "Pokémon: Slowking's Day",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/26239l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2000"
     },
     {
-      "id": "mal:447",
+      "id": "mal:254",
       "type": "series",
-      "name": "Knight Hunters",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/23697l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:1018",
-      "type": "series",
-      "name": "Orphen 2: Revenge",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/61841l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:116",
-      "type": "series",
-      "name": "El-Hazard: The Wanderers",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/24439l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:642",
-      "type": "series",
-      "name": "Strawberry 100%: Love Begins?!",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/5228l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1661",
-      "type": "series",
-      "name": "Cutie Honey",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/55427l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1973"
-    },
-    {
-      "id": "mal:16143",
-      "type": "series",
-      "name": "One Piece: Emergency Planning, A Perfect Strategy for the One Piece",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/45414l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:3312",
-      "type": "series",
-      "name": "Dr. Slump",
-      "poster": "https://cdn.myanimelist.net/images/anime/1475/116861l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:281",
-      "type": "series",
-      "name": "Akane Maniax",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/5237l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:258",
-      "type": "series",
-      "name": "Hitsuji no Uta",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/18066l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:2828",
-      "type": "series",
-      "name": "Nobody's Boy Remi",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/76757l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1977"
-    },
-    {
-      "id": "mal:525",
-      "type": "series",
-      "name": "Otogi Zoshi: The Legend of Magatama",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/16736l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:5458",
-      "type": "series",
-      "name": "Yu☆Gi☆Oh! Duel Monsters: Battle City Special",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/11197l.jpg",
+      "name": "Haré+Guu Deluxe",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/10306l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:2498",
-      "type": "movie",
-      "name": "Slam Dunk: Shohoku Maximum Crisis! Burn Sakuragi Hanamichi",
-      "poster": "https://cdn.myanimelist.net/images/anime/1140/94409l.jpg",
+      "id": "mal:6877",
+      "type": "series",
+      "name": "Pokémon: Pichu Bros. in Party Panic",
+      "poster": "https://cdn.myanimelist.net/images/anime/1135/152985l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1995"
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1249",
+      "type": "series",
+      "name": "Zone of the Enders: Dolores",
+      "poster": "https://cdn.myanimelist.net/images/anime/1099/91067l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:630",
+      "type": "series",
+      "name": "Magic User's Club",
+      "poster": "https://cdn.myanimelist.net/images/anime/1444/106358l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:581",
+      "type": "series",
+      "name": "Labyrinth Of Flames",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/20329l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:816",
+      "type": "series",
+      "name": "Amazing Nurse Nanako",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/16175l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:1349",
+      "type": "series",
+      "name": "A.D. Police: To Protect and Serve",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/15440l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:1152",
+      "type": "series",
+      "name": "New Dominion Tank Police",
+      "poster": "https://cdn.myanimelist.net/images/anime/1195/110635l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:2117",
+      "type": "series",
+      "name": "Shin Captain Tsubasa",
+      "poster": "https://cdn.myanimelist.net/images/anime/1235/134518l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:336",
+      "type": "series",
+      "name": "Ginyuu Mokushiroku Meine Liebe",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/75547l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1448",
+      "type": "series",
+      "name": "Voltron: Defender of the Universe",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/51647l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:604",
+      "type": "series",
+      "name": "Magical Stage Fancy Lala",
+      "poster": "https://cdn.myanimelist.net/images/anime/1673/132849l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:3010",
+      "type": "series",
+      "name": "The Magnificent Zorro",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/10294l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1647",
+      "type": "series",
+      "name": "Apocalypse Zero",
+      "poster": "https://cdn.myanimelist.net/images/anime/1446/158528l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:582",
+      "type": "series",
+      "name": "Sexy Commando Gaiden: Sugoi yo!! Masaru-san",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/39595l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1342",
+      "type": "series",
+      "name": "Violence Jack: Evil Town",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/12874l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:421",
+      "type": "series",
+      "name": "Stratos 4",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/67337l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:3332",
+      "type": "series",
+      "name": "Stop!! Hibari-kun!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1312/105893l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:12725",
+      "type": "series",
+      "name": "Initial D: Project D to the Next Stage - Project D e Mukete",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/35739l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
     }
   ]
 }

@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:3496",
-      "type": "movie",
-      "name": "The Golden Laws",
-      "poster": "https://cdn.myanimelist.net/images/anime/1950/112364l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:29619",
-      "type": "movie",
-      "name": "Good-by Marilyn",
-      "poster": "https://cdn.myanimelist.net/images/anime/1410/142103l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1971"
-    },
-    {
-      "id": "mal:10623",
+      "id": "mal:22457",
       "type": "series",
-      "name": "Hayan Ma-eum Baeggu",
-      "poster": "https://cdn.myanimelist.net/images/anime/1989/96042l.jpg",
+      "name": "Hello Kitty no Fushigi na Mizuumi",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/58675l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "1991"
     },
     {
-      "id": "mal:29597",
-      "type": "movie",
-      "name": "Flower",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/71195l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1967"
-    },
-    {
-      "id": "mal:10755",
+      "id": "mal:21525",
       "type": "series",
-      "name": "Lupin tai Holmes",
-      "poster": "https://cdn.myanimelist.net/images/anime/1412/139527l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1981"
-    },
-    {
-      "id": "mal:8763",
-      "type": "series",
-      "name": "Hajime Ningen Gyatoruz",
-      "poster": "https://cdn.myanimelist.net/images/anime/1639/149693l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1974"
-    },
-    {
-      "id": "mal:5088",
-      "type": "series",
-      "name": "Dr. Fabre is a Detective",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/25534l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:17965",
-      "type": "movie",
-      "name": "Tetsuwan Atom: Ao Kishi no Kan",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/47841l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:31257",
-      "type": "movie",
-      "name": "Spacy",
-      "poster": "https://cdn.myanimelist.net/images/anime/1733/145281l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1981"
-    },
-    {
-      "id": "mal:12791",
-      "type": "series",
-      "name": "Yankee Reppuu-tai",
-      "poster": "https://cdn.myanimelist.net/images/anime/1468/98670l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:8899",
-      "type": "series",
-      "name": "Marine Boy",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/24677l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1969"
-    },
-    {
-      "id": "mal:4907",
-      "type": "series",
-      "name": "Daikyouryuu Jidai",
-      "poster": "https://cdn.myanimelist.net/images/anime/1236/156509l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1979"
-    },
-    {
-      "id": "mal:23265",
-      "type": "movie",
-      "name": "Sankichi and Osayo: A Genroku Romance",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/60165l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1934"
-    },
-    {
-      "id": "mal:16251",
-      "type": "series",
-      "name": "Shinkai no Kantai: Submarine 707",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/43741l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:8777",
-      "type": "series",
-      "name": "Julie the Wild Rose",
-      "poster": "https://cdn.myanimelist.net/images/anime/1990/156633l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1979"
-    },
-    {
-      "id": "mal:8153",
-      "type": "movie",
-      "name": "Spooky Kitarou: Ghost War Struggle",
-      "poster": "https://cdn.myanimelist.net/images/anime/1828/155631l.jpg",
+      "name": "Geba Geba Show Time!",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/56755l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1986"
     },
     {
-      "id": "mal:7466",
+      "id": "mal:11593",
       "type": "series",
-      "name": "RUN!",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/68991l.jpg",
+      "name": "Hit and Run",
+      "poster": "https://cdn.myanimelist.net/images/anime/1291/156084l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "1979"
     },
     {
-      "id": "mal:4599",
+      "id": "mal:9404",
       "type": "series",
-      "name": "Tanoshii Willow Town",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/15394l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:3201",
-      "type": "series",
-      "name": "Serendipity the Pink Dragon",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/47013l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1983"
-    },
-    {
-      "id": "mal:2712",
-      "type": "series",
-      "name": "I am THE Shiratori Reiko!",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/83265l.jpg",
+      "name": "Figures of Happiness",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/26056l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:20025",
+      "type": "series",
+      "name": "Itazura Tenshi Chippo-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/53413l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:51144",
+      "type": "series",
+      "name": "Wonderful Tatsunoko Land",
+      "poster": "https://cdn.myanimelist.net/images/anime/1895/121140l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:20603",
+      "type": "series",
+      "name": "Kyoufu no Kyou-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/54651l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:17624",
+      "type": "series",
+      "name": "Omakase Scrappers",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/47062l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:29375",
+      "type": "series",
+      "name": "Robot Pulta",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/70637l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:24681",
+      "type": "series",
+      "name": "Kazoku Robinson Hyouryuuki: Fushigi na Shima no Flone Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/63533l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:20095",
+      "type": "series",
+      "name": "Furiten-kun (1990)",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/53547l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:40350",
+      "type": "series",
+      "name": "Shounen Sunday CM: Ganba! Fly High",
+      "poster": "https://cdn.myanimelist.net/images/anime/1352/102861l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:29367",
+      "type": "series",
+      "name": "Jam the Housnail",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/70629l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:25073",
+      "type": "series",
+      "name": "Makiba no Shoujo Katri Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/64133l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:22627",
+      "type": "series",
+      "name": "Santa & His Reindeer Kuppi",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/58967l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:20023",
+      "type": "series",
+      "name": "Otanoshimi Anime Gekijou",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/53389l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:39352",
+      "type": "series",
+      "name": "Touch: Tobidashi wa Out da yo!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1122/99354l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:21547",
+      "type": "series",
+      "name": "Shin Choubakumatsu Shounen Seiki Takamaru",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/56783l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:18823",
+      "type": "series",
+      "name": "Hello Kitty no Kieta Santa-san no Okurimono",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/50215l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:35033",
+      "type": "series",
+      "name": "Sam to Chip no wa Hachamecha Dai Race",
+      "poster": "https://cdn.myanimelist.net/images/anime/1349/148057l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
     }
   ]
 }

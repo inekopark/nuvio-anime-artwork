@@ -1,162 +1,162 @@
 {
   "metas": [
     {
-      "id": "mal:4929",
+      "id": "mal:8919",
       "type": "series",
-      "name": "Next War Chronicle Ehrgeiz",
-      "poster": "https://cdn.myanimelist.net/images/anime/1627/110624l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:5828",
-      "type": "series",
-      "name": "Kishin Douji Zenki Gaiden: Anki Kitan",
-      "poster": "https://cdn.myanimelist.net/images/anime/1468/92571l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:2487",
-      "type": "series",
-      "name": "Kyouryuu Boukenki Jura Tripper",
-      "poster": "https://cdn.myanimelist.net/images/anime/1084/96242l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:3116",
-      "type": "series",
-      "name": "Dash! Yonkurou",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/50417l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:2785",
-      "type": "series",
-      "name": "OZ",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/77858l.jpg",
+      "name": "Licca-chan no Nichiyoubi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1089/113402l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
     },
     {
-      "id": "mal:6331",
+      "id": "mal:6868",
       "type": "series",
-      "name": "Ten Little Gall Force",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/26536l.jpg",
+      "name": "Little Wansa",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/56761l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1988"
+      "releaseInfo": "1973"
     },
     {
-      "id": "mal:592",
+      "id": "mal:3637",
       "type": "series",
-      "name": "PopoloCrois",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/27541l.jpg",
+      "name": "Adventure Hero Pluster World",
+      "poster": "https://cdn.myanimelist.net/images/anime/1928/133508l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:3232",
+      "id": "mal:6629",
       "type": "series",
-      "name": "Bannou Bunka Neko-Musume Specials",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/5124l.jpg",
+      "name": "Asari-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/64365l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1982"
     },
     {
-      "id": "mal:19401",
-      "type": "movie",
-      "name": "Kuusou no Soratobu Kikai-tachi",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/52001l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:2069",
-      "type": "movie",
-      "name": "Gude Crest: The Emblem of Gude",
-      "poster": "https://cdn.myanimelist.net/images/anime/1427/97307l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:2779",
+      "id": "mal:40779",
       "type": "series",
-      "name": "Sotsugyou M: Ore-tachi no Carnival",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/3755l.jpg",
+      "name": "Tenchi Muyou! Ryououki: Heianmuyo! Picture Drama",
+      "poster": "https://cdn.myanimelist.net/images/anime/1317/107416l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:6262",
+      "id": "mal:9991",
       "type": "series",
-      "name": "Manga Fairy Tales of the World",
-      "poster": "https://cdn.myanimelist.net/images/anime/1876/157155l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1976"
-    },
-    {
-      "id": "mal:10463",
-      "type": "series",
-      "name": "Exper Zenon",
-      "poster": "https://cdn.myanimelist.net/images/anime/1509/105899l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:2054",
-      "type": "series",
-      "name": "Carol",
-      "poster": "https://cdn.myanimelist.net/images/anime/1306/103782l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:9087",
-      "type": "movie",
-      "name": "Musha, Knight, Commando: SD Gundam Emergency Sortie",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/25171l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:4522",
-      "type": "series",
-      "name": "Bounty Hunter: The Hard",
-      "poster": "https://cdn.myanimelist.net/images/anime/1534/96368l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:6733",
-      "type": "series",
-      "name": "Galaxy Express 999: Can You Live Like A Warrior?",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/15482l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1979"
-    },
-    {
-      "id": "mal:4154",
-      "type": "series",
-      "name": "Firebird",
-      "poster": "https://cdn.myanimelist.net/images/anime/1208/132658l.jpg",
+      "name": "Bremen 4",
+      "poster": "https://cdn.myanimelist.net/images/anime/1254/147712l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1981"
     },
     {
-      "id": "mal:8993",
+      "id": "mal:5900",
       "type": "series",
-      "name": "Juliet",
-      "poster": "https://cdn.myanimelist.net/images/anime/1322/111777l.jpg",
+      "name": "Jean Valjean Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1618/156117l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "1979"
     },
     {
-      "id": "mal:7482",
+      "id": "mal:12763",
       "type": "series",
-      "name": "Yume kara, Samenai",
-      "poster": "https://cdn.myanimelist.net/images/anime/1026/118954l.jpg",
+      "name": "0-sen Hayato",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/35847l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1964"
+    },
+    {
+      "id": "mal:7551",
+      "type": "series",
+      "name": "Goliath the Super Fighter",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/60417l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "mal:5475",
+      "type": "series",
+      "name": "Time Bokan 2000: Kaitou Kiramekiman",
+      "poster": "https://cdn.myanimelist.net/images/anime/1773/132668l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:28371",
+      "type": "series",
+      "name": "Dr. Slump: Hero Legend of Penguin Village",
+      "poster": "https://cdn.myanimelist.net/images/anime/1310/107726l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:11829",
+      "type": "series",
+      "name": "Manga Mitokoumon",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/72120l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:4511",
+      "type": "series",
+      "name": "Hoero Bunbun",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/28908l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:21749",
+      "type": "series",
+      "name": "Kimama ni Idol",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/57299l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:4420",
+      "type": "series",
+      "name": "Vampiyan Kids: Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/8386l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:3844",
+      "type": "series",
+      "name": "Apache Baseball Team",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/78281l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "mal:2568",
+      "type": "series",
+      "name": "Story of a Fawn",
+      "poster": "https://cdn.myanimelist.net/images/anime/1164/132238l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:1333",
+      "type": "series",
+      "name": "Noozles",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/4322l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:9900",
+      "type": "series",
+      "name": "Hamster Club",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/27428l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:9095",
+      "type": "series",
+      "name": "The Story of Fifteen Boys",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/73701l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1987"
     }

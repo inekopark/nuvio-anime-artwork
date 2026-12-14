@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:1146",
+      "id": "mal:1706",
       "type": "series",
-      "name": "Tenchi Muyo! Ryo-Ohki: The Night Before The Carnival",
-      "poster": "https://cdn.myanimelist.net/images/anime/1357/95308l.jpg",
+      "name": "Gun Frontier",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/15442l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1993"
+      "releaseInfo": "2002"
     },
     {
-      "id": "mal:1144",
-      "type": "movie",
-      "name": "Tenchi Forever!",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/61773l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:55",
+      "id": "mal:546",
       "type": "series",
-      "name": "Arc the Lad",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/49041l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:2298",
-      "type": "series",
-      "name": "Mobile Suit Gundam SEED: After-Phase Between the Stars",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/28296l.jpg",
+      "name": "Wind: A Breath of Heart (TV)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1241/144438l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:1269",
+      "id": "mal:3288",
       "type": "series",
-      "name": "Bio Hunter",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/17896l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:103",
-      "type": "series",
-      "name": "Red Riding Hood Chacha",
-      "poster": "https://cdn.myanimelist.net/images/anime/1098/108972l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:493",
-      "type": "movie",
-      "name": "Armitage III: Poly-Matrix",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/2859l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:1137",
-      "type": "series",
-      "name": "Shinzo",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/87702l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:1182",
-      "type": "series",
-      "name": "Shamanic Princess",
-      "poster": "https://cdn.myanimelist.net/images/anime/1408/94311l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:1445",
-      "type": "series",
-      "name": "Speed Racer",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/40191l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1967"
-    },
-    {
-      "id": "mal:1136",
-      "type": "series",
-      "name": "Betterman",
-      "poster": "https://cdn.myanimelist.net/images/anime/1157/91069l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:1637",
-      "type": "series",
-      "name": "The Poem of Wind and Trees",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/33835l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1987"
-    },
-    {
-      "id": "mal:537",
-      "type": "series",
-      "name": "Tekken: The Motion Picture",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/4615l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:1145",
-      "type": "series",
-      "name": "Kaze no Yojimbo",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/67573l.jpg",
+      "name": "Gundam Evolve",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/28142l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:1255",
-      "type": "movie",
-      "name": "Saint Seiya: Legend of Crimson Youth",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/52889l.jpg",
+      "id": "mal:1064",
+      "type": "series",
+      "name": "Mazinkaiser",
+      "poster": "https://cdn.myanimelist.net/images/anime/1041/106091l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1988"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:2210",
+      "id": "mal:27939",
       "type": "series",
-      "name": "Other Worlds",
-      "poster": "https://cdn.myanimelist.net/images/anime/1427/103656l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:236",
-      "type": "series",
-      "name": "E's Otherwise",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/6260l.jpg",
+      "name": "Afro Samurai Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/1508/149710l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:818",
+      "id": "mal:636",
       "type": "series",
-      "name": "Sakura Diaries",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/74961l.jpg",
+      "name": "Jubei-chan 2: The Counterattack of Siberia Yagyu",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/20768l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:259",
+      "type": "series",
+      "name": "Happy☆Lesson",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/15349l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2705",
+      "type": "series",
+      "name": "Bakusou Kyoudai Let's & Go",
+      "poster": "https://cdn.myanimelist.net/images/anime/1478/159337l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1802",
+      "type": "series",
+      "name": "Dirty Pair Flash",
+      "poster": "https://cdn.myanimelist.net/images/anime/1405/91068l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:1418",
+      "type": "series",
+      "name": "Lupin III Episode 0: The First Contact",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/27778l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1910",
+      "type": "series",
+      "name": "Master Keaton OVA",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/14522l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:1628",
+      "type": "series",
+      "name": "Demon Lord Dante",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/84849l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1994",
+      "type": "series",
+      "name": ".hack//Legend of the Twilight Offline Meeting Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/44554l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1853",
+      "type": "series",
+      "name": "Cutey Honey F",
+      "poster": "https://cdn.myanimelist.net/images/anime/1536/97143l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1997"
     },
     {
-      "id": "mal:929",
+      "id": "mal:2978",
       "type": "series",
-      "name": "Aura Battler Dunbine",
-      "poster": "https://cdn.myanimelist.net/images/anime/1562/94955l.jpg",
+      "name": "New Getter Robo",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/56841l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1983"
+      "releaseInfo": "2004"
     },
     {
-      "id": "mal:3914",
-      "type": "movie",
-      "name": "1001 Nights",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/7032l.jpg",
+      "id": "mal:1761",
+      "type": "series",
+      "name": "Golgo 13: Queen Bee",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/38653l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1097",
+      "type": "series",
+      "name": "Lime-iro Senkitan",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/75503l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2291",
+      "type": "series",
+      "name": "Fight!! Iczer-1",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/52121l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:3080",
+      "type": "series",
+      "name": "Animation Store Manager",
+      "poster": "https://cdn.myanimelist.net/images/anime/1990/139619l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:331",
+      "type": "series",
+      "name": "Magical Circle Guru Guru",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/75814l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
     }
   ]
 }

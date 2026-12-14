@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:4138",
+      "id": "mal:10463",
       "type": "series",
-      "name": "The Adventures of Scamper the Penguin",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/46181l.jpg",
+      "name": "Exper Zenon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1509/105899l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1986"
+      "releaseInfo": "1991"
     },
     {
-      "id": "mal:926",
+      "id": "mal:2054",
       "type": "series",
-      "name": "Transformers Victory",
-      "poster": "https://cdn.myanimelist.net/images/anime/1182/92790l.jpg",
+      "name": "Carol",
+      "poster": "https://cdn.myanimelist.net/images/anime/1306/103782l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1989"
+      "releaseInfo": "1990"
     },
     {
-      "id": "mal:363",
+      "id": "mal:4522",
       "type": "series",
-      "name": "Memories Off 3.5",
-      "poster": "https://cdn.myanimelist.net/images/anime/1802/127516l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:602",
-      "type": "series",
-      "name": "KO Century Beast Warriors",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/20394l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:2009",
-      "type": "series",
-      "name": "Yawara!: Zutto Kimi no Koto ga...",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/2125l.jpg",
+      "name": "Bounty Hunter: The Hard",
+      "poster": "https://cdn.myanimelist.net/images/anime/1534/96368l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1996"
     },
     {
-      "id": "mal:5308",
+      "id": "mal:6733",
       "type": "series",
-      "name": "Ushio and Tora: Comically Deformed Theater",
-      "poster": "https://cdn.myanimelist.net/images/anime/1305/127095l.jpg",
+      "name": "Galaxy Express 999: Can You Live Like A Warrior?",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/15482l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1993"
+      "releaseInfo": "1979"
     },
     {
-      "id": "mal:4533",
+      "id": "mal:4154",
       "type": "series",
-      "name": "Space Family Carlvinson",
-      "poster": "https://cdn.myanimelist.net/images/anime/1084/104620l.jpg",
+      "name": "Firebird",
+      "poster": "https://cdn.myanimelist.net/images/anime/1208/132658l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1988"
+      "releaseInfo": "1981"
     },
     {
-      "id": "mal:1898",
+      "id": "mal:8993",
       "type": "series",
-      "name": "Hikari to Mizu no Daphne Specials",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/44073l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1590",
-      "type": "series",
-      "name": "Legendz: Tale of the Dragon Kings",
-      "poster": "https://cdn.myanimelist.net/images/anime/1675/142110l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:2536",
-      "type": "series",
-      "name": "Angelique: Shiroi Tsubasa no Memoire",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/17872l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:4150",
-      "type": "series",
-      "name": "Cosmos Pink Shock",
-      "poster": "https://cdn.myanimelist.net/images/anime/1824/99282l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:6096",
-      "type": "series",
-      "name": "Bad Boys",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/13330l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:1786",
-      "type": "series",
-      "name": "Sprite: Between Two Worlds",
-      "poster": "https://cdn.myanimelist.net/images/anime/1099/96357l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:3418",
-      "type": "series",
-      "name": "Jungle King Tar-chan",
-      "poster": "https://cdn.myanimelist.net/images/anime/1948/106089l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:2804",
-      "type": "series",
-      "name": "Hana no Mahoutsukai Mary Bell",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/27032l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:1711",
-      "type": "series",
-      "name": "Ryuusei Sentai Musumet",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/20616l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:2781",
-      "type": "series",
-      "name": "St. Luminous Mission High School",
-      "poster": "https://cdn.myanimelist.net/images/anime/1946/109012l.jpg",
+      "name": "Juliet",
+      "poster": "https://cdn.myanimelist.net/images/anime/1322/111777l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1998"
     },
     {
-      "id": "mal:2179",
+      "id": "mal:7482",
       "type": "series",
-      "name": "Tokimeki Memorial: Forever With You",
-      "poster": "https://cdn.myanimelist.net/images/anime/1388/131906l.jpg",
+      "name": "Yume kara, Samenai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1026/118954l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:14059",
+      "type": "series",
+      "name": "Kimagure Orange☆Road: Tanabata Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/1141/129086l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:32247",
+      "type": "series",
+      "name": "Tekkon Kinkreet Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/77423l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
-      "id": "mal:2796",
+      "id": "mal:4928",
       "type": "series",
-      "name": "Afro-Ken",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/63903l.jpg",
+      "name": "Idol Angel Welcome Yoko",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/46103l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1990"
     },
     {
-      "id": "mal:625",
+      "id": "mal:6492",
       "type": "series",
-      "name": "Moekan The Animation",
-      "poster": "https://cdn.myanimelist.net/images/anime/1008/131352l.jpg",
+      "name": "Minky Momo: The Station of Your Memories",
+      "poster": "https://cdn.myanimelist.net/images/anime/1596/108440l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:2783",
+      "type": "series",
+      "name": "Thumbelina: A Magical Story",
+      "poster": "https://cdn.myanimelist.net/images/anime/1840/124513l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:3432",
+      "type": "series",
+      "name": "Super Demon Hero Wataru",
+      "poster": "https://cdn.myanimelist.net/images/anime/1426/100501l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:2399",
+      "type": "series",
+      "name": "Hamtaro: Hamtaro's Birthday! - 3000 Hammy Steps in Search of Mommy",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/3540l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:3176",
+      "type": "series",
+      "name": "Gandalla: The King of Burning Desert",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/58541l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:5203",
+      "type": "series",
+      "name": "Palm Town",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/56391l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:6978",
+      "type": "series",
+      "name": "The Monster Of Frankenstein",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/16281l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:7192",
+      "type": "series",
+      "name": "Superdimensional Romanesque Samy: Missing 99",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/16922l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:1900",
+      "type": "series",
+      "name": "Twin Signal",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/65095l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:10979",
+      "type": "series",
+      "name": "48x61",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/30453l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
     }
   ]
 }

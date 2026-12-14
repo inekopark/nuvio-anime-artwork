@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:7229",
+      "id": "mal:2074",
       "type": "series",
-      "name": "Black Jack ONA",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/17826l.jpg",
+      "name": "Kerokero Chime",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/26176l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1997"
     },
     {
-      "id": "mal:676",
+      "id": "mal:3810",
       "type": "series",
-      "name": "Refrain Blue",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/75869l.jpg",
+      "name": "The Littl' Bits",
+      "poster": "https://cdn.myanimelist.net/images/anime/1937/154331l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "1980"
     },
     {
-      "id": "mal:5584",
+      "id": "mal:3317",
       "type": "series",
-      "name": "New Dream Hunter Rem: Setsuriku no Mudenmekyu",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/11541l.jpg",
+      "name": "Uchuusen Sagittarius",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/45430l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:3726",
+      "type": "series",
+      "name": "Karasu Tengu Kabuto: Ougon no Me no Kemono",
+      "poster": "https://cdn.myanimelist.net/images/anime/1089/96966l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
     },
     {
-      "id": "mal:27567",
+      "id": "mal:2885",
       "type": "series",
-      "name": "Fushigi Yuugi Special: Watase Yuu Selection",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/66771l.jpg",
+      "name": "Legend of the Mystical Ninja",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/65107l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "1997"
     },
     {
-      "id": "mal:8235",
+      "id": "mal:5311",
       "type": "series",
-      "name": "Muumin (1972)",
-      "poster": "https://cdn.myanimelist.net/images/anime/1605/158016l.jpg",
+      "name": "Astroganger",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/72566l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1972"
     },
     {
-      "id": "mal:3061",
+      "id": "mal:4927",
       "type": "series",
-      "name": "Kishin Corps",
-      "poster": "https://cdn.myanimelist.net/images/anime/1409/97288l.jpg",
+      "name": "Tomoe ga Yuku!",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/87501l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1993"
+      "releaseInfo": "1991"
     },
     {
-      "id": "mal:1758",
+      "id": "mal:3214",
       "type": "series",
-      "name": "Di Gi Charat Tsuyu Specials",
-      "poster": "https://cdn.myanimelist.net/images/anime/1766/95896l.jpg",
+      "name": "Kosuke-sama Rikimaru-sama: Konpeitou no Ryuu",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/5076l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1988"
     },
     {
-      "id": "mal:5554",
+      "id": "mal:9239",
       "type": "series",
-      "name": "Eguchi Hisashi no Nantoka Narudesho!",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/58919l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:2802",
-      "type": "movie",
-      "name": "Candy Candy: Candy's Summer Vacation",
-      "poster": "https://cdn.myanimelist.net/images/anime/1510/94758l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1978"
-    },
-    {
-      "id": "mal:23877",
-      "type": "movie",
-      "name": "Gondora",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/61765l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:1075",
-      "type": "series",
-      "name": "Netrun-mon the Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/27246l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1671",
-      "type": "series",
-      "name": "Starship Girl Yamamoto Yohko II",
-      "poster": "https://cdn.myanimelist.net/images/anime/1390/90154l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:4086",
-      "type": "series",
-      "name": "Mukamuka Paradise",
-      "poster": "https://cdn.myanimelist.net/images/anime/1388/99407l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:4385",
-      "type": "movie",
-      "name": "Great Mazinger tai Getter Robo",
-      "poster": "https://cdn.myanimelist.net/images/anime/1633/99758l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1975"
-    },
-    {
-      "id": "mal:3609",
-      "type": "series",
-      "name": "Armored Fleet Dairugger XV",
-      "poster": "https://cdn.myanimelist.net/images/anime/1375/134587l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1982"
-    },
-    {
-      "id": "mal:3054",
-      "type": "series",
-      "name": "La Seine no Hoshi",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/60815l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1975"
-    },
-    {
-      "id": "mal:1452",
-      "type": "series",
-      "name": "The Samurai",
-      "poster": "https://cdn.myanimelist.net/images/anime/1142/94471l.jpg",
+      "name": "Scoopers",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/49239l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1987"
     },
     {
-      "id": "mal:1176",
+      "id": "mal:41043",
       "type": "series",
-      "name": "Mask of Zeguy",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/6215l.jpg",
+      "name": "Great Teacher Onizuka Recaps",
+      "poster": "https://cdn.myanimelist.net/images/anime/1785/131859l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1993"
+      "releaseInfo": "2000"
     },
     {
-      "id": "mal:2839",
+      "id": "mal:2815",
       "type": "series",
-      "name": "Ariel Visual",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/56395l.jpg",
+      "name": "Ox Tales",
+      "poster": "https://cdn.myanimelist.net/images/anime/1099/110002l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:3194",
+      "type": "series",
+      "name": "Saban's Adventures of the Little Mermaid",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/69743l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:3022",
+      "type": "series",
+      "name": "Haai Step Jun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1221/114740l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:5927",
+      "type": "series",
+      "name": "Star Cat Fullhouse",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/89299l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1989"
     },
     {
-      "id": "mal:3900",
+      "id": "mal:2080",
       "type": "series",
-      "name": "Golden Bat",
-      "poster": "https://cdn.myanimelist.net/images/anime/1601/145691l.jpg",
+      "name": "Magical Girl Club Quartet: Alien X from A Zone",
+      "poster": "https://cdn.myanimelist.net/images/anime/1252/104688l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1967"
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:9409",
+      "type": "series",
+      "name": "D-1 Devastator",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/55845l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:4266",
+      "type": "series",
+      "name": "Vie Durant",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/24039l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:5878",
+      "type": "series",
+      "name": "Love Position: Halley Densetsu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1591/156119l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:8496",
+      "type": "series",
+      "name": "Kitty-Cat Fantasia",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/22666l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:5249",
+      "type": "series",
+      "name": "The Three-Eyed One",
+      "poster": "https://cdn.myanimelist.net/images/anime/1247/96686l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
     }
   ]
 }

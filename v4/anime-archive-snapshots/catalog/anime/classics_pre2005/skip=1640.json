@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:2303",
+      "id": "mal:1758",
       "type": "series",
-      "name": "Mobile Suit SD Gundam Mk-II",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/55903l.jpg",
+      "name": "Di Gi Charat Tsuyu Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/1766/95896l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1989"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:887",
+      "id": "mal:5554",
       "type": "series",
-      "name": "Megami Kouhosei Special Curriculum",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/2609l.jpg",
+      "name": "Eguchi Hisashi no Nantoka Narudesho!",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/58919l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1990"
     },
     {
-      "id": "mal:11595",
+      "id": "mal:1075",
       "type": "series",
-      "name": "Superkid (1983)",
-      "poster": "https://cdn.myanimelist.net/images/anime/1882/134122l.jpg",
+      "name": "Netrun-mon the Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/27246l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1983"
+      "releaseInfo": "2004"
     },
     {
-      "id": "mal:1283",
+      "id": "mal:1671",
       "type": "series",
-      "name": "Gestalt",
-      "poster": "https://cdn.myanimelist.net/images/anime/1491/96516l.jpg",
+      "name": "Starship Girl Yamamoto Yohko II",
+      "poster": "https://cdn.myanimelist.net/images/anime/1390/90154l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1997"
     },
     {
-      "id": "mal:4042",
+      "id": "mal:4086",
       "type": "series",
-      "name": "Hanappe Bazooka",
-      "poster": "https://cdn.myanimelist.net/images/anime/1280/112865l.jpg",
+      "name": "Mukamuka Paradise",
+      "poster": "https://cdn.myanimelist.net/images/anime/1388/99407l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1992"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:1340",
+      "id": "mal:3609",
       "type": "series",
-      "name": "Judge",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/66755l.jpg",
+      "name": "Armored Fleet Dairugger XV",
+      "poster": "https://cdn.myanimelist.net/images/anime/1375/134587l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1991"
+      "releaseInfo": "1982"
     },
     {
-      "id": "mal:1337",
+      "id": "mal:3054",
       "type": "series",
-      "name": "Dororon Enma-kun",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/28204l.jpg",
+      "name": "La Seine no Hoshi",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/60815l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1973"
+      "releaseInfo": "1975"
     },
     {
-      "id": "mal:3509",
+      "id": "mal:1452",
       "type": "series",
-      "name": "Riki-Oh: The Wall of Hell",
-      "poster": "https://cdn.myanimelist.net/images/anime/1366/99209l.jpg",
+      "name": "The Samurai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1142/94471l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:1176",
+      "type": "series",
+      "name": "Mask of Zeguy",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/6215l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:2839",
+      "type": "series",
+      "name": "Ariel Visual",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/56395l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1989"
     },
     {
-      "id": "mal:3281",
+      "id": "mal:3900",
       "type": "series",
-      "name": "Kinnikuman: Kinnikusei Oui Soudatsu-hen",
-      "poster": "https://cdn.myanimelist.net/images/anime/1877/105621l.jpg",
+      "name": "Golden Bat",
+      "poster": "https://cdn.myanimelist.net/images/anime/1601/145691l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1991"
+      "releaseInfo": "1967"
     },
     {
-      "id": "mal:7273",
-      "type": "movie",
-      "name": "The Death Lullaby",
-      "poster": "https://cdn.myanimelist.net/images/anime/1676/126492l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1985"
-    },
-    {
-      "id": "mal:3071",
+      "id": "mal:4318",
       "type": "series",
-      "name": "Space Battleship Yamato: The New Voyage",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/83050l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1979"
-    },
-    {
-      "id": "mal:1083",
-      "type": "series",
-      "name": "Human Crossing",
-      "poster": "https://cdn.myanimelist.net/images/anime/1887/136211l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:2283",
-      "type": "series",
-      "name": "Red Baron",
-      "poster": "https://cdn.myanimelist.net/images/anime/1596/103314l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:3484",
-      "type": "series",
-      "name": "Maison Ikkoku: Prelude, When the Cherry Blossoms in the Springtime Return",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/69245l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:1854",
-      "type": "series",
-      "name": "MegaMan: Wishing upon a Star",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/30310l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:3069",
-      "type": "movie",
-      "name": "Be Forever Yamato",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/83042l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1980"
-    },
-    {
-      "id": "mal:1617",
-      "type": "series",
-      "name": "Massugu ni Ikou.",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/76159l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:1068",
-      "type": "series",
-      "name": "Combattler V",
-      "poster": "https://cdn.myanimelist.net/images/anime/1262/96449l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1976"
-    },
-    {
-      "id": "mal:2405",
-      "type": "series",
-      "name": "Hello! Lady Lynn",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/16819l.jpg",
+      "name": "Dragon Century",
+      "poster": "https://cdn.myanimelist.net/images/anime/1081/97150l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1988"
     },
     {
-      "id": "mal:6303",
+      "id": "mal:2535",
       "type": "series",
-      "name": "Perman",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/53743l.jpg",
+      "name": "Angelique: Seichi yori Ai wo Komete",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/55963l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1967"
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:367",
+      "type": "series",
+      "name": "Akazukin Chacha OVA",
+      "poster": "https://cdn.myanimelist.net/images/anime/1404/95392l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:1580",
+      "type": "series",
+      "name": "Madara",
+      "poster": "https://cdn.myanimelist.net/images/anime/1092/112279l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:2065",
+      "type": "series",
+      "name": "Gall Force: New Era",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/26527l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:4808",
+      "type": "series",
+      "name": "Hurricane Polymar",
+      "poster": "https://cdn.myanimelist.net/images/anime/1314/134558l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "mal:1962",
+      "type": "series",
+      "name": "The Daichis: Earth's Defense Family",
+      "poster": "https://cdn.myanimelist.net/images/anime/1711/94083l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:3065",
+      "type": "series",
+      "name": "Ozanari Dungeon: Kaze no Tou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1495/97336l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:6511",
+      "type": "series",
+      "name": "Beast Wars Neo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1880/133517l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
     }
   ]
 }

@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:18827",
-      "type": "movie",
-      "name": "Hello Kitty in The Sleeping Princess",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/50227l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:18635",
+      "id": "mal:33175",
       "type": "series",
-      "name": "Little Miss Akane",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/72149l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1968"
-    },
-    {
-      "id": "mal:2822",
-      "type": "series",
-      "name": "Bamboo Bears",
-      "poster": "https://cdn.myanimelist.net/images/anime/1358/132164l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:12165",
-      "type": "series",
-      "name": "Niji no Kanata e! Shoujo Diana Monogatari",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/34347l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:30264",
-      "type": "series",
-      "name": "Hello Kitty in Cinderella",
-      "poster": "https://cdn.myanimelist.net/images/anime/1443/112445l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:32087",
-      "type": "series",
-      "name": "Osomatsu-kun (1988): Appare! Chibita no Onitaiji zansu",
-      "poster": "https://cdn.myanimelist.net/images/anime/1138/134379l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "mal:3846",
-      "type": "series",
-      "name": "Microid S",
-      "poster": "https://cdn.myanimelist.net/images/anime/1167/151998l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1973"
-    },
-    {
-      "id": "mal:9906",
-      "type": "series",
-      "name": "Sue Cat",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/27427l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1980"
-    },
-    {
-      "id": "mal:6827",
-      "type": "movie",
-      "name": "The Sparrows' Lodge",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/15830l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1936"
-    },
-    {
-      "id": "mal:23517",
-      "type": "movie",
-      "name": "Calligraffiti",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/60691l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1982"
-    },
-    {
-      "id": "mal:7981",
-      "type": "series",
-      "name": "Obake no Q-tarou (1985)",
-      "poster": "https://cdn.myanimelist.net/images/anime/1380/155113l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1985"
-    },
-    {
-      "id": "mal:5600",
-      "type": "series",
-      "name": "Adventures of Little El Cid",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/11563l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "mal:36937",
-      "type": "series",
-      "name": "Virtua Fighter Costomize Clip",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/89426l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:9542",
-      "type": "series",
-      "name": "Puttsun Make Love",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/26453l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1987"
-    },
-    {
-      "id": "mal:6384",
-      "type": "series",
-      "name": "Ippon Bouchou Mantarou",
-      "poster": "https://cdn.myanimelist.net/images/anime/1501/111468l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:19125",
-      "type": "series",
-      "name": "Mogura no Adventure",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/51283l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1958"
-    },
-    {
-      "id": "mal:17165",
-      "type": "movie",
-      "name": "SF Saiyuuki Starzinger (Movie)",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/45833l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1979"
-    },
-    {
-      "id": "mal:21493",
-      "type": "movie",
-      "name": "Ninja Hattori-kun: Nin Nin Ninpo Enikki no Maki",
-      "poster": "https://cdn.myanimelist.net/images/anime/1413/148577l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1982"
-    },
-    {
-      "id": "mal:19533",
-      "type": "series",
-      "name": "Fujiko Fujio A no Mumako",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/52375l.jpg",
+      "name": "Oyone to Mattsan: Ai no Uta",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/79692l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1990"
     },
     {
-      "id": "mal:9522",
+      "id": "mal:29497",
       "type": "series",
-      "name": "Zero Tester: Chikyuu wo Mamore!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1005/97256l.jpg",
+      "name": "Go! Go! Veggie-tan",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/70857l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1974"
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:26335",
+      "type": "series",
+      "name": "Nanatsu no Hoshi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1676/160777l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:23867",
+      "type": "series",
+      "name": "Saru Kani Gassen: Ijimekkozaru to Shoujiki Kani-san",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/61745l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:32732",
+      "type": "series",
+      "name": "Teo the Magic Planet Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/78536l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:52383",
+      "type": "series",
+      "name": "Yuusha-Ou GaoGaiGar: Blockaded Numbers",
+      "poster": "https://cdn.myanimelist.net/images/anime/1134/125339l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:35617",
+      "type": "series",
+      "name": "Magical Maho",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/85860l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:30120",
+      "type": "series",
+      "name": "Spoon-hime no Swing Kitchen",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/72128l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:10242",
+      "type": "series",
+      "name": "Ton-Ton Atta to Niigata no Mukashibanashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/28226l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:35721",
+      "type": "series",
+      "name": "Atashi Tenshi Anata Akuma",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/86237l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:28119",
+      "type": "series",
+      "name": "Kumanominakuro to Kouheijiisann",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/68033l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:35722",
+      "type": "series",
+      "name": "Aesop Douwa",
+      "poster": "https://cdn.myanimelist.net/images/anime/1957/160165l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:27845",
+      "type": "series",
+      "name": "10-piki no Kaeru",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/67461l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:12613",
+      "type": "series",
+      "name": "Morizo to Kikkoro",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/35333l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:52640",
+      "type": "series",
+      "name": "Shounen Sunday CM: Dan Doh!!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1291/126635l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:39827",
+      "type": "series",
+      "name": "Sore Ike! Anpanman no Hiragana Asobi: Hajimete no AIUEO",
+      "poster": "https://cdn.myanimelist.net/images/anime/1950/101032l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:30118",
+      "type": "series",
+      "name": "Futari wa Nakayoshi: Goo to Sue",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/72126l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:19497",
+      "type": "series",
+      "name": "Kagerouka-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/52311l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:29467",
+      "type": "series",
+      "name": "Bubaga",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/70827l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:26269",
+      "type": "series",
+      "name": "Tegami",
+      "poster": "https://cdn.myanimelist.net/images/anime/1642/98527l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
     }
   ]
 }

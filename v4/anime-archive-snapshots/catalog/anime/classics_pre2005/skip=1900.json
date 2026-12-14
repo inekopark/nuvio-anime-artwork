@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:5830",
+      "id": "mal:10354",
       "type": "series",
-      "name": "Little Baldy Hagemaru",
-      "poster": "https://cdn.myanimelist.net/images/anime/1354/124736l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "mal:9077",
-      "type": "movie",
-      "name": "Rokudenashi Blues",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/25146l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:1999",
-      "type": "series",
-      "name": "Sakura Taisen: Sumire",
-      "poster": "https://cdn.myanimelist.net/images/anime/1424/99173l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:1672",
-      "type": "series",
-      "name": "Bomberman B-Daman Bakugaiden",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/86375l.jpg",
+      "name": "Kakomareta Sekai",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/28454l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1998"
     },
     {
-      "id": "mal:2634",
+      "id": "mal:4933",
       "type": "series",
-      "name": "Doraemon: Doraemon Comes Back",
-      "poster": "https://cdn.myanimelist.net/images/anime/1658/160789l.jpg",
+      "name": "The White Whale of Mu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1243/151295l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1981"
+      "releaseInfo": "1980"
     },
     {
-      "id": "mal:3021",
+      "id": "mal:62479",
       "type": "series",
-      "name": "Wingman",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/75183l.jpg",
+      "name": "Doraemon (1979) Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/1884/152023l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:6636",
+      "type": "series",
+      "name": "Super High Speed Galvion",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/56453l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1984"
     },
     {
-      "id": "mal:1748",
+      "id": "mal:2714",
       "type": "series",
-      "name": "Piyoko ni Omakase pyo!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1714/154718l.jpg",
+      "name": "Graduation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1855/96094l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "1995"
     },
     {
-      "id": "mal:1582",
+      "id": "mal:5476",
       "type": "series",
-      "name": "Submarine 707R",
-      "poster": "https://cdn.myanimelist.net/images/anime/1566/133563l.jpg",
+      "name": "Marvelous Melmo",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/28682l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "1971"
     },
     {
-      "id": "mal:1959",
+      "id": "mal:3460",
       "type": "series",
-      "name": "Wild 7",
-      "poster": "https://cdn.myanimelist.net/images/anime/1164/134100l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:1949",
-      "type": "series",
-      "name": "Mahou no Chocolate",
-      "poster": "https://cdn.myanimelist.net/images/anime/1055/112163l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:1641",
-      "type": "series",
-      "name": "Iron Virgin Jun",
-      "poster": "https://cdn.myanimelist.net/images/anime/1613/99931l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:4211",
-      "type": "series",
-      "name": "Hareluya II Boy",
-      "poster": "https://cdn.myanimelist.net/images/anime/1232/111306l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:6229",
-      "type": "series",
-      "name": "Konpeki no Kantai",
-      "poster": "https://cdn.myanimelist.net/images/anime/1215/93008l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:3345",
-      "type": "series",
-      "name": "Mikan Enikki",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/29836l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:5834",
-      "type": "series",
-      "name": "Kyojin no Hoshi",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/59519l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1968"
-    },
-    {
-      "id": "mal:1708",
-      "type": "series",
-      "name": "Beast Fighter: The Apocalypse",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/1708l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:3196",
-      "type": "series",
-      "name": "Wakakusa no Charlotte",
-      "poster": "https://cdn.myanimelist.net/images/anime/1853/156085l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1977"
-    },
-    {
-      "id": "mal:2423",
-      "type": "movie",
-      "name": "Grey: Digital Target",
-      "poster": "https://cdn.myanimelist.net/images/anime/1301/94928l.jpg",
+      "name": "Bosco Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/28561l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1986"
     },
     {
-      "id": "mal:2384",
+      "id": "mal:5618",
       "type": "series",
-      "name": "Demon Fighter Kocho",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/22356l.jpg",
+      "name": "Dokonjou Gaeru",
+      "poster": "https://cdn.myanimelist.net/images/anime/1637/134645l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "1972"
     },
     {
-      "id": "mal:6975",
+      "id": "mal:4537",
       "type": "series",
-      "name": "Koro's Big Day Out",
-      "poster": "https://cdn.myanimelist.net/images/anime/1624/159181l.jpg",
+      "name": "Yagami-kun no Katei no Jijou",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/8713l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:3313",
+      "type": "series",
+      "name": "Montana Jones",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/5303l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:8464",
+      "type": "series",
+      "name": "Pants no Ana: Mambo de Ganbo!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1039/144949l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:2082",
+      "type": "series",
+      "name": "Marriage",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/25672l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:5014",
+      "type": "series",
+      "name": "Sango Shou Densetsu: Aoi Umi no Elfie",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/53613l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:1058",
+      "type": "series",
+      "name": "Moeyo Ken",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/29756l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:9043",
+      "type": "series",
+      "name": "Majuu Sensen",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/25037l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:8215",
+      "type": "series",
+      "name": "Genji Tsuushin Agedama",
+      "poster": "https://cdn.myanimelist.net/images/anime/1740/151585l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1986",
+      "type": "series",
+      "name": "Dangard Ace",
+      "poster": "https://cdn.myanimelist.net/images/anime/1416/143968l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "mal:35952",
+      "type": "series",
+      "name": "Devilman Memorial",
+      "poster": "https://cdn.myanimelist.net/images/anime/1713/106970l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:3661",
+      "type": "series",
+      "name": "Joker: Marginal City",
+      "poster": "https://cdn.myanimelist.net/images/anime/1399/99242l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:5217",
+      "type": "series",
+      "name": "Goal Field Hunter",
+      "poster": "https://cdn.myanimelist.net/images/anime/1560/154856l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
     }
   ]
 }

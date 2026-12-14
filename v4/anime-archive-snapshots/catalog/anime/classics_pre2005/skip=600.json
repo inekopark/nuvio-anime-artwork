@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:1921",
-      "type": "movie",
-      "name": "Urusei Yatsura Movie 2: Beautiful Dreamer",
-      "poster": "https://cdn.myanimelist.net/images/anime/1999/98665l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "mal:380",
+      "id": "mal:2500",
       "type": "series",
-      "name": "Mysterious Play OVA",
-      "poster": "https://cdn.myanimelist.net/images/anime/1171/92443l.jpg",
+      "name": "The Cockpit",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/18697l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:621",
+      "id": "mal:3044",
       "type": "series",
-      "name": "Nightwalker: The Midnight Detective",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/31985l.jpg",
+      "name": "Astro Boy (1980)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1967/129099l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "1980"
     },
     {
-      "id": "mal:1143",
+      "id": "mal:3135",
       "type": "series",
-      "name": ".hack//Intermezzo",
-      "poster": "https://cdn.myanimelist.net/images/anime/1844/131542l.jpg",
+      "name": "Dragon's Heaven",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/33209l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "1988"
     },
     {
-      "id": "mal:1685",
+      "id": "mal:2400",
       "type": "series",
-      "name": "Duel Masters",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/21506l.jpg",
+      "name": "Ghost Sweeper Mikami",
+      "poster": "https://cdn.myanimelist.net/images/anime/1979/105878l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:792",
-      "type": "movie",
-      "name": "Ranma ½: The Movie 2 - The Battle of Togenkyo: Rescue the Brides!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1855/95323l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:624",
+      "id": "mal:346",
       "type": "series",
-      "name": "Mouse",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/75507l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:391",
-      "type": "series",
-      "name": "Tales of Phantasia",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/78319l.jpg",
+      "name": "Double Wish",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/346l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:888",
+      "id": "mal:682",
       "type": "series",
-      "name": "Candidate for Goddesses",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/75472l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:352",
-      "type": "series",
-      "name": "Motto! Ojamajo Doremi",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/36629l.jpg",
+      "name": "Angel Tales",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/21092l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:6714",
+      "id": "mal:426",
       "type": "series",
-      "name": "Dragon Ball Z: Gather Together! Goku's World",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/55203l.jpg",
+      "name": "Legend of the Crystals: Final Fantasy",
+      "poster": "https://cdn.myanimelist.net/images/anime/1204/152080l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1992"
+      "releaseInfo": "1994"
     },
     {
-      "id": "mal:2547",
+      "id": "mal:2513",
       "type": "series",
-      "name": "A Little Princess Sara",
-      "poster": "https://cdn.myanimelist.net/images/anime/1102/147304l.jpg",
+      "name": "Detective Conan OVA 03: Conan and Heiji and the Vanished Boy",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/72319l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1985"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:127",
+      "id": "mal:6016",
       "type": "series",
-      "name": "Gate Keepers",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/15226l.jpg",
+      "name": "The Guyver: Bio-Booster Armor",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/13102l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "1989"
     },
     {
-      "id": "mal:976",
+      "id": "mal:1492",
       "type": "series",
-      "name": "Yokohama Kaidashi Kikou: Quiet Country Cafe",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/23055l.jpg",
+      "name": "Project ARMS",
+      "poster": "https://cdn.myanimelist.net/images/anime/1197/92994l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:1301",
-      "type": "movie",
-      "name": "Galaxy Express 999",
-      "poster": "https://cdn.myanimelist.net/images/anime/1495/160574l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1979"
-    },
-    {
-      "id": "mal:1567",
+      "id": "mal:1225",
       "type": "series",
-      "name": "Mysterious Thief Saint Tail",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/46607l.jpg",
+      "name": "3x3 Eyes: Legend of the Divine Demon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1288/120666l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1995"
     },
     {
-      "id": "mal:2829",
+      "id": "mal:311",
       "type": "series",
-      "name": "Sans Famille",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/26250l.jpg",
+      "name": "Aim for the Ace!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1414/91264l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "1973"
     },
     {
-      "id": "mal:3032",
-      "type": "movie",
-      "name": "Digimon Tamers: Battle of Adventurers",
-      "poster": "https://cdn.myanimelist.net/images/anime/1886/151065l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:1086",
+      "id": "mal:8",
       "type": "series",
-      "name": "Mars Daybreak",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/74046l.jpg",
+      "name": "Beet the Vandel Buster",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/21569l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:526",
+      "id": "mal:909",
       "type": "series",
-      "name": "Please Save My Earth",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/25035l.jpg",
+      "name": "Geneshaft",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/76287l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1327",
+      "type": "series",
+      "name": "Blue Legend Shoot!",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/75214l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:1844",
+      "type": "series",
+      "name": "CLAMP School Detectives",
+      "poster": "https://cdn.myanimelist.net/images/anime/1709/111109l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:1357",
+      "type": "series",
+      "name": "New Fist of the North Star",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/2901l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2903",
+      "type": "series",
+      "name": "Charge!! Men's Private School",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/60397l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:261",
+      "type": "series",
+      "name": "Happy☆Lesson Advance",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/75575l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1279",
+      "type": "series",
+      "name": "The Mysterious Cities of Gold",
+      "poster": "https://cdn.myanimelist.net/images/anime/1936/134369l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
     }
   ]
 }

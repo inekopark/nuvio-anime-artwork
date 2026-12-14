@@ -1,162 +1,162 @@
 {
   "metas": [
     {
-      "id": "mal:13299",
+      "id": "mal:23699",
       "type": "series",
-      "name": "Houkago no Tinker Bell",
-      "poster": "https://cdn.myanimelist.net/images/anime/1150/134349l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:3936",
-      "type": "series",
-      "name": "Superbook 2",
-      "poster": "https://cdn.myanimelist.net/images/anime/1325/156217l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1983"
-    },
-    {
-      "id": "mal:2575",
-      "type": "series",
-      "name": "Don Chuck Stories",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/60421l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1975"
-    },
-    {
-      "id": "mal:5303",
-      "type": "movie",
-      "name": "Xabungle Graffiti",
-      "poster": "https://cdn.myanimelist.net/images/anime/1555/90528l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1983"
-    },
-    {
-      "id": "mal:749",
-      "type": "series",
-      "name": "Nanami-chan",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/64205l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:17959",
-      "type": "movie",
-      "name": "Tetsuwan Atom: Atom Tanjou no Himitsu",
-      "poster": "https://cdn.myanimelist.net/images/anime/1821/157368l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:4332",
-      "type": "series",
-      "name": "Seigi wo Aisuru Mono Gekkou Kamen",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/31675l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "mal:3280",
-      "type": "series",
-      "name": "Kinnikuman: Kessen! Shichinin no Choujin tai Uchuu Nobushi",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/19112l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "mal:9521",
-      "type": "movie",
-      "name": "Tie Shan Gongzhu",
-      "poster": "https://cdn.myanimelist.net/images/anime/1951/150571l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1941"
-    },
-    {
-      "id": "mal:7027",
-      "type": "movie",
-      "name": "Manga",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/16397l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1977"
-    },
-    {
-      "id": "mal:4452",
-      "type": "series",
-      "name": "Hoshikuzu Paradise",
-      "poster": "https://cdn.myanimelist.net/images/anime/1993/116187l.jpg",
+      "name": "Kumo ni Noru",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/61363l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1991"
     },
     {
-      "id": "mal:36145",
+      "id": "mal:30468",
       "type": "series",
-      "name": "Tottoko Hamtarou: Anime Dechu!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1587/121507l.jpg",
+      "name": "My Melody in Little Red Riding Hood",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/72890l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:22491",
+      "type": "series",
+      "name": "Hello Kitty & Mimmy in King Midas' Donkey Ears",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/58709l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:20237",
+      "type": "series",
+      "name": "Anime Document: München e no Michi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1279/148686l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "mal:7452",
+      "type": "series",
+      "name": "Mini Moni Yaru no da Pyon!",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/17812l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:7448",
+      "type": "series",
+      "name": "Pacusi",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/17804l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:40349",
+      "type": "series",
+      "name": "Shounen Sunday CM: All-Star Total Appearance",
+      "poster": "https://cdn.myanimelist.net/images/anime/1856/102860l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
-      "id": "mal:2805",
+      "id": "mal:50176",
       "type": "series",
-      "name": "Onegai! Samia Don",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/71569l.jpg",
+      "name": "Virtually Real: Cybervenus FeiFei",
+      "poster": "https://cdn.myanimelist.net/images/anime/1765/118910l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1985"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:15579",
+      "id": "mal:20117",
       "type": "series",
-      "name": "Shinkai Densetsu Meremanoid",
-      "poster": "https://cdn.myanimelist.net/images/anime/1972/94176l.jpg",
+      "name": "Kotowaza House",
+      "poster": "https://cdn.myanimelist.net/images/anime/1714/158303l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "1987"
     },
     {
-      "id": "mal:10751",
+      "id": "mal:32448",
       "type": "series",
-      "name": "Kikou Kai Galient OVA",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/29726l.jpg",
+      "name": "Kirin Ashita no Calendar",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/77873l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1986"
+      "releaseInfo": "1980"
     },
     {
-      "id": "mal:17991",
+      "id": "mal:24085",
       "type": "series",
-      "name": "Super Real Mahjong: Kasumi Miki Shouko no Hajimemashite",
-      "poster": "https://cdn.myanimelist.net/images/anime/1008/97296l.jpg",
+      "name": "Shura ga Yuku",
+      "poster": "https://cdn.myanimelist.net/images/anime/1109/161149l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1990"
+      "releaseInfo": "1994"
     },
     {
-      "id": "mal:9535",
-      "type": "movie",
-      "name": "Gongitsune",
-      "poster": "https://cdn.myanimelist.net/images/anime/1334/112728l.jpg",
+      "id": "mal:19873",
+      "type": "series",
+      "name": "Marude Dameo",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/52971l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1985"
+      "releaseInfo": "1991"
     },
     {
-      "id": "mal:2731",
+      "id": "mal:8879",
       "type": "series",
-      "name": "Shishunki Bishoujo Gattai Robo Z-Mind",
-      "poster": "https://cdn.myanimelist.net/images/anime/1005/117901l.jpg",
+      "name": "Dolphin Ouji",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/24629l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1965"
     },
     {
-      "id": "mal:8285",
+      "id": "mal:7124",
       "type": "series",
-      "name": "Ai no Senshi Rainbowman",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/21465l.jpg",
+      "name": "Madou King Granzort: Bouken-hen",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/16692l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1982"
+      "releaseInfo": "1992"
     },
     {
-      "id": "mal:10481",
+      "id": "mal:3180",
       "type": "series",
-      "name": "Princess Connection",
-      "poster": "https://cdn.myanimelist.net/images/anime/1579/112673l.jpg",
+      "name": "Manga Aesop Monogatari (TV)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1614/156229l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:17977",
+      "type": "series",
+      "name": "Kiki to Lala no Hakuchouza no Ohimesama",
+      "poster": "https://cdn.myanimelist.net/images/anime/1450/144657l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:17088",
+      "type": "series",
+      "name": "Little Dino Dooly",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/45785l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:13553",
+      "type": "series",
+      "name": "Twin",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/37707l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:26303",
+      "type": "series",
+      "name": "Cello Hiki no Gauche (OVA)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1956/160774l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:18747",
+      "type": "series",
+      "name": "Hotaru Kagayaku",
+      "poster": "https://cdn.myanimelist.net/images/anime/1344/96170l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1991"
     }

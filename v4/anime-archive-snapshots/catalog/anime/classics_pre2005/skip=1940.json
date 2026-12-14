@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:1768",
+      "id": "mal:4855",
       "type": "series",
-      "name": "Kikaider 01: The Animation",
-      "poster": "https://cdn.myanimelist.net/images/anime/1043/100239l.jpg",
+      "name": "Fuuma no Kojirou: Seiken Sensou-hen",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/9384l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1990"
     },
     {
-      "id": "mal:2974",
+      "id": "mal:2428",
       "type": "series",
-      "name": "The Humanoid",
-      "poster": "https://cdn.myanimelist.net/images/anime/1563/96475l.jpg",
+      "name": "Unico: Black Cloud White Feather",
+      "poster": "https://cdn.myanimelist.net/images/anime/1470/111870l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:3640",
+      "type": "series",
+      "name": "Alice",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/6246l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:52159",
+      "type": "series",
+      "name": "Slam Dunk: Ketsui no Shouhoku Basket-bu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1208/124649l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:6452",
+      "type": "series",
+      "name": "Macron One",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/14674l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:2095",
+      "type": "series",
+      "name": "Salamander",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/27161l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:4199",
+      "type": "series",
+      "name": "Entaku no Kishi Monogatari: Moero Arthur",
+      "poster": "https://cdn.myanimelist.net/images/anime/1064/154099l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:11799",
+      "type": "series",
+      "name": "The Green Cat",
+      "poster": "https://cdn.myanimelist.net/images/anime/1619/112107l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:3264",
+      "type": "series",
+      "name": "Lemon Angel (1988/II)",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/5174l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:2256",
+      "type": "series",
+      "name": "Dancougar: Requiem for Victims",
+      "poster": "https://cdn.myanimelist.net/images/anime/1592/92618l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1986"
     },
     {
-      "id": "mal:1394",
+      "id": "mal:42441",
       "type": "series",
-      "name": "Future GPX Cyber Formula Saga",
-      "poster": "https://cdn.myanimelist.net/images/anime/1344/93011l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:4617",
-      "type": "series",
-      "name": "Seven Cities Story: Arctic Front",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/24572l.jpg",
+      "name": "Bishoujo Senshi Sailor Moon S: Kotaete Moon Call!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1504/158316l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1994"
     },
     {
-      "id": "mal:1393",
+      "id": "mal:18603",
       "type": "series",
-      "name": "Future GPX Cyber Formula Zero",
-      "poster": "https://cdn.myanimelist.net/images/anime/1994/153970l.jpg",
+      "name": "Kennosuke-sama",
+      "poster": "https://cdn.myanimelist.net/images/anime/1521/94554l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:12769",
+      "type": "series",
+      "name": "Yumemakura Baku Twilight Gekijou",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/35855l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:38372",
+      "type": "series",
+      "name": "Magic Knight Rayearth Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/1439/160469l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1994"
     },
     {
-      "id": "mal:6245",
+      "id": "mal:5647",
       "type": "series",
-      "name": "Spirit of Wonder: China-san Short Stories",
-      "poster": "https://cdn.myanimelist.net/images/anime/1448/116730l.jpg",
+      "name": "Doukyuusei 2 Special: Sotsugyousei",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/11674l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:4067",
+      "id": "mal:16261",
       "type": "series",
-      "name": "Shin Megami Tensei Devil Children",
-      "poster": "https://cdn.myanimelist.net/images/anime/1812/96501l.jpg",
+      "name": "Arisa☆Good Luck",
+      "poster": "https://cdn.myanimelist.net/images/anime/1259/135603l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:3624",
+      "id": "mal:35102",
       "type": "series",
-      "name": "Once Upon a Time... Life",
-      "poster": "https://cdn.myanimelist.net/images/anime/1814/152161l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:2051",
-      "type": "series",
-      "name": "Blue Sonnet",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/41071l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:1188",
-      "type": "series",
-      "name": "Momoiro Sisters",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/15422l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:5904",
-      "type": "series",
-      "name": "B.B. Fish",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/39325l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:315",
-      "type": "movie",
-      "name": "A Chinese Ghost Story",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/28202l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:11897",
-      "type": "series",
-      "name": "Battle of Clay",
-      "poster": "https://cdn.myanimelist.net/images/anime/1819/161432l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:3399",
-      "type": "series",
-      "name": "God Mars",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/21725l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1981"
-    },
-    {
-      "id": "mal:33145",
-      "type": "series",
-      "name": "Detective Conan: Chase the Mysterious Comet Monster!",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/81490l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:3026",
-      "type": "series",
-      "name": "Compiler",
-      "poster": "https://cdn.myanimelist.net/images/anime/1989/94225l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:2622",
-      "type": "series",
-      "name": "Big Wars",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/72814l.jpg",
+      "name": "Hinamatsuri (OVA)",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/84695l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1993"
     },
     {
-      "id": "mal:1284",
+      "id": "mal:3671",
       "type": "series",
-      "name": "Jewel BEM Hunter Lime",
-      "poster": "https://cdn.myanimelist.net/images/anime/1936/93963l.jpg",
+      "name": "Genesis Climber Mospeada: Love, Live, Alive",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/6391l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "1985"
     },
     {
-      "id": "mal:3461",
+      "id": "mal:10036",
       "type": "series",
-      "name": "Ellcia",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/5763l.jpg",
+      "name": "Please Save My Earth: The Passing of the Golden Age",
+      "poster": "https://cdn.myanimelist.net/images/anime/1315/154143l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2806",
+      "type": "series",
+      "name": "Yadamon: Magical Dreamer",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/82764l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:3398",
-      "type": "series",
-      "name": "Hurricane Polymar: Holy Blood",
-      "poster": "https://cdn.myanimelist.net/images/anime/1221/142865l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
     }
   ]
 }

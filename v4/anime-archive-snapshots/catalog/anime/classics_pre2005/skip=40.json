@@ -1,118 +1,6 @@
 {
   "metas": [
     {
-      "id": "mal:268",
-      "type": "series",
-      "name": "Golden Boy",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/62867l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:185",
-      "type": "series",
-      "name": "Initial D First Stage",
-      "poster": "https://cdn.myanimelist.net/images/anime/1384/127972l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:66",
-      "type": "series",
-      "name": "Azumanga Daioh: The Animation",
-      "poster": "https://cdn.myanimelist.net/images/anime/1066/117358l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:481",
-      "type": "series",
-      "name": "Yu-Gi-Oh!",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/77055l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:467",
-      "type": "series",
-      "name": "Ghost in the Shell: Stand Alone Complex",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/50857l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:552",
-      "type": "series",
-      "name": "Digimon: Digital Monsters",
-      "poster": "https://cdn.myanimelist.net/images/anime/1471/99249l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:530",
-      "type": "series",
-      "name": "Sailor Moon",
-      "poster": "https://cdn.myanimelist.net/images/anime/1440/92258l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:572",
-      "type": "movie",
-      "name": "Nausicaä of the Valley of the Wind",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/75914l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "mal:5",
-      "type": "movie",
-      "name": "Cowboy Bebop: The Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/1439/93480l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:585",
-      "type": "movie",
-      "name": "Whisper of the Heart",
-      "poster": "https://cdn.myanimelist.net/images/anime/1764/138714l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:384",
-      "type": "series",
-      "name": "Gantz",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/5998l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:154",
-      "type": "series",
-      "name": "Shaman King",
-      "poster": "https://cdn.myanimelist.net/images/anime/1722/99235l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:57",
-      "type": "series",
-      "name": "Beck: Mongolian Chop Squad",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/11636l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:235",
-      "type": "series",
-      "name": "Case Closed",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/75199l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
       "id": "mal:820",
       "type": "series",
       "name": "Legend of the Galactic Heroes",
@@ -159,6 +47,118 @@
       "poster": "https://cdn.myanimelist.net/images/anime/12/86890l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:72",
+      "type": "series",
+      "name": "Full Metal Panic? Fumoffu",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/75260l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:26",
+      "type": "series",
+      "name": "Texhnolyze",
+      "poster": "https://cdn.myanimelist.net/images/anime/1027/131977l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:44",
+      "type": "series",
+      "name": "Samurai X: Trust and Betrayal",
+      "poster": "https://cdn.myanimelist.net/images/anime/1656/137618l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:210",
+      "type": "series",
+      "name": "Ranma ½",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/6441l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:329",
+      "type": "series",
+      "name": "Planetes",
+      "poster": "https://cdn.myanimelist.net/images/anime/1209/142900l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:189",
+      "type": "series",
+      "name": "Love Hina",
+      "poster": "https://cdn.myanimelist.net/images/anime/1153/99366l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:239",
+      "type": "series",
+      "name": "Gankutsuou: The Count of Monte Cristo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1910/138560l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:550",
+      "type": "series",
+      "name": "Yu☆Gi☆Oh!",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/47487l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:186",
+      "type": "series",
+      "name": "Initial D Second Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/12750l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:1281",
+      "type": "series",
+      "name": "Ghost Stories",
+      "poster": "https://cdn.myanimelist.net/images/anime/1414/112029l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:145",
+      "type": "series",
+      "name": "His and Her Circumstances",
+      "poster": "https://cdn.myanimelist.net/images/anime/1222/108880l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:440",
+      "type": "series",
+      "name": "Revolutionary Girl Utena",
+      "poster": "https://cdn.myanimelist.net/images/anime/1078/95285l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:801",
+      "type": "series",
+      "name": "Ghost in the Shell: Stand Alone Complex 2nd GIG",
+      "poster": "https://cdn.myanimelist.net/images/anime/1646/135390l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:60",
+      "type": "series",
+      "name": "Chrono Crusade",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/14141l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
     }
   ]
 }

@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:1358",
-      "type": "movie",
-      "name": "Fist of the North Star: The Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/25067l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:1762",
+      "id": "mal:1231",
       "type": "series",
-      "name": "The Heroic Legend of Arslan",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/22254l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:2724",
-      "type": "series",
-      "name": "Daicon Opening Animations",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/3673l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1981"
-    },
-    {
-      "id": "mal:1952",
-      "type": "series",
-      "name": "Night Warriors: Darkstalkers' Revenge",
-      "poster": "https://cdn.myanimelist.net/images/anime/1078/131326l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:1764",
-      "type": "movie",
-      "name": "Slam Dunk (Movie)",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/31927l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:275",
-      "type": "series",
-      "name": "Love♥Love?",
-      "poster": "https://cdn.myanimelist.net/images/anime/1064/149848l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:292",
-      "type": "series",
-      "name": "Hoop Days",
-      "poster": "https://cdn.myanimelist.net/images/anime/1141/109328l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:1468",
-      "type": "series",
-      "name": "Baoh the Visitor",
-      "poster": "https://cdn.myanimelist.net/images/anime/1274/112464l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:303",
-      "type": "series",
-      "name": "Oh! My Goddess: The Adventures of Mini-Goddess",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/303l.jpg",
+      "name": "Saber Marionette J to X",
+      "poster": "https://cdn.myanimelist.net/images/anime/1773/94167l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1998"
     },
     {
-      "id": "mal:365",
+      "id": "mal:1792",
       "type": "series",
-      "name": "Fake",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/25196l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:2263",
-      "type": "series",
-      "name": "Sonic the Hedgehog: The Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/1843/124074l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:2488",
-      "type": "series",
-      "name": "Mei and the Baby Cat Bus",
-      "poster": "https://cdn.myanimelist.net/images/anime/1034/99602l.jpg",
+      "name": "Overman King Gainer",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/44135l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:869",
-      "type": "movie",
-      "name": "Slayers Return",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/34997l.jpg",
+      "id": "mal:1190",
+      "type": "series",
+      "name": "Prince of Tennis: A Day of the Survival Mountain",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/4471l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:4052",
+      "id": "mal:833",
       "type": "series",
-      "name": "Medabots Spirits",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/19960l.jpg",
+      "name": "Super Heavy God Gravion",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/75166l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1450",
+      "type": "series",
+      "name": "Brigadoon",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/75820l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2000"
     },
     {
-      "id": "mal:3665",
+      "id": "mal:1280",
       "type": "series",
-      "name": "Legend of the Galactic Heroes Gaiden (1999)",
-      "poster": "https://cdn.myanimelist.net/images/anime/1682/134157l.jpg",
+      "name": "Devil Hunter Yohko",
+      "poster": "https://cdn.myanimelist.net/images/anime/1276/97039l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1990"
     },
     {
-      "id": "mal:1127",
+      "id": "mal:842",
       "type": "series",
-      "name": "UFO Ultramaiden Valkyrie",
-      "poster": "https://cdn.myanimelist.net/images/anime/1787/133829l.jpg",
+      "name": "Ushio and Tora",
+      "poster": "https://cdn.myanimelist.net/images/anime/1582/127097l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1992"
     },
     {
-      "id": "mal:117",
+      "id": "mal:1573",
       "type": "series",
-      "name": "El Hazard: The Magnificent World",
-      "poster": "https://cdn.myanimelist.net/images/anime/1893/128632l.jpg",
+      "name": "Zenki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1014/98589l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1995"
     },
     {
-      "id": "mal:7304",
+      "id": "mal:284",
       "type": "series",
-      "name": "Detective Conan Movie 08: Time Travel of the Silver Sky Recap",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/17583l.jpg",
+      "name": "Area 88 (TV)",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/75571l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:541",
+      "id": "mal:1126",
       "type": "series",
-      "name": "Tenchi Muyo! Ryo-Ohki 3rd Season",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/31587l.jpg",
+      "name": "Figure 17: Tsubasa & Hikaru",
+      "poster": "https://cdn.myanimelist.net/images/anime/1862/133787l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:4874",
+      "type": "series",
+      "name": "Pokémon: Pikachu's Winter Vacation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1052/97380l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:271",
+      "type": "series",
+      "name": "Gad Guard",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/12863l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:1171",
+      "id": "mal:1341",
       "type": "series",
-      "name": "Slayers Excellent",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/34993l.jpg",
+      "name": "Violence Jack: Slumking",
+      "poster": "https://cdn.myanimelist.net/images/anime/1152/121840l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:769",
+      "type": "series",
+      "name": "Burn-Up W: On the Case & In your Face",
+      "poster": "https://cdn.myanimelist.net/images/anime/1805/96595l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1085",
+      "type": "series",
+      "name": "Interlude",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/75602l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1398",
+      "type": "series",
+      "name": "Macross Dynamite 7",
+      "poster": "https://cdn.myanimelist.net/images/anime/1529/119272l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:183",
+      "type": "series",
+      "name": "Whistle!",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/17885l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:22695",
+      "type": "series",
+      "name": "Dragon Ball Z: Summer Vacation Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/1646/153063l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:438",
+      "type": "series",
+      "name": "Phantom: The Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/75176l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1348",
+      "type": "series",
+      "name": "Bubblegum Crash",
+      "poster": "https://cdn.myanimelist.net/images/anime/1386/145721l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
     }
   ]
 }

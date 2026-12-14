@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:8503",
+      "id": "mal:20505",
       "type": "series",
-      "name": "Fushigi Mahou Fun Fun Pharmacy",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/49799l.jpg",
+      "name": "Everlasting Heart",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/54461l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1314",
+      "type": "series",
+      "name": "DT Eightron",
+      "poster": "https://cdn.myanimelist.net/images/anime/1053/138466l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1998"
     },
     {
-      "id": "mal:2100",
-      "type": "movie",
-      "name": "Silent Möbius 2",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/46951l.jpg",
+      "id": "mal:6374",
+      "type": "series",
+      "name": "Eagle Riders",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/45632l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1992"
+      "releaseInfo": "1978"
     },
     {
-      "id": "mal:1102",
+      "id": "mal:5715",
       "type": "series",
-      "name": "Urda",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/33543l.jpg",
+      "name": "Arcade Gamer Fubuki: Paradise Beyond the Wall",
+      "poster": "https://cdn.myanimelist.net/images/anime/1896/141923l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1753",
+      "type": "series",
+      "name": "Di Gi Charat: Kuchi Kara Bazooka",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/57017l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:6184",
+      "id": "mal:2318",
       "type": "series",
-      "name": "Makaryuudo Demon Hunter",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/69053l.jpg",
+      "name": "Dog Soldier",
+      "poster": "https://cdn.myanimelist.net/images/anime/1512/99210l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1989"
     },
     {
-      "id": "mal:1162",
+      "id": "mal:13287",
       "type": "series",
-      "name": "Maze: The Mega-Burst Space OVA",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/6944l.jpg",
+      "name": "Galaxy Angel Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/37189l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "2002"
     },
     {
-      "id": "mal:2895",
-      "type": "movie",
-      "name": "The Whale Hunt",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/4067l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:1873",
+      "id": "mal:5343",
       "type": "series",
-      "name": "Plastic Model Wrestling Sanshiro",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/1873l.jpg",
+      "name": "Monkey Punch: Manga Katsudou Daishashin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1587/122361l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1983"
+      "releaseInfo": "2004"
     },
     {
-      "id": "mal:2527",
+      "id": "mal:2146",
       "type": "series",
-      "name": "The Adventures of Kotetsu",
-      "poster": "https://cdn.myanimelist.net/images/anime/1975/97124l.jpg",
+      "name": "Canary",
+      "poster": "https://cdn.myanimelist.net/images/anime/1133/148875l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "2002"
     },
     {
-      "id": "mal:2484",
+      "id": "mal:3878",
       "type": "series",
-      "name": "Gear Fighter Dendoh",
-      "poster": "https://cdn.myanimelist.net/images/anime/1665/154597l.jpg",
+      "name": "Mahou Shoujo Lalabel",
+      "poster": "https://cdn.myanimelist.net/images/anime/1101/160340l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "1980"
     },
     {
-      "id": "mal:2584",
+      "id": "mal:2316",
       "type": "series",
-      "name": "Armored Trooper Votoms: Big Battle",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/24534l.jpg",
+      "name": "Akakichi no Eleven",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/23205l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1986"
+      "releaseInfo": "1970"
     },
     {
-      "id": "mal:2300",
+      "id": "mal:2079",
       "type": "series",
-      "name": "Tekkaman Blade: Twin Blood",
-      "poster": "https://cdn.myanimelist.net/images/anime/1019/92235l.jpg",
+      "name": "Majuu Senshi Luna Varga",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/29832l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "1991"
     },
     {
-      "id": "mal:2745",
+      "id": "mal:5274",
       "type": "series",
-      "name": "Hell Teacher Nube",
-      "poster": "https://cdn.myanimelist.net/images/anime/1091/103240l.jpg",
+      "name": "Magical★Taruruuto-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1171/154886l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "1990"
     },
     {
-      "id": "mal:8839",
-      "type": "movie",
-      "name": "Gundam Neo Experience 0087: Green Divers",
-      "poster": "https://cdn.myanimelist.net/images/anime/1550/150205l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:661",
+      "id": "mal:5043",
       "type": "series",
-      "name": "Kakyuusei: Elf Version",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/20194l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:3306",
-      "type": "series",
-      "name": "Aoki Honoo",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/25644l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:2068",
-      "type": "series",
-      "name": "Genesis Survivor Gaiarth",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/29905l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:3035",
-      "type": "series",
-      "name": "Sonic Soldier Borgman",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/23045l.jpg",
+      "name": "Hurricane Live! 2032",
+      "poster": "https://cdn.myanimelist.net/images/anime/1936/152384l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1988"
     },
     {
-      "id": "mal:832",
+      "id": "mal:1027",
       "type": "series",
-      "name": "Ginsoukikou Ordian",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/15415l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:810",
-      "type": "series",
-      "name": "Android Announcer Maico 2010",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/30397l.jpg",
+      "name": "Psychic Force",
+      "poster": "https://cdn.myanimelist.net/images/anime/1091/94164l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1998"
     },
     {
-      "id": "mal:3807",
+      "id": "mal:1677",
       "type": "series",
-      "name": "Alpenrose",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/6776l.jpg",
+      "name": "Cosmo Warrior Zero - Hunt for Young Harlock",
+      "poster": "https://cdn.myanimelist.net/images/anime/1102/100986l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1985"
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:2015",
+      "type": "series",
+      "name": "Wind: A Breath of Heart",
+      "poster": "https://cdn.myanimelist.net/images/anime/1262/143592l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:8194",
+      "type": "series",
+      "name": "Akuma-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1523/148322l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:2482",
+      "type": "series",
+      "name": "Good Morning Althea",
+      "poster": "https://cdn.myanimelist.net/images/anime/1980/97311l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:15961",
+      "type": "series",
+      "name": "Shakotan★Boogie",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/43517l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
     }
   ]
 }

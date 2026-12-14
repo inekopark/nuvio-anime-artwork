@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:652",
+      "id": "mal:1431",
       "type": "series",
-      "name": "Galaxy Angel Z",
-      "poster": "https://cdn.myanimelist.net/images/anime/1747/106205l.jpg",
+      "name": "Lupin III: The Columbus Files",
+      "poster": "https://cdn.myanimelist.net/images/anime/1143/134195l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:1746",
+      "id": "mal:2290",
       "type": "series",
-      "name": "Zoids Fuzors",
-      "poster": "https://cdn.myanimelist.net/images/anime/1891/133231l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:3626",
-      "type": "series",
-      "name": "Mobile Suit Gundam Wing: Operation Meteor",
-      "poster": "https://cdn.myanimelist.net/images/anime/1114/118424l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:2389",
-      "type": "series",
-      "name": "Gatchaman",
-      "poster": "https://cdn.myanimelist.net/images/anime/1542/144150l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "mal:2611",
-      "type": "movie",
-      "name": "Panda! Go Panda!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1209/90479l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "mal:344",
-      "type": "series",
-      "name": "Twin Spica",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/73986l.jpg",
+      "name": "Superflat Monogram",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/23729l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:1020",
+      "id": "mal:5845",
       "type": "series",
-      "name": "Mirage of Blaze: Rebels of the River Edge",
-      "poster": "https://cdn.myanimelist.net/images/anime/1821/138404l.jpg",
+      "name": "Pokémon: Pikachu's Summer Festival!",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/12259l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:3125",
+      "id": "mal:2526",
       "type": "series",
-      "name": "Tokimeki Tonight",
-      "poster": "https://cdn.myanimelist.net/images/anime/1272/104468l.jpg",
+      "name": "Kirara",
+      "poster": "https://cdn.myanimelist.net/images/anime/1335/94553l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1982"
+      "releaseInfo": "2000"
     },
     {
-      "id": "mal:2454",
-      "type": "movie",
-      "name": "Kimagure Orange Road: I Want to Return to That Day",
-      "poster": "https://cdn.myanimelist.net/images/anime/1142/106021l.jpg",
+      "id": "mal:3079",
+      "type": "series",
+      "name": "Blue Comet SPT Layzner",
+      "poster": "https://cdn.myanimelist.net/images/anime/1106/91083l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1988"
+      "releaseInfo": "1985"
     },
     {
-      "id": "mal:518",
+      "id": "mal:2050",
       "type": "series",
-      "name": "Fairy Princess Minky Momo",
-      "poster": "https://cdn.myanimelist.net/images/anime/1704/105810l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1982"
-    },
-    {
-      "id": "mal:1484",
-      "type": "series",
-      "name": "Blood Reign: Curse of the Yoma",
-      "poster": "https://cdn.myanimelist.net/images/anime/1123/94526l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:1804",
-      "type": "series",
-      "name": "Here is Greenwood",
-      "poster": "https://cdn.myanimelist.net/images/anime/1760/105953l.jpg",
+      "name": "Honoo no Tenkousei",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/79406l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1991"
     },
     {
-      "id": "mal:4639",
+      "id": "mal:6209",
       "type": "series",
-      "name": "Long Life To The Ancestors",
-      "poster": "https://cdn.myanimelist.net/images/anime/1908/146500l.jpg",
+      "name": "Macross 7 Plus",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/13816l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:2544",
+      "type": "series",
+      "name": "The Swiss Family Robinson: Flone of the Mysterious Island",
+      "poster": "https://cdn.myanimelist.net/images/anime/1191/98626l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:2825",
+      "type": "series",
+      "name": "Arabian Nights: Sinbad's Adventures",
+      "poster": "https://cdn.myanimelist.net/images/anime/1061/156474l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "mal:1057",
+      "type": "series",
+      "name": "Ippatsu Kiki Musume",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/34133l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:1455",
+      "type": "series",
+      "name": "Ninja Resurrection",
+      "poster": "https://cdn.myanimelist.net/images/anime/1285/94142l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:2609",
+      "type": "series",
+      "name": "Kakyuusei (TV)",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/84837l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:6713",
+      "type": "series",
+      "name": "Ranma 1/2: Hot Song Contest",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/15423l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:1832",
+      "type": "series",
+      "name": "Hades Project Zeorymer",
+      "poster": "https://cdn.myanimelist.net/images/anime/1068/112547l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:2819",
+      "type": "series",
+      "name": "Dragon Warrior",
+      "poster": "https://cdn.myanimelist.net/images/anime/1270/114210l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1989"
     },
     {
-      "id": "mal:3060",
+      "id": "mal:799",
       "type": "series",
-      "name": "Dallos",
-      "poster": "https://cdn.myanimelist.net/images/anime/1253/116763l.jpg",
+      "name": "Heart Library",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/21207l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2089",
+      "type": "series",
+      "name": "The Super Dimension Century Orguss",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/24517l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1983"
     },
     {
-      "id": "mal:2269",
+      "id": "mal:2617",
       "type": "series",
-      "name": "Mobile Suit Gundam SEED Special Edition",
-      "poster": "https://cdn.myanimelist.net/images/anime/1637/139348l.jpg",
+      "name": "Ghiblies",
+      "poster": "https://cdn.myanimelist.net/images/anime/1679/138721l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
+      "releaseInfo": "2000"
     },
     {
-      "id": "mal:2041",
+      "id": "mal:695",
       "type": "series",
-      "name": "Super Pig",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/51421l.jpg",
+      "name": "Canvas: Sepia-iro no Motif",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/22124l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1994"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:693",
+      "id": "mal:1178",
       "type": "series",
-      "name": "Burn Up Scramble",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/75500l.jpg",
+      "name": "Detonator Orgun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1172/92855l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:13931",
-      "type": "series",
-      "name": "Bishoujo Senshi Sailor Moon: Sailor Stars - Hero Club",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/69247l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:1371",
-      "type": "series",
-      "name": "Phoenix",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/3622l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:2013",
-      "type": "movie",
-      "name": "You're Under Arrest The Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/1921/92313l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1991"
     }
   ]
 }

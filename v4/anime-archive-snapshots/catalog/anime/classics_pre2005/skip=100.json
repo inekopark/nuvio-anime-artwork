@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:61",
+      "id": "mal:114",
       "type": "series",
-      "name": "D.N.Angel",
-      "poster": "https://cdn.myanimelist.net/images/anime/1126/98904l.jpg",
+      "name": "Cromartie High School",
+      "poster": "https://cdn.myanimelist.net/images/anime/1782/130913l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:1118",
-      "type": "movie",
-      "name": "Pokémon 3: The Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/80288l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:97",
+      "id": "mal:534",
       "type": "series",
-      "name": "Last Exile",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/10888l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:195",
-      "type": "series",
-      "name": "Please Teacher!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1371/138517l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:721",
-      "type": "series",
-      "name": "Princess Tutu",
-      "poster": "https://cdn.myanimelist.net/images/anime/1145/93646l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:93",
-      "type": "series",
-      "name": "Mobile Suit Gundam SEED",
-      "poster": "https://cdn.myanimelist.net/images/anime/1792/91081l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:330",
-      "type": "series",
-      "name": "Midori Days",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/56961l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:138",
-      "type": "series",
-      "name": "Hunter x Hunter: Greed Island",
-      "poster": "https://cdn.myanimelist.net/images/anime/1902/122320l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:468",
-      "type": "movie",
-      "name": "Ghost in the Shell 2: Innocence",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/75628l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:169",
-      "type": "series",
-      "name": "Lunar Legend Tsukihime",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/20669l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:182",
-      "type": "series",
-      "name": "The Vision of Escaflowne",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/30689l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:901",
-      "type": "movie",
-      "name": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
-      "poster": "https://cdn.myanimelist.net/images/anime/1451/121524l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:257",
-      "type": "series",
-      "name": "Ikki Tousen: Battle Vixens",
-      "poster": "https://cdn.myanimelist.net/images/anime/1097/133583l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:153",
-      "type": "series",
-      "name": "The Twelve Kingdoms",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/50859l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:395",
-      "type": "series",
-      "name": "Gantz: Second Stage",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/23247l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:740",
-      "type": "series",
-      "name": "Sailor Moon R",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/740l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:400",
-      "type": "series",
-      "name": "Outlaw Star",
-      "poster": "https://cdn.myanimelist.net/images/anime/1868/145122l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:90",
-      "type": "series",
-      "name": "Mobile Suit Gundam Wing",
-      "poster": "https://cdn.myanimelist.net/images/anime/1732/154282l.jpg",
+      "name": "Slayers",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/19870l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1995"
     },
     {
-      "id": "mal:905",
-      "type": "movie",
-      "name": "Dragon Ball Z: Fusion Reborn",
-      "poster": "https://cdn.myanimelist.net/images/anime/1015/93675l.jpg",
+      "id": "mal:666",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1171/106036l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1995"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:287",
+      "id": "mal:80",
       "type": "series",
-      "name": "Baki the Grappler",
-      "poster": "https://cdn.myanimelist.net/images/anime/1782/128917l.jpg",
+      "name": "Mobile Suit Gundam",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/88524l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:25",
+      "type": "series",
+      "name": "Desert Punk",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/75536l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:743",
+      "type": "series",
+      "name": "The Ocean Waves",
+      "poster": "https://cdn.myanimelist.net/images/anime/1498/131411l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:147",
+      "type": "series",
+      "name": "Rumbling Hearts",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/10227l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:135",
+      "type": "series",
+      "name": "Hikaru no Go",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/78317l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:949",
+      "type": "series",
+      "name": "Gunbuster",
+      "poster": "https://cdn.myanimelist.net/images/anime/1303/92309l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:967",
+      "type": "series",
+      "name": "Fist of the North Star",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/18502l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:166",
+      "type": "series",
+      "name": "Samurai 7",
+      "poster": "https://cdn.myanimelist.net/images/anime/1190/95421l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:250",
+      "type": "series",
+      "name": "Zatch Bell!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1151/125951l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:137",
+      "type": "series",
+      "name": "Hunter x Hunter: Original Video Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/137l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:762",
+      "type": "series",
+      "name": "Bleach: Memories in the Rain",
+      "poster": "https://cdn.myanimelist.net/images/anime/1022/129092l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:985",
+      "type": "series",
+      "name": "Dragon Ball Z: The History of Trunks",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/10207l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:7",
+      "type": "series",
+      "name": "Witch Hunter Robin",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/19969l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1239",
+      "type": "series",
+      "name": "Sailor Moon SuperS",
+      "poster": "https://cdn.myanimelist.net/images/anime/1600/92253l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:265",
+      "type": "series",
+      "name": "Fighting Spirit: Mashiba vs. Kimura",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/64737l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:165",
+      "type": "series",
+      "name": "RahXephon",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/75168l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:123",
+      "type": "series",
+      "name": "Mysterious Play",
+      "poster": "https://cdn.myanimelist.net/images/anime/1281/101838l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
     }
   ]
 }

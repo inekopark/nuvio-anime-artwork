@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:8130",
+      "id": "mal:22645",
       "type": "series",
-      "name": "Mighty Orbots",
-      "poster": "https://cdn.myanimelist.net/images/anime/1415/92895l.jpg",
+      "name": "Kerokero Keroppi no Sora wo Tobetara",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/58985l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1984"
+      "releaseInfo": "1994"
     },
     {
-      "id": "mal:9244",
+      "id": "mal:19559",
       "type": "series",
-      "name": "Nine: Kanketsu-hen",
-      "poster": "https://cdn.myanimelist.net/images/anime/1505/148566l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "mal:3834",
-      "type": "series",
-      "name": "Starchild Chobin",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/58851l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1974"
-    },
-    {
-      "id": "mal:9519",
-      "type": "series",
-      "name": "Medaka no Gakkou",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/26327l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:4131",
-      "type": "series",
-      "name": "Twin Bee Paradise",
-      "poster": "https://cdn.myanimelist.net/images/anime/1696/97022l.jpg",
+      "name": "Otoko wa Tsurai yo: Torajirou Wasurenagusa",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/52395l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1998"
     },
     {
-      "id": "mal:16259",
+      "id": "mal:8229",
       "type": "series",
-      "name": "Inferious Wakusei Senshi Gaiden Condition Green",
-      "poster": "https://cdn.myanimelist.net/images/anime/1495/120297l.jpg",
+      "name": "On-chan, Dream Power Big Adventure!",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/21296l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1991"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:4790",
-      "type": "movie",
-      "name": "Zeno: Kagirinaki Ai ni",
-      "poster": "https://cdn.myanimelist.net/images/anime/1246/93600l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:2739",
+      "id": "mal:30767",
       "type": "series",
-      "name": "Highschool Aurabuster: Hikari no Mezame",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/3690l.jpg",
+      "name": "Wonder 3 Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/74032l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1965"
     },
     {
-      "id": "mal:1396",
+      "id": "mal:19729",
       "type": "series",
-      "name": "Future GPX Cyber Formula: Early Days Renewal",
-      "poster": "https://cdn.myanimelist.net/images/anime/1957/106760l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:10967",
-      "type": "series",
-      "name": "Circuit no Ookami II: Modena no Ken",
-      "poster": "https://cdn.myanimelist.net/images/anime/1192/90761l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:31263",
-      "type": "movie",
-      "name": "Grim",
-      "poster": "https://cdn.myanimelist.net/images/anime/1413/144597l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1985"
-    },
-    {
-      "id": "mal:7967",
-      "type": "series",
-      "name": "Hiroshima ni Ichiban Densha ga Hashitta",
-      "poster": "https://cdn.myanimelist.net/images/anime/1684/134254l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:29923",
-      "type": "movie",
-      "name": "Fukusuke",
-      "poster": "https://cdn.myanimelist.net/images/anime/1032/146623l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1957"
-    },
-    {
-      "id": "mal:27651",
-      "type": "movie",
-      "name": "Ginga Tetsudou 999: Niji no Michishirube",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/66929l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:8786",
-      "type": "series",
-      "name": "General Inakappe",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/59671l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1970"
-    },
-    {
-      "id": "mal:29411",
-      "type": "movie",
-      "name": "December Song",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/70691l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1971"
-    },
-    {
-      "id": "mal:22255",
-      "type": "movie",
-      "name": "The Bride Stripped Bare by Her Bachelors",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/58451l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "mal:7052",
-      "type": "series",
-      "name": "Shinshuu Sudama-hen",
-      "poster": "https://cdn.myanimelist.net/images/anime/1386/150991l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "mal:8415",
-      "type": "series",
-      "name": "Rainbow Samurai",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/71603l.jpg",
+      "name": "Naniwa Yuukyouden: Nekketsu!! Bakushou Mankai-hen",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/52747l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
     },
     {
-      "id": "mal:2421",
+      "id": "mal:25979",
       "type": "series",
-      "name": "Super Kuma-san",
-      "poster": "https://cdn.myanimelist.net/images/anime/1825/153145l.jpg",
+      "name": "Sheep in the Island",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/65743l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:27843",
+      "type": "series",
+      "name": "Nemurenu Yoru no Chiisana Ohanashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/67459l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:40346",
+      "type": "series",
+      "name": "Shounen Sunday CM: Tuxedo Gin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1587/102857l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:17657",
+      "type": "series",
+      "name": "Chibi Neko Tomu no Daibouken: Chikyuu wo Sukue! Nakama-tachi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1282/103938l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:28117",
+      "type": "series",
+      "name": "Tales from the Snow Country",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/68031l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:23709",
+      "type": "series",
+      "name": "The Flower and the Phoenix",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/61379l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:41822",
+      "type": "series",
+      "name": "Moldiver Ex",
+      "poster": "https://cdn.myanimelist.net/images/anime/1636/107281l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:28021",
+      "type": "series",
+      "name": "Ishii Hisaichi no Nanda Kanda Gekijou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1363/156285l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:9868",
+      "type": "series",
+      "name": "Chengyu Donghua Lang",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/27298l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:29529",
+      "type": "series",
+      "name": "Kagee Aesop Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1191/156045l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:39344",
+      "type": "series",
+      "name": "Kobo-chan Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/1909/99319l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:41504",
+      "type": "series",
+      "name": "Kaibutsu-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1349/106619l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:32629",
+      "type": "series",
+      "name": "Subarashii Sekai Ryokou: New York Tabi \"Computopia Seireki Nisennen no Monogatari\"",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1968"
+    },
+    {
+      "id": "mal:30029",
+      "type": "series",
+      "name": "Video Ehonkan Sekai Meisaku Douwa",
+      "poster": "https://cdn.myanimelist.net/images/anime/1605/139509l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:29471",
+      "type": "series",
+      "name": "Saikin Ponta",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/70831l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
     }
   ]
 }

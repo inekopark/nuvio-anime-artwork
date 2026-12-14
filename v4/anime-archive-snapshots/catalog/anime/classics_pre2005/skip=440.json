@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:2252",
+      "id": "mal:1164",
       "type": "series",
-      "name": "Devilman",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/72913l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "mal:579",
-      "type": "series",
-      "name": "Battle Programmer Shirase",
-      "poster": "https://cdn.myanimelist.net/images/anime/1561/152505l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:1593",
-      "type": "series",
-      "name": "Azumanga Web Daioh",
-      "poster": "https://cdn.myanimelist.net/images/anime/1186/139941l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:130",
-      "type": "series",
-      "name": "Saiyuki Reload",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/24719l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:2390",
-      "type": "series",
-      "name": "Kirby: Right Back at Ya!",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/22184l.jpg",
+      "name": "Rune Soldier",
+      "poster": "https://cdn.myanimelist.net/images/anime/1226/137581l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:812",
+      "id": "mal:5760",
       "type": "series",
-      "name": "Arjuna",
-      "poster": "https://cdn.myanimelist.net/images/anime/1294/133834l.jpg",
+      "name": "Dororo",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/12061l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1969"
     },
     {
-      "id": "mal:407",
+      "id": "mal:495",
       "type": "series",
-      "name": "Detective School Q",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/407l.jpg",
+      "name": "Sorcerer Hunters",
+      "poster": "https://cdn.myanimelist.net/images/anime/1607/96463l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "1995"
     },
     {
-      "id": "mal:1678",
+      "id": "mal:1533",
       "type": "series",
-      "name": "Cyborg 009",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/21620l.jpg",
+      "name": "Wedding Peach",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/20446l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1995"
     },
     {
-      "id": "mal:1485",
+      "id": "mal:1384",
       "type": "series",
-      "name": "Baby and Me",
-      "poster": "https://cdn.myanimelist.net/images/anime/1011/134392l.jpg",
+      "name": "Vampire Princess Miyu",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/78948l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:2012",
+      "type": "series",
+      "name": "Hell Teacher Nube",
+      "poster": "https://cdn.myanimelist.net/images/anime/1068/99222l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1996"
     },
     {
-      "id": "mal:788",
+      "id": "mal:649",
       "type": "series",
-      "name": "Eiken",
-      "poster": "https://cdn.myanimelist.net/images/anime/1693/135144l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:229",
-      "type": "series",
-      "name": "Ninja Nonsense",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/6591l.jpg",
+      "name": "Hanaukyo Maid Team: La Verite",
+      "poster": "https://cdn.myanimelist.net/images/anime/1235/153235l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:125",
+      "id": "mal:1859",
       "type": "series",
-      "name": "Twin Love",
-      "poster": "https://cdn.myanimelist.net/images/anime/1498/145934l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1362",
-      "type": "movie",
-      "name": "Street Fighter II: The Animated Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/1579/154835l.jpg",
+      "name": "Grappler Baki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1838/147878l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1994"
     },
     {
-      "id": "mal:7728",
+      "id": "mal:397",
       "type": "series",
-      "name": "Hellsing: Psalm of the Darkness",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/19043l.jpg",
+      "name": "Banner of the Stars II",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/61109l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:5526",
-      "type": "movie",
-      "name": "Pokémon: Pikachu's Summer Vacation",
-      "poster": "https://cdn.myanimelist.net/images/anime/1927/97383l.jpg",
+      "id": "mal:1525",
+      "type": "series",
+      "name": "Pokémon: The Legend of Thunder!",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/21488l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:119",
+      "id": "mal:890",
       "type": "series",
-      "name": "Final Approach",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/14607l.jpg",
+      "name": "King of Braves GaoGaiGar",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/21183l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:105",
+      "type": "series",
+      "name": "Boys Be...",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/2223l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:3076",
+      "type": "series",
+      "name": "Sailor Moon SuperS Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/4619l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:29",
+      "type": "series",
+      "name": "Zipang",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/75740l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:573",
+      "id": "mal:1426",
       "type": "series",
-      "name": "Saber Marionette J",
-      "poster": "https://cdn.myanimelist.net/images/anime/1754/97053l.jpg",
+      "name": "Lupin III: Part III",
+      "poster": "https://cdn.myanimelist.net/images/anime/1441/100440l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1996"
+      "releaseInfo": "1984"
     },
     {
-      "id": "mal:455",
+      "id": "mal:691",
       "type": "series",
-      "name": "Fantastic Children",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/77062l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1472",
-      "type": "series",
-      "name": "City Hunter 3",
-      "poster": "https://cdn.myanimelist.net/images/anime/1147/94393l.jpg",
+      "name": "Yawara!",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/44864l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1989"
     },
     {
-      "id": "mal:548",
-      "type": "movie",
-      "name": "Sky Blue",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/10332l.jpg",
+      "id": "mal:2618",
+      "type": "series",
+      "name": "Treasure Island",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/56123l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:131",
+      "type": "series",
+      "name": "Saiyuki Gunlock",
+      "poster": "https://cdn.myanimelist.net/images/anime/1348/134419l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:6505",
+      "type": "series",
+      "name": "There She Is!!",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/29995l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:351",
+      "type": "series",
+      "name": "Magical DoReMi 2nd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/1215/121240l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
     }
   ]
 }

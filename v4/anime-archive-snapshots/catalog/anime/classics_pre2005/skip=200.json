@@ -1,162 +1,162 @@
 {
   "metas": [
     {
-      "id": "mal:551",
+      "id": "mal:82",
       "type": "series",
-      "name": "Baki the Grappler: Saidai Tournament-hen",
-      "poster": "https://cdn.myanimelist.net/images/anime/1433/96723l.jpg",
+      "name": "Mobile Suit Gundam 0080: War in the Pocket",
+      "poster": "https://cdn.myanimelist.net/images/anime/1839/92857l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1989"
     },
     {
-      "id": "mal:102",
+      "id": "mal:144",
       "type": "series",
-      "name": "Babe, My Love",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/69665l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:246",
-      "type": "series",
-      "name": "Rave Master",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/20134l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:74",
-      "type": "series",
-      "name": "Gakuen Alice",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/18118l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1121",
-      "type": "movie",
-      "name": "Pokémon: Jirachi — Wish Maker",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/75733l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:371",
-      "type": "movie",
-      "name": "Cardcaptor Sakura The Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/1733/90336l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:529",
-      "type": "series",
-      "name": "She, The Ultimate Weapon",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/529l.jpg",
+      "name": "Kanon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1552/128388l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:28",
+      "id": "mal:298",
       "type": "series",
-      "name": "Yakitate!! Japan",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/76432l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:167",
-      "type": "series",
-      "name": "Scrapped Princess",
-      "poster": "https://cdn.myanimelist.net/images/anime/1238/94717l.jpg",
+      "name": ".hack//Legend of The Twilight",
+      "poster": "https://cdn.myanimelist.net/images/anime/1445/159793l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:974",
-      "type": "movie",
-      "name": "Dead Leaves",
-      "poster": "https://cdn.myanimelist.net/images/anime/1827/112657l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1004",
+      "id": "mal:2921",
       "type": "series",
-      "name": "She and Her Cat: Their Standing Points",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/73498l.jpg",
+      "name": "Tomorrow's Joe 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/45028l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1980"
     },
     {
-      "id": "mal:207",
+      "id": "mal:276",
       "type": "series",
-      "name": "Record of Lodoss War",
-      "poster": "https://cdn.myanimelist.net/images/anime/1644/92493l.jpg",
+      "name": "Mahoromatic: Automatic Maiden",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/23051l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1990"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:193",
+      "id": "mal:1016",
       "type": "series",
-      "name": "Maburaho",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/79204l.jpg",
+      "name": "Battle Angel Alita",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/41257l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:1050",
+      "id": "mal:100",
       "type": "series",
-      "name": "Bobobo-bo Bo-bobo",
-      "poster": "https://cdn.myanimelist.net/images/anime/1293/136965l.jpg",
+      "name": "Prétear: The New Legend of Snow White",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/11709l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:1293",
+      "id": "mal:106",
       "type": "series",
-      "name": "Urusei Yatsura",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/17573l.jpg",
+      "name": "Hana Yori Dango",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/42871l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1981"
+      "releaseInfo": "1996"
     },
     {
-      "id": "mal:449",
-      "type": "movie",
-      "name": "InuYasha the Movie 4: Fire on the Mystic Island",
-      "poster": "https://cdn.myanimelist.net/images/anime/1216/94369l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:306",
+      "id": "mal:1347",
       "type": "series",
-      "name": "Magical☆Shopping Arcade Abenobashi",
-      "poster": "https://cdn.myanimelist.net/images/anime/1350/113655l.jpg",
+      "name": "Bubblegum Crisis",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/27361l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1987"
     },
     {
-      "id": "mal:2397",
-      "type": "movie",
-      "name": "Digimon: Our War Game!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1414/143226l.jpg",
+      "id": "mal:1051",
+      "type": "series",
+      "name": "Blue Submarine No. 6",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/20750l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:104",
+      "type": "series",
+      "name": "Ceres: Celestial Legend",
+      "poster": "https://cdn.myanimelist.net/images/anime/1287/134408l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2000"
     },
     {
-      "id": "mal:875",
-      "type": "movie",
-      "name": "Mind Game",
-      "poster": "https://cdn.myanimelist.net/images/anime/1861/112656l.jpg",
+      "id": "mal:508",
+      "type": "series",
+      "name": "Hamtaro",
+      "poster": "https://cdn.myanimelist.net/images/anime/1645/152927l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:146",
+      "type": "series",
+      "name": "This Ugly Yet Beautiful World",
+      "poster": "https://cdn.myanimelist.net/images/anime/1107/153262l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:461",
-      "type": "movie",
-      "name": "One Piece: Chopper Kingdom of Strange Animal Island",
-      "poster": "https://cdn.myanimelist.net/images/anime/1017/97698l.jpg",
+      "id": "mal:1614",
+      "type": "series",
+      "name": "Captain Tsubasa",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/75526l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:350",
+      "type": "series",
+      "name": "Magical DoReMi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1069/133679l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:822",
+      "type": "series",
+      "name": "Initial D Extra Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/13169l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:12069",
+      "type": "series",
+      "name": "Fighting Spirit Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/84664l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1138",
+      "type": "series",
+      "name": "Medabots",
+      "poster": "https://cdn.myanimelist.net/images/anime/1778/133514l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:603",
+      "type": "series",
+      "name": "Pretty Cure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1512/142456l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1257",
+      "type": "series",
+      "name": "Saint Seiya: The Hades Chapter - Sanctuary",
+      "poster": "https://cdn.myanimelist.net/images/anime/1182/122016l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     }

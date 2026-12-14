@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:434",
+      "id": "mal:5658",
       "type": "series",
-      "name": "Legend of Lemnear",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/26903l.jpg",
+      "name": "Great Mazinger",
+      "poster": "https://cdn.myanimelist.net/images/anime/1505/127976l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "mal:2938",
+      "type": "series",
+      "name": "Legendary Idol Eriko",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/20173l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1989"
     },
     {
-      "id": "mal:8358",
-      "type": "movie",
-      "name": "Crayon Shin-chan Movie 01: Action Kamen vs. Haigure Maou",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/22017l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:2548",
+      "id": "mal:679",
       "type": "series",
-      "name": "Tales of Little Women",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/3210l.jpg",
+      "name": "Shadow Skill: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/37959l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1987"
+      "releaseInfo": "1996"
     },
     {
-      "id": "mal:1104",
+      "id": "mal:10765",
       "type": "series",
-      "name": "Marriage of God & Soul Godannar!! 2nd Season",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/50669l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:2907",
-      "type": "series",
-      "name": "Cyborg Kuro-chan",
-      "poster": "https://cdn.myanimelist.net/images/anime/1236/149240l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:1399",
-      "type": "series",
-      "name": "Macross 7 Encore",
-      "poster": "https://cdn.myanimelist.net/images/anime/1514/96093l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:1922",
-      "type": "movie",
-      "name": "Urusei Yatsura Movie 3: Remember My Love",
-      "poster": "https://cdn.myanimelist.net/images/anime/1660/154815l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1985"
-    },
-    {
-      "id": "mal:3625",
-      "type": "series",
-      "name": "Battle Royal High School",
-      "poster": "https://cdn.myanimelist.net/images/anime/1325/156774l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1987"
-    },
-    {
-      "id": "mal:1925",
-      "type": "movie",
-      "name": "Urusei Yatsura Movie 6: Always My Darling",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/88665l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:506",
-      "type": "series",
-      "name": "Glass no Kamen",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/39571l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "mal:2665",
-      "type": "movie",
-      "name": "Doraemon the Movie: Nobita and the Steel Troops",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/72412l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:626",
-      "type": "series",
-      "name": "Protect Me, Heavenly Moon Guardian!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1386/120773l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:6154",
-      "type": "series",
-      "name": "Saint Seiya: The Hades Chapter - Recaps",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/13518l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:776",
-      "type": "series",
-      "name": "Nanaka 6/17",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/46927l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:1216",
-      "type": "series",
-      "name": "I Shall Never Return",
-      "poster": "https://cdn.myanimelist.net/images/anime/1144/143840l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:1149",
-      "type": "series",
-      "name": "Super Heavy God Gravion Zwei",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/75167l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1908",
-      "type": "series",
-      "name": "Lesson XX",
-      "poster": "https://cdn.myanimelist.net/images/anime/1937/104509l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:797",
-      "type": "series",
-      "name": "Hanaukyou Maid-tai OVA",
-      "poster": "https://cdn.myanimelist.net/images/anime/1573/119819l.jpg",
+      "name": "Hikaru no Go: Sabaki no Ikkyoku! Inishie no Hana yo Sake!!",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/29669l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:1081",
+      "id": "mal:2331",
       "type": "series",
-      "name": "Space Pirate Captain Herlock: Outside Legend - The Endless Odyssey",
-      "poster": "https://cdn.myanimelist.net/images/anime/1543/106174l.jpg",
+      "name": "Ulysses 31",
+      "poster": "https://cdn.myanimelist.net/images/anime/1844/131936l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:1298",
+      "type": "series",
+      "name": "Project A-ko: Love & Robots",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/29212l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:2534",
+      "type": "series",
+      "name": "Angelique",
+      "poster": "https://cdn.myanimelist.net/images/anime/1479/94792l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:5578",
+      "type": "series",
+      "name": "Gosho Aoyama's Collection of Short Stories",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/28783l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:865",
+      "type": "series",
+      "name": "Metal Armor Dragonar",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/11236l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:510",
+      "type": "series",
+      "name": "Kakyusei 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1643/129530l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:2799",
+      "type": "series",
+      "name": "Hello! Sandybell",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/42653l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:2706",
+      "type": "series",
+      "name": "Bakusou Kyoudai Let's & Go WGP",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/50431l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:2018",
+      "type": "series",
+      "name": "Laughing Target",
+      "poster": "https://cdn.myanimelist.net/images/anime/1385/116773l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:2337",
+      "type": "series",
+      "name": "Tetsujin 28",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/53585l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:5996",
+      "type": "series",
+      "name": "Tennis no Oujisama: Oshougatsu Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/13038l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1100",
+      "type": "series",
+      "name": "Starship Girl Yamamoto Yohko",
+      "poster": "https://cdn.myanimelist.net/images/anime/1728/133610l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:2525",
+      "type": "series",
+      "name": "Kekkou Kamen",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/60049l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1957",
+      "type": "series",
+      "name": "Wedding Peach DX",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/28128l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1105",
+      "type": "series",
+      "name": "Digital Juice",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/17437l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:1433",
-      "type": "movie",
-      "name": "Lupin III: The Legend of the Gold of Babylon",
-      "poster": "https://cdn.myanimelist.net/images/anime/1915/134262l.jpg",
+      "id": "mal:6509",
+      "type": "series",
+      "name": "Kiteretsu Encyclopedia",
+      "poster": "https://cdn.myanimelist.net/images/anime/1872/133507l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1985"
+      "releaseInfo": "1988"
     }
   ]
 }

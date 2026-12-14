@@ -1,162 +1,162 @@
 {
   "metas": [
     {
-      "id": "mal:759",
-      "type": "movie",
-      "name": "Tokyo Godfathers",
-      "poster": "https://cdn.myanimelist.net/images/anime/1480/132791l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:442",
-      "type": "movie",
-      "name": "Naruto the Movie 1: Ninja Clash in the Land of Snow",
-      "poster": "https://cdn.myanimelist.net/images/anime/1231/134484l.jpg",
+      "id": "mal:482",
+      "type": "series",
+      "name": "Yu-Gi-Oh! GX",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/20873l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:72",
+      "id": "mal:1313",
       "type": "series",
-      "name": "Full Metal Panic? Fumoffu",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/75260l.jpg",
+      "name": "Digimon Adventure 02",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/20360l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:64",
+      "type": "series",
+      "name": "Rozen Maiden",
+      "poster": "https://cdn.myanimelist.net/images/anime/1424/108431l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:267",
+      "type": "series",
+      "name": "Gungrave",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/75724l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:597",
-      "type": "movie",
-      "name": "The Cat Returns",
-      "poster": "https://cdn.myanimelist.net/images/anime/1109/138719l.jpg",
+      "id": "mal:18",
+      "type": "series",
+      "name": "Initial D Fourth Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/10521l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:874",
+      "type": "series",
+      "name": "Digimon Tamers",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/73696l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1254",
+      "type": "series",
+      "name": "Saint Seiya: Knights of the Zodiac",
+      "poster": "https://cdn.myanimelist.net/images/anime/1180/133782l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:134",
+      "type": "series",
+      "name": "Gunslinger Girl",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/3088l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1564",
+      "type": "series",
+      "name": "Pokémon: Advanced",
+      "poster": "https://cdn.myanimelist.net/images/anime/1036/142698l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:26",
+      "id": "mal:174",
       "type": "series",
-      "name": "Texhnolyze",
-      "poster": "https://cdn.myanimelist.net/images/anime/1027/131977l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:416",
-      "type": "movie",
-      "name": "Porco Rosso",
-      "poster": "https://cdn.myanimelist.net/images/anime/1728/138709l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:44",
-      "type": "series",
-      "name": "Samurai X: Trust and Betrayal",
-      "poster": "https://cdn.myanimelist.net/images/anime/1656/137618l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:210",
-      "type": "series",
-      "name": "Ranma ½",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/6441l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:528",
-      "type": "movie",
-      "name": "Pokémon: The First Movie - Mewtwo Strikes Back",
-      "poster": "https://cdn.myanimelist.net/images/anime/1513/140273l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:329",
-      "type": "series",
-      "name": "Planetes",
-      "poster": "https://cdn.myanimelist.net/images/anime/1209/142900l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:31",
-      "type": "movie",
-      "name": "Neon Genesis Evangelion: Death & Rebirth",
-      "poster": "https://cdn.myanimelist.net/images/anime/1993/113122l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:189",
-      "type": "series",
-      "name": "Love Hina",
-      "poster": "https://cdn.myanimelist.net/images/anime/1153/99366l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:239",
-      "type": "series",
-      "name": "Gankutsuou: The Count of Monte Cristo",
-      "poster": "https://cdn.myanimelist.net/images/anime/1910/138560l.jpg",
+      "name": "Tenjho Tenge",
+      "poster": "https://cdn.myanimelist.net/images/anime/1507/101835l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:550",
+      "id": "mal:22",
       "type": "series",
-      "name": "Yu☆Gi☆Oh!",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/47487l.jpg",
+      "name": "The Prince of Tennis",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/21624l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:186",
+      "id": "mal:48",
       "type": "series",
-      "name": "Initial D Second Stage",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/12750l.jpg",
+      "name": ".hack//Sign",
+      "poster": "https://cdn.myanimelist.net/images/anime/1443/94665l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "2002"
     },
     {
-      "id": "mal:1281",
+      "id": "mal:240",
       "type": "series",
-      "name": "Ghost Stories",
-      "poster": "https://cdn.myanimelist.net/images/anime/1414/112029l.jpg",
+      "name": "Genshiken",
+      "poster": "https://cdn.myanimelist.net/images/anime/1890/94707l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "2004"
     },
     {
-      "id": "mal:145",
+      "id": "mal:885",
       "type": "series",
-      "name": "His and Her Circumstances",
-      "poster": "https://cdn.myanimelist.net/images/anime/1222/108880l.jpg",
+      "name": "Angel's Egg",
+      "poster": "https://cdn.myanimelist.net/images/anime/1034/135640l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
+      "releaseInfo": "1985"
     },
     {
-      "id": "mal:543",
-      "type": "movie",
-      "name": "Vampire Hunter D: Bloodlust",
-      "poster": "https://cdn.myanimelist.net/images/anime/1571/135153l.jpg",
+      "id": "mal:61",
+      "type": "series",
+      "name": "D.N.Angel",
+      "poster": "https://cdn.myanimelist.net/images/anime/1126/98904l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:440",
+      "id": "mal:97",
       "type": "series",
-      "name": "Revolutionary Girl Utena",
-      "poster": "https://cdn.myanimelist.net/images/anime/1078/95285l.jpg",
+      "name": "Last Exile",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/10888l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:801",
+      "id": "mal:195",
       "type": "series",
-      "name": "Ghost in the Shell: Stand Alone Complex 2nd GIG",
-      "poster": "https://cdn.myanimelist.net/images/anime/1646/135390l.jpg",
+      "name": "Please Teacher!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1371/138517l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:721",
+      "type": "series",
+      "name": "Princess Tutu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1145/93646l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:93",
+      "type": "series",
+      "name": "Mobile Suit Gundam SEED",
+      "poster": "https://cdn.myanimelist.net/images/anime/1792/91081l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:330",
+      "type": "series",
+      "name": "Midori Days",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/56961l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     }

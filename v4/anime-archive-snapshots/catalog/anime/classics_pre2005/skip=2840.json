@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:37082",
+      "id": "mal:23765",
       "type": "series",
-      "name": "Uchuu Senkan Yamato Pilot Film",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/89950l.jpg",
+      "name": "Yamiyo no Jidaigeki",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/61537l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1990"
+      "releaseInfo": "1995"
     },
     {
-      "id": "mal:3876",
+      "id": "mal:18275",
       "type": "series",
-      "name": "Maeterlinck no Aoi Tori: Tyltyl Mytyl no Bouken Ryokou",
-      "poster": "https://cdn.myanimelist.net/images/anime/1621/152388l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1980"
-    },
-    {
-      "id": "mal:7169",
-      "type": "movie",
-      "name": "Briar-Rose or The Sleeping Beauty",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/81213l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:3884",
-      "type": "series",
-      "name": "Maze: The Mega-Burst Space - Hot Springs",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/6943l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:36528",
-      "type": "series",
-      "name": "Kakyuusei (TV): Hajimemashite Tina!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1453/153871l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:7496",
-      "type": "movie",
-      "name": "Saiyuuki: Son Gokuu Monogatari",
-      "poster": "https://cdn.myanimelist.net/images/anime/1050/158389l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1926"
-    },
-    {
-      "id": "mal:17689",
-      "type": "movie",
-      "name": "Chironup no Kitsune",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/47185l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1987"
-    },
-    {
-      "id": "mal:6447",
-      "type": "series",
-      "name": "Break-Age",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/61153l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:2233",
-      "type": "series",
-      "name": "Ocha-ken: Chokotto Monogatari",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/54633l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:31494",
-      "type": "series",
-      "name": "Mini-Chara Macross",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/75898l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:5921",
-      "type": "movie",
-      "name": "Utsunomiko",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/12811l.jpg",
+      "name": "Mini Yon Soldier Rin!",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/49025l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1989"
     },
     {
-      "id": "mal:11268",
+      "id": "mal:30646",
       "type": "series",
-      "name": "Ganso Tensai Bakabon",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/60841l.jpg",
+      "name": "Perman (1983) Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/73658l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1975"
+      "releaseInfo": "1983"
     },
     {
-      "id": "mal:2824",
+      "id": "mal:18631",
       "type": "series",
-      "name": "Barbapapa Around the World",
-      "poster": "https://cdn.myanimelist.net/images/anime/1885/114869l.jpg",
+      "name": "Naniwa Kinyuu Den: Minami no Teiou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1869/114423l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:2599",
+      "id": "mal:18743",
       "type": "series",
-      "name": "Juusenki L-Gaim I: Pentagona Window + Lady Gavlet",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/3503l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:9978",
-      "type": "series",
-      "name": "Dinosaur Expedition Born Free",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/60897l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1976"
-    },
-    {
-      "id": "mal:4394",
-      "type": "movie",
-      "name": "Corporal Norakuro",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/85244l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1934"
-    },
-    {
-      "id": "mal:33151",
-      "type": "series",
-      "name": "Meitantei Conan: Kodai Kyouryuu no Nazo ni Semare!",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/79627l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:23645",
-      "type": "series",
-      "name": "Anime Art Video Collection: Douwa",
-      "poster": "https://cdn.myanimelist.net/images/anime/1708/156630l.jpg",
+      "name": "Money Wars: Nerawareta Waterfront Keikaku",
+      "poster": "https://cdn.myanimelist.net/images/anime/1008/90913l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1991"
     },
     {
-      "id": "mal:28691",
-      "type": "movie",
-      "name": "A Story of Cigarettes",
-      "poster": "https://cdn.myanimelist.net/images/anime/1926/107619l.jpg",
+      "id": "mal:7216",
+      "type": "series",
+      "name": "My Favorite Fairy Tales",
+      "poster": "https://cdn.myanimelist.net/images/anime/1272/159734l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1926"
+      "releaseInfo": "1990"
     },
     {
-      "id": "mal:4013",
+      "id": "mal:34929",
       "type": "series",
-      "name": "Paul in Fantasy Island",
-      "poster": "https://cdn.myanimelist.net/images/anime/1257/156847l.jpg",
+      "name": "Kotowa Jiten: Hetana Teppou mo Kazu Ucha Ataru!",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/84310l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1976"
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:19899",
+      "type": "series",
+      "name": "Fujiko F. Fujio: Sukoshi Fushigi Tanpen Theater",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/53063l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:12497",
+      "type": "series",
+      "name": "Mr. Stain on Junk Alley: Epilogue",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/67219l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:5986",
+      "type": "series",
+      "name": "Tengai Makyou: Ziria Oboro-hen",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/13003l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:35367",
+      "type": "series",
+      "name": "Boku no Oldies wa All Color",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/85164l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:19009",
+      "type": "series",
+      "name": "DS Anime Soushuuhen '98",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/83893l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:18627",
+      "type": "series",
+      "name": "Visitor",
+      "poster": "https://cdn.myanimelist.net/images/anime/1331/159620l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:22483",
+      "type": "series",
+      "name": "Hello Kitty, Mimmy and Dear Daniel in the Three Little Pigs",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/58701l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:19989",
+      "type": "series",
+      "name": "Tatakae! Osper",
+      "poster": "https://cdn.myanimelist.net/images/anime/1285/153778l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1965"
+    },
+    {
+      "id": "mal:6701",
+      "type": "series",
+      "name": "Jim Button",
+      "poster": "https://cdn.myanimelist.net/images/anime/1208/157233l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "mal:36662",
+      "type": "series",
+      "name": "Naki no Ryuu: Hiryuu no Shou (1991)",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/88606l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:31575",
+      "type": "series",
+      "name": "Offside",
+      "poster": "https://cdn.myanimelist.net/images/anime/1449/155815l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:42228",
+      "type": "series",
+      "name": "Junkers Come Here Pilot Film",
+      "poster": "https://cdn.myanimelist.net/images/anime/1607/108036l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:39805",
+      "type": "series",
+      "name": "Secret of Moldiver: Himitsu Daihyakka",
+      "poster": "https://cdn.myanimelist.net/images/anime/1460/100975l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
     }
   ]
 }

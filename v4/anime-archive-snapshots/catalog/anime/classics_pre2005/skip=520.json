@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:260",
+      "id": "mal:454",
       "type": "series",
-      "name": "Happy☆Lesson (TV)",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/75576l.jpg",
+      "name": ".hack//Gift",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/23085l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:293",
+      "id": "mal:3485",
       "type": "series",
-      "name": "Di Gi Charat",
-      "poster": "https://cdn.myanimelist.net/images/anime/1610/152129l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:1045",
-      "type": "series",
-      "name": "Those Who Hunt Elves",
-      "poster": "https://cdn.myanimelist.net/images/anime/1663/150696l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:841",
-      "type": "series",
-      "name": "Colorful",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/19229l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:561",
-      "type": "series",
-      "name": "Sakura Wars TV",
-      "poster": "https://cdn.myanimelist.net/images/anime/1641/107219l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:200",
-      "type": "series",
-      "name": "Cheeky Angel",
-      "poster": "https://cdn.myanimelist.net/images/anime/1644/131230l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:444",
-      "type": "series",
-      "name": "Maria Watches Over Us: Printemps",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/75208l.jpg",
+      "name": "Ghost in the Shell: Stand Alone Complex 2nd GIG - Tachikomatic Days",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/5799l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:1048",
+      "id": "mal:958",
       "type": "series",
-      "name": "SoulTaker",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/11004l.jpg",
+      "name": "HeatGuy J",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/76288l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "2002"
     },
     {
-      "id": "mal:876",
+      "id": "mal:635",
       "type": "series",
-      "name": "Street Fighter II: The Animated Series",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/29992l.jpg",
+      "name": "Jubei-chan the Ninja Girl: Secret of the Lovely Eyepatch",
+      "poster": "https://cdn.myanimelist.net/images/anime/1790/154261l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:348",
+      "type": "series",
+      "name": "Bottle Fairy",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/16917l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:840",
+      "type": "series",
+      "name": "The World of Narue",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/19048l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:3861",
+      "type": "series",
+      "name": "Shaman King Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/21688l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:992",
+      "type": "series",
+      "name": "Dual! Parallel Trouble Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/31223l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:2253",
+      "type": "series",
+      "name": "Mazinger Z",
+      "poster": "https://cdn.myanimelist.net/images/anime/1485/144735l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "mal:2332",
+      "type": "series",
+      "name": "Plastic Little",
+      "poster": "https://cdn.myanimelist.net/images/anime/1960/152119l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:159",
+      "type": "series",
+      "name": "The Melody of Oblivion",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/52679l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1163",
+      "type": "series",
+      "name": "Neo Ranga",
+      "poster": "https://cdn.myanimelist.net/images/anime/1914/127616l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:13201",
+      "type": "series",
+      "name": "Monster Rancher (2000)",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/48023l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:447",
+      "type": "series",
+      "name": "Knight Hunters",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/23697l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1018",
+      "type": "series",
+      "name": "Orphen 2: Revenge",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/61841l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:116",
+      "type": "series",
+      "name": "El-Hazard: The Wanderers",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/24439l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1995"
     },
     {
-      "id": "mal:589",
+      "id": "mal:642",
       "type": "series",
-      "name": "Silver Fang",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/47461l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:2424",
-      "type": "series",
-      "name": "Cardcaptor Sakura Specials",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/68205l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:204",
-      "type": "series",
-      "name": "Yumeria",
-      "poster": "https://cdn.myanimelist.net/images/anime/1135/128536l.jpg",
+      "name": "Strawberry 100%: Love Begins?!",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/5228l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:273",
+      "id": "mal:1661",
       "type": "series",
-      "name": "Someday's Dreamers",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/18931l.jpg",
+      "name": "Cutie Honey",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/55427l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "1973"
     },
     {
-      "id": "mal:1351",
+      "id": "mal:16143",
       "type": "series",
-      "name": "Angel Cop",
-      "poster": "https://cdn.myanimelist.net/images/anime/1377/110296l.jpg",
+      "name": "One Piece: Emergency Planning, A Perfect Strategy for the One Piece",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/45414l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1989"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:1629",
+      "id": "mal:3312",
       "type": "series",
-      "name": "The Devil Lady",
-      "poster": "https://cdn.myanimelist.net/images/anime/1288/154436l.jpg",
+      "name": "Dr. Slump",
+      "poster": "https://cdn.myanimelist.net/images/anime/1475/116861l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:1473",
-      "type": "series",
-      "name": "City Hunter '91",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/50531l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:2356",
-      "type": "series",
-      "name": "Amon: Apocalypse of Devilman",
-      "poster": "https://cdn.myanimelist.net/images/anime/1311/91101l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:971",
-      "type": "series",
-      "name": "Astro Boy (2003)",
-      "poster": "https://cdn.myanimelist.net/images/anime/1611/94026l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:881",
-      "type": "series",
-      "name": "Green Green OVA",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/20157l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:2451",
-      "type": "series",
-      "name": "Space Adventure Cobra",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/41437l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1982"
+      "releaseInfo": "1997"
     }
   ]
 }

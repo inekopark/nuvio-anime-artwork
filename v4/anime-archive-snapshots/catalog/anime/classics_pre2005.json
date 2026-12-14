@@ -41,14 +41,6 @@
       "releaseInfo": "1995"
     },
     {
-      "id": "mal:199",
-      "type": "movie",
-      "name": "Spirited Away",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/79597l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
       "id": "mal:226",
       "type": "series",
       "name": "Elfen Lied",
@@ -63,22 +55,6 @@
       "poster": "https://cdn.myanimelist.net/images/anime/10/75815l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:431",
-      "type": "movie",
-      "name": "Howl's Moving Castle",
-      "poster": "https://cdn.myanimelist.net/images/anime/1470/138723l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:164",
-      "type": "movie",
-      "name": "Princess Mononoke",
-      "poster": "https://cdn.myanimelist.net/images/anime/1355/147277l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
     },
     {
       "id": "mal:19",
@@ -105,36 +81,12 @@
       "releaseInfo": "1989"
     },
     {
-      "id": "mal:523",
-      "type": "movie",
-      "name": "My Neighbor Totoro",
-      "poster": "https://cdn.myanimelist.net/images/anime/1110/147278l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
       "id": "mal:223",
       "type": "series",
       "name": "Dragon Ball",
       "poster": "https://cdn.myanimelist.net/images/anime/1887/92364l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:32",
-      "type": "movie",
-      "name": "Neon Genesis Evangelion: The End of Evangelion",
-      "poster": "https://cdn.myanimelist.net/images/anime/1404/98182l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:47",
-      "type": "movie",
-      "name": "Akira",
-      "poster": "https://cdn.myanimelist.net/images/anime/1408/114012l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
     },
     {
       "id": "mal:245",
@@ -157,6 +109,54 @@
       "type": "series",
       "name": "FLCL",
       "poster": "https://cdn.myanimelist.net/images/anime/7/77356l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:249",
+      "type": "series",
+      "name": "InuYasha",
+      "poster": "https://cdn.myanimelist.net/images/anime/1589/95329l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:6",
+      "type": "series",
+      "name": "Trigun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1130/120002l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:270",
+      "type": "series",
+      "name": "Hellsing",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/19956l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:33",
+      "type": "series",
+      "name": "Berserk",
+      "poster": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:392",
+      "type": "series",
+      "name": "Yu Yu Hakusho: Ghost Files",
+      "poster": "https://cdn.myanimelist.net/images/anime/1228/111372l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:263",
+      "type": "series",
+      "name": "Fighting Spirit",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/86334l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2000"
     }

@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:8919",
+      "id": "mal:23861",
       "type": "series",
-      "name": "Licca-chan no Nichiyoubi",
-      "poster": "https://cdn.myanimelist.net/images/anime/1089/113402l.jpg",
+      "name": "Ai no Kiseki: Doctor Norman Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/62049l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:21291",
+      "type": "series",
+      "name": "Sore Ike! Anpanman: Minami no Umi wo Sukue!",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/56227l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:19901",
+      "type": "series",
+      "name": "Donkikko",
+      "poster": "https://cdn.myanimelist.net/images/anime/1872/151274l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1967"
+    },
+    {
+      "id": "mal:7639",
+      "type": "series",
+      "name": "Shounen Santa no Daibouken!",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/18412l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:19987",
+      "type": "series",
+      "name": "Dr. Zen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1913/157042l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1965"
+    },
+    {
+      "id": "mal:6730",
+      "type": "series",
+      "name": "Tonde Mon Pe",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/15468l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:34511",
+      "type": "series",
+      "name": "Black Cat Detective",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/83207l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
     },
     {
-      "id": "mal:6868",
+      "id": "mal:22625",
       "type": "series",
-      "name": "Little Wansa",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/56761l.jpg",
+      "name": "Keroppi in the Big Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/59059l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1973"
+      "releaseInfo": "1989"
     },
     {
-      "id": "mal:6840",
-      "type": "movie",
-      "name": "Mabo's Big Race",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/15844l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1936"
-    },
-    {
-      "id": "mal:3637",
+      "id": "mal:17427",
       "type": "series",
-      "name": "Adventure Hero Pluster World",
-      "poster": "https://cdn.myanimelist.net/images/anime/1928/133508l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:6629",
-      "type": "series",
-      "name": "Asari-chan",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/64365l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1982"
-    },
-    {
-      "id": "mal:40779",
-      "type": "series",
-      "name": "Tenchi Muyou! Ryououki: Heianmuyo! Picture Drama",
-      "poster": "https://cdn.myanimelist.net/images/anime/1317/107416l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:9991",
-      "type": "series",
-      "name": "Bremen 4",
-      "poster": "https://cdn.myanimelist.net/images/anime/1254/147712l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1981"
-    },
-    {
-      "id": "mal:7807",
-      "type": "movie",
-      "name": "Mahou Shoujo Lalabel: Umi ga Yobu Natsuyasumi",
-      "poster": "https://cdn.myanimelist.net/images/anime/1912/106130l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1980"
-    },
-    {
-      "id": "mal:5900",
-      "type": "series",
-      "name": "Jean Valjean Monogatari",
-      "poster": "https://cdn.myanimelist.net/images/anime/1618/156117l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1979"
-    },
-    {
-      "id": "mal:3278",
-      "type": "movie",
-      "name": "Kinnikuman: New York Kiki Ippatsu!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1783/97583l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:18637",
-      "type": "movie",
-      "name": "Tetsuwan Atom: Ivan no Wakusei - Robot to Ningen no Yuujou",
-      "poster": "https://cdn.myanimelist.net/images/anime/1209/152879l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:12763",
-      "type": "series",
-      "name": "0-sen Hayato",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/35847l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1964"
-    },
-    {
-      "id": "mal:7551",
-      "type": "series",
-      "name": "Goliath the Super Fighter",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/60417l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1976"
-    },
-    {
-      "id": "mal:30212",
-      "type": "movie",
-      "name": "This Mayonnaise is too Liquid.",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/72282l.jpg",
+      "name": "The Treasures of the Desert",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/46595l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:8647",
-      "type": "movie",
-      "name": "Animated Self Portraits: A Portrait of Kawamoto",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/23821l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "mal:5475",
+      "id": "mal:23607",
       "type": "series",
-      "name": "Time Bokan 2000: Kaitou Kiramekiman",
-      "poster": "https://cdn.myanimelist.net/images/anime/1773/132668l.jpg",
+      "name": "Gaki Deka",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/61177l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2000"
+      "releaseInfo": "1989"
     },
     {
-      "id": "mal:37112",
-      "type": "movie",
-      "name": "Doraemon the Movie 25th Anniversary",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/90052l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:28371",
+      "id": "mal:20231",
       "type": "series",
-      "name": "Dr. Slump: Hero Legend of Penguin Village",
-      "poster": "https://cdn.myanimelist.net/images/anime/1310/107726l.jpg",
+      "name": "Manga Kodomo Bunko",
+      "poster": "https://cdn.myanimelist.net/images/anime/1603/156108l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1982"
+      "releaseInfo": "1978"
     },
     {
-      "id": "mal:11829",
+      "id": "mal:18589",
       "type": "series",
-      "name": "Manga Mitokoumon",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/72120l.jpg",
+      "name": "Hello Kitty no Minna no Mori wo Mamore!",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/49665l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1981"
+      "releaseInfo": "1996"
     },
     {
-      "id": "mal:4511",
+      "id": "mal:3828",
       "type": "series",
-      "name": "Hoero Bunbun",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/28908l.jpg",
+      "name": "Maegami Tarou",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/29237l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1980"
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:33978",
+      "type": "series",
+      "name": "0-sen Hayato Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/81775l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:25969",
+      "type": "series",
+      "name": "Clock",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/65733l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:22573",
+      "type": "series",
+      "name": "Keroppi in Aladdin and the Magic Lamp",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/58889l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:22325",
+      "type": "series",
+      "name": "Ningen Kakumei",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/58465l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:9812",
+      "type": "series",
+      "name": "Bit the Cupid",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/27208l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:22621",
+      "type": "series",
+      "name": "Pekkle in Find the Secret Treasure",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/58961l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:18829",
+      "type": "series",
+      "name": "Hello Kitty no Shiawase no Aoi Hotaru",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/50229l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
     }
   ]
 }

@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:25",
+      "id": "mal:551",
       "type": "series",
-      "name": "Desert Punk",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/75536l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:743",
-      "type": "series",
-      "name": "The Ocean Waves",
-      "poster": "https://cdn.myanimelist.net/images/anime/1498/131411l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:896",
-      "type": "movie",
-      "name": "Dragon Ball Z: The Tree of Might",
-      "poster": "https://cdn.myanimelist.net/images/anime/1956/90345l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:147",
-      "type": "series",
-      "name": "Rumbling Hearts",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/10227l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:135",
-      "type": "series",
-      "name": "Hikaru no Go",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/78317l.jpg",
+      "name": "Baki the Grappler: Saidai Tournament-hen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1433/96723l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:906",
-      "type": "movie",
-      "name": "Dragon Ball Z: Wrath of the Dragon",
-      "poster": "https://cdn.myanimelist.net/images/anime/1704/93676l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:949",
+      "id": "mal:102",
       "type": "series",
-      "name": "Gunbuster",
-      "poster": "https://cdn.myanimelist.net/images/anime/1303/92309l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "mal:903",
-      "type": "movie",
-      "name": "Dragon Ball Z: Broly - Second Coming",
-      "poster": "https://cdn.myanimelist.net/images/anime/1191/93673l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:967",
-      "type": "series",
-      "name": "Fist of the North Star",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/18502l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "mal:899",
-      "type": "movie",
-      "name": "Dragon Ball Z: The Return of Cooler",
-      "poster": "https://cdn.myanimelist.net/images/anime/1007/93669l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:1430",
-      "type": "movie",
-      "name": "Lupin III: The Castle of Cagliostro",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/26182l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1979"
-    },
-    {
-      "id": "mal:166",
-      "type": "series",
-      "name": "Samurai 7",
-      "poster": "https://cdn.myanimelist.net/images/anime/1190/95421l.jpg",
+      "name": "Babe, My Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/69665l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:250",
+      "id": "mal:246",
       "type": "series",
-      "name": "Zatch Bell!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1151/125951l.jpg",
+      "name": "Rave Master",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/20134l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2003"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:137",
+      "id": "mal:74",
       "type": "series",
-      "name": "Hunter x Hunter: Original Video Animation",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/137l.jpg",
+      "name": "Gakuen Alice",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/18118l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:529",
+      "type": "series",
+      "name": "She, The Ultimate Weapon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/529l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:762",
+      "id": "mal:28",
       "type": "series",
-      "name": "Bleach: Memories in the Rain",
-      "poster": "https://cdn.myanimelist.net/images/anime/1022/129092l.jpg",
+      "name": "Yakitate!! Japan",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/76432l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:900",
-      "type": "movie",
-      "name": "Dragon Ball Z: Super Android 13!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1723/93670l.jpg",
+      "id": "mal:167",
+      "type": "series",
+      "name": "Scrapped Princess",
+      "poster": "https://cdn.myanimelist.net/images/anime/1238/94717l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1004",
+      "type": "series",
+      "name": "She and Her Cat: Their Standing Points",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/73498l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:207",
+      "type": "series",
+      "name": "Record of Lodoss War",
+      "poster": "https://cdn.myanimelist.net/images/anime/1644/92493l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:193",
+      "type": "series",
+      "name": "Maburaho",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/79204l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1050",
+      "type": "series",
+      "name": "Bobobo-bo Bo-bobo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1293/136965l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1293",
+      "type": "series",
+      "name": "Urusei Yatsura",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/17573l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:306",
+      "type": "series",
+      "name": "Magical☆Shopping Arcade Abenobashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1350/113655l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:594",
+      "type": "series",
+      "name": "Naruto: The Lost Story - Mission: Protect the Waterfall Village",
+      "poster": "https://cdn.myanimelist.net/images/anime/1932/152971l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:81",
+      "type": "series",
+      "name": "Mobile Suit Gundam: The 08th MS Team",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/75618l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:966",
+      "type": "series",
+      "name": "Shin Chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/59897l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
     },
     {
-      "id": "mal:985",
+      "id": "mal:196",
       "type": "series",
-      "name": "Dragon Ball Z: The History of Trunks",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/10207l.jpg",
+      "name": "Please Twins!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1621/100229l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1993"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:904",
-      "type": "movie",
-      "name": "Dragon Ball Z: Bio-Broly",
-      "poster": "https://cdn.myanimelist.net/images/anime/1035/93674l.jpg",
+      "id": "mal:1303",
+      "type": "series",
+      "name": "The Animatrix",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/75870l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1994"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:894",
-      "type": "movie",
-      "name": "Dragon Ball Z: Dead Zone",
-      "poster": "https://cdn.myanimelist.net/images/anime/1258/90343l.jpg",
+      "id": "mal:2116",
+      "type": "series",
+      "name": "Flash Kicker",
+      "poster": "https://cdn.myanimelist.net/images/anime/1655/156681l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1989"
+      "releaseInfo": "1983"
     },
     {
-      "id": "mal:902",
-      "type": "movie",
-      "name": "Dragon Ball Z: Bojack Unbound",
-      "poster": "https://cdn.myanimelist.net/images/anime/1730/93672l.jpg",
+      "id": "mal:427",
+      "type": "series",
+      "name": "Kaleido Star",
+      "poster": "https://cdn.myanimelist.net/images/anime/1230/98847l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1993"
+      "releaseInfo": "2003"
     }
   ]
 }

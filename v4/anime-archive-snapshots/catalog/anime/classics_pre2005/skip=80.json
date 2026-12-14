@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:60",
+      "id": "mal:138",
       "type": "series",
-      "name": "Chrono Crusade",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/14141l.jpg",
+      "name": "Hunter x Hunter: Greed Island",
+      "poster": "https://cdn.myanimelist.net/images/anime/1902/122320l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:482",
+      "id": "mal:169",
       "type": "series",
-      "name": "Yu-Gi-Oh! GX",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/20873l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1313",
-      "type": "series",
-      "name": "Digimon Adventure 02",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/20360l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:433",
-      "type": "movie",
-      "name": "The Place Promised in Our Early Days",
-      "poster": "https://cdn.myanimelist.net/images/anime/1725/133738l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:64",
-      "type": "series",
-      "name": "Rozen Maiden",
-      "poster": "https://cdn.myanimelist.net/images/anime/1424/108431l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:267",
-      "type": "series",
-      "name": "Gungrave",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/75724l.jpg",
+      "name": "Lunar Legend Tsukihime",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/20669l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:18",
+      "id": "mal:182",
       "type": "series",
-      "name": "Initial D Fourth Stage",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/10521l.jpg",
+      "name": "The Vision of Escaflowne",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/30689l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
+      "releaseInfo": "1996"
     },
     {
-      "id": "mal:1033",
-      "type": "movie",
-      "name": "Millennium Actress",
-      "poster": "https://cdn.myanimelist.net/images/anime/1648/93626l.jpg",
+      "id": "mal:257",
+      "type": "series",
+      "name": "Ikki Tousen: Battle Vixens",
+      "poster": "https://cdn.myanimelist.net/images/anime/1097/133583l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:153",
+      "type": "series",
+      "name": "The Twelve Kingdoms",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/50859l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:874",
+      "id": "mal:395",
       "type": "series",
-      "name": "Digimon Tamers",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/73696l.jpg",
+      "name": "Gantz: Second Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/23247l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:740",
+      "type": "series",
+      "name": "Sailor Moon R",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/740l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:400",
+      "type": "series",
+      "name": "Outlaw Star",
+      "poster": "https://cdn.myanimelist.net/images/anime/1868/145122l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:90",
+      "type": "series",
+      "name": "Mobile Suit Gundam Wing",
+      "poster": "https://cdn.myanimelist.net/images/anime/1732/154282l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:287",
+      "type": "series",
+      "name": "Baki the Grappler",
+      "poster": "https://cdn.myanimelist.net/images/anime/1782/128917l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:187",
-      "type": "movie",
-      "name": "Initial D Third Stage",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/40397l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:570",
-      "type": "movie",
-      "name": "Jin-Roh: The Wolf Brigade",
-      "poster": "https://cdn.myanimelist.net/images/anime/1323/103343l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:1254",
+      "id": "mal:687",
       "type": "series",
-      "name": "Saint Seiya: Knights of the Zodiac",
-      "poster": "https://cdn.myanimelist.net/images/anime/1180/133782l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:134",
-      "type": "series",
-      "name": "Gunslinger Girl",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/3088l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:1564",
-      "type": "series",
-      "name": "Pokémon: Advanced",
-      "poster": "https://cdn.myanimelist.net/images/anime/1036/142698l.jpg",
+      "name": "Mew Mew Power",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/89298l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:1117",
-      "type": "movie",
-      "name": "Pokémon: The Movie 2000",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/41801l.jpg",
+      "id": "mal:1132",
+      "type": "series",
+      "name": "Digimon Frontier",
+      "poster": "https://cdn.myanimelist.net/images/anime/1048/117727l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:256",
+      "type": "series",
+      "name": "Voices of a Distant Star",
+      "poster": "https://cdn.myanimelist.net/images/anime/1980/112997l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:160",
+      "type": "series",
+      "name": "Now and Then, Here and There",
+      "poster": "https://cdn.myanimelist.net/images/anime/1094/109008l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
-      "id": "mal:174",
+      "id": "mal:241",
       "type": "series",
-      "name": "Tenjho Tenge",
-      "poster": "https://cdn.myanimelist.net/images/anime/1507/101835l.jpg",
+      "name": "Girls Bravo",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/48027l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:22",
+      "id": "mal:264",
       "type": "series",
-      "name": "The Prince of Tennis",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/21624l.jpg",
+      "name": "Fighting Spirit: Champion Road",
+      "poster": "https://cdn.myanimelist.net/images/anime/1521/137978l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "2003"
     },
     {
-      "id": "mal:48",
+      "id": "mal:532",
       "type": "series",
-      "name": ".hack//Sign",
-      "poster": "https://cdn.myanimelist.net/images/anime/1443/94665l.jpg",
+      "name": "Sailor Moon S",
+      "poster": "https://cdn.myanimelist.net/images/anime/1077/92346l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1994"
     },
     {
-      "id": "mal:240",
+      "id": "mal:139",
       "type": "series",
-      "name": "Genshiken",
-      "poster": "https://cdn.myanimelist.net/images/anime/1890/94707l.jpg",
+      "name": "Hunter x Hunter: Greed Island Final",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/139l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:885",
+      "id": "mal:369",
       "type": "series",
-      "name": "Angel's Egg",
-      "poster": "https://cdn.myanimelist.net/images/anime/1034/135640l.jpg",
+      "name": "Boogiepop Phantom",
+      "poster": "https://cdn.myanimelist.net/images/anime/1327/95777l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1985"
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:63",
+      "type": "series",
+      "name": "DearS",
+      "poster": "https://cdn.myanimelist.net/images/anime/1207/98872l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
     }
   ]
 }

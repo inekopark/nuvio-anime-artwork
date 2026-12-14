@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:1391",
+      "id": "mal:1169",
       "type": "series",
-      "name": "Future GPX Cyber Formula",
-      "poster": "https://cdn.myanimelist.net/images/anime/1653/140355l.jpg",
+      "name": "Green Legend Ran",
+      "poster": "https://cdn.myanimelist.net/images/anime/1882/96360l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1991"
+      "releaseInfo": "1992"
     },
     {
-      "id": "mal:1675",
+      "id": "mal:1421",
       "type": "series",
-      "name": "Transformers Armada",
-      "poster": "https://cdn.myanimelist.net/images/anime/1231/104729l.jpg",
+      "name": "Lupin III: The Hemingway Papers",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/60641l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:333",
+      "type": "series",
+      "name": "Mama is Just a Fourth Grade Pupil",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/87408l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1424",
+      "type": "series",
+      "name": "Lupin III: Operation Return the Treasure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1688/146710l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:1098",
+      "id": "mal:1420",
       "type": "series",
-      "name": "Samurai Girl Real Bout High School",
-      "poster": "https://cdn.myanimelist.net/images/anime/1083/152234l.jpg",
+      "name": "Lupin III: From Siberia With Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/61697l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1992"
     },
     {
-      "id": "mal:2286",
-      "type": "movie",
-      "name": "Little Nemo: Adventures in Slumberland",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/82033l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:1608",
+      "id": "mal:2151",
       "type": "series",
-      "name": "Salaryman Kintarou",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/62593l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:1130",
-      "type": "movie",
-      "name": "Once Upon a Time",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/25497l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:6709",
-      "type": "series",
-      "name": "Ai Yori Aoshi: Speaking of Dreams",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/15405l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:598",
-      "type": "series",
-      "name": "Android Kikaider - The Animation",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/75542l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:128",
-      "type": "series",
-      "name": "Gate Keepers 21",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/75569l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:1797",
-      "type": "series",
-      "name": "Animation Runner Kuromi",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/1797l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:1156",
-      "type": "series",
-      "name": "Zaion: I Wish You Were Here",
-      "poster": "https://cdn.myanimelist.net/images/anime/1610/94731l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:1106",
-      "type": "movie",
-      "name": "Eternal Family",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/10210l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:1226",
-      "type": "series",
-      "name": "Angel Links",
-      "poster": "https://cdn.myanimelist.net/images/anime/1578/117541l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:2109",
-      "type": "series",
-      "name": "Rockman.EXE Stream",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/41575l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:2722",
-      "type": "movie",
-      "name": "Crusher Joe: The Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/24514l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1983"
-    },
-    {
-      "id": "mal:2835",
-      "type": "series",
-      "name": "Patalliro!",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/56443l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1982"
-    },
-    {
-      "id": "mal:446",
-      "type": "series",
-      "name": "Knight Hunters Eternity",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/23693l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:3727",
-      "type": "movie",
-      "name": "Doraemon the Movie: Nobita's Dinosaur",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/72405l.jpg",
+      "name": "Wonderful Adventures of Nils",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/2296l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1980"
     },
     {
-      "id": "mal:2335",
+      "id": "mal:3327",
       "type": "series",
-      "name": "Legendary Brave Swordsman Yaiba",
-      "poster": "https://cdn.myanimelist.net/images/anime/1689/156444l.jpg",
+      "name": "Giant Gorg",
+      "poster": "https://cdn.myanimelist.net/images/anime/1784/97034l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1993"
+      "releaseInfo": "1984"
     },
     {
-      "id": "mal:2524",
+      "id": "mal:1423",
       "type": "series",
-      "name": "Jungle De Ikou!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1641/144940l.jpg",
+      "name": "Lupin III: Napoleon's Dictionary",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/61695l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:176",
+      "type": "series",
+      "name": "Triangle Heart: Sweet Songs Forever",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/17439l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2257",
+      "type": "series",
+      "name": "Taiyou no Kiba Dougram",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/14395l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:2317",
+      "type": "series",
+      "name": "Strange Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/1514/146401l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:5712",
+      "type": "series",
+      "name": "Moomin: Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/11862l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:10581",
+      "type": "series",
+      "name": "Mobile Suit Gundam 0083: Stardust Memory - The Mayfly of Space",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/29043l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:3012",
+      "type": "series",
+      "name": "Gekitou! Crush Gear Turbo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1793/143979l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:559",
+      "type": "series",
+      "name": "RahXephon: Kansoukyoku/Kanojo to Kanojo Jishin to - Thatness and Thereness",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/75739l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:999",
+      "type": "series",
+      "name": "Blue Seed Beyond",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/2871l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1767",
+      "type": "series",
+      "name": "Psycho Diver: Soul Siren",
+      "poster": "https://cdn.myanimelist.net/images/anime/1504/141312l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:557",
+      "type": "series",
+      "name": "Steel Angel Kurumi Encore",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/21112l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:8234",
+      "type": "series",
+      "name": "Muumin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1128/155737l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1969"
+    },
+    {
+      "id": "mal:921",
+      "type": "series",
+      "name": "Nurse Witch Komugi-chan Magikarte Z",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/46145l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
     }
   ]
 }

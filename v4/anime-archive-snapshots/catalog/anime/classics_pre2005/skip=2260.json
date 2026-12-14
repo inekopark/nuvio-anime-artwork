@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:3968",
+      "id": "mal:7862",
       "type": "series",
-      "name": "Dragoon",
-      "poster": "https://cdn.myanimelist.net/images/anime/1168/112113l.jpg",
+      "name": "Transformers: Robot Masters",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/19138l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "2004"
     },
     {
-      "id": "mal:9348",
-      "type": "movie",
-      "name": "Chibi Maruko-chan: Watashi no Suki na Uta",
-      "poster": "https://cdn.myanimelist.net/images/anime/1371/145203l.jpg",
+      "id": "mal:7245",
+      "type": "series",
+      "name": "The World's Most Famous Tales",
+      "poster": "https://cdn.myanimelist.net/images/anime/1714/153523l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:6311",
+      "type": "series",
+      "name": "Sarutobi Ecchan",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/59333l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "mal:1355",
+      "type": "series",
+      "name": "Dark Warrior",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/61777l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:6981",
+      "type": "series",
+      "name": "Super Zugan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1389/127689l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
     },
     {
-      "id": "mal:2059",
+      "id": "mal:6889",
       "type": "series",
-      "name": "Mainichi ga Nichiyoubi",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/62363l.jpg",
+      "name": "Time Bokan Series: Zenderman",
+      "poster": "https://cdn.myanimelist.net/images/anime/1695/133611l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1990"
+      "releaseInfo": "1979"
     },
     {
-      "id": "mal:33148",
+      "id": "mal:5933",
       "type": "series",
-      "name": "Detective Conan: Let's Experience the Jomon Period!",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/81492l.jpg",
+      "name": "Shiroi Kiba White Fang Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/81828l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1982"
     },
     {
-      "id": "mal:2612",
+      "id": "mal:12393",
       "type": "series",
-      "name": "Mrs. Pepperpot",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/3531l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1983"
-    },
-    {
-      "id": "mal:1705",
-      "type": "series",
-      "name": "Genma Wars",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/1705l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:9098",
-      "type": "movie",
-      "name": "Mobile Suit SD Gundam Festival",
-      "poster": "https://cdn.myanimelist.net/images/anime/1122/142332l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
-    },
-    {
-      "id": "mal:2679",
-      "type": "series",
-      "name": "The Enemy's the Pirates!: The Cats' Banquet",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/57441l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:6346",
-      "type": "series",
-      "name": "Cherry no Manma",
-      "poster": "https://cdn.myanimelist.net/images/anime/1074/142944l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:2574",
-      "type": "series",
-      "name": "Kashi no Ki Mokku",
-      "poster": "https://cdn.myanimelist.net/images/anime/1596/135781l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1972"
-    },
-    {
-      "id": "mal:2567",
-      "type": "series",
-      "name": "The Adventures of Piccolino",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/60891l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1976"
-    },
-    {
-      "id": "mal:6993",
-      "type": "movie",
-      "name": "Koneko no Rakugaki",
-      "poster": "https://cdn.myanimelist.net/images/anime/1990/156042l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1957"
-    },
-    {
-      "id": "mal:11447",
-      "type": "movie",
-      "name": "The Phantom Ship",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/68113l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1956"
-    },
-    {
-      "id": "mal:4386",
-      "type": "movie",
-      "name": "Great Mazinger tai Getter Robo G: Kuuchuu Daigekitotsu",
-      "poster": "https://cdn.myanimelist.net/images/anime/1736/99759l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1975"
-    },
-    {
-      "id": "mal:6068",
-      "type": "series",
-      "name": "Sensei no Ojikan: Dokidoki School Hours OVA",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/13253l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:27693",
-      "type": "series",
-      "name": "Heart Cocktail",
-      "poster": "https://cdn.myanimelist.net/images/anime/1132/153024l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:1099",
-      "type": "series",
-      "name": "Shadow Skill: Kurudaryuu Kousatsuhou no Himitsu",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/85750l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:6038",
-      "type": "series",
-      "name": "Transformers: Zone",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/13153l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:6718",
-      "type": "series",
-      "name": "Yamato 2520",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/61289l.jpg",
+      "name": "Oyako Club",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/34817l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1994"
     },
     {
-      "id": "mal:9837",
+      "id": "mal:8041",
       "type": "series",
-      "name": "Emblem Take 2",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/27231l.jpg",
+      "name": "Hermit Village",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/78110l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    },
+    {
+      "id": "mal:6625",
+      "type": "series",
+      "name": "Nono-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/15177l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:3267",
+      "type": "series",
+      "name": "Kingdom of Chaos: Born to Kill",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/23753l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2366",
+      "type": "series",
+      "name": "Touma Kishinden Oni",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/82993l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:4574",
+      "type": "series",
+      "name": "Saikyou Robot Daiouja",
+      "poster": "https://cdn.myanimelist.net/images/anime/1170/93954l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:38196",
+      "type": "series",
+      "name": "Chouetsu Sekai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1392/93503l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:16702",
+      "type": "series",
+      "name": "Doraemon: Nobita to Mirai Note",
+      "poster": "https://cdn.myanimelist.net/images/anime/1884/153175l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:12485",
+      "type": "series",
+      "name": "Gregory Horror Show: The Bloody Karte",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/35061l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:6779",
+      "type": "series",
+      "name": "Rocky Rackat!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1531/134124l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:9826",
+      "type": "series",
+      "name": "Okubyou na Venus",
+      "poster": "https://cdn.myanimelist.net/images/anime/1733/112137l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:24637",
+      "type": "series",
+      "name": "G-On Riders Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/63413l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:3778",
+      "type": "series",
+      "name": "Yuukan Club",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/73828l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
     }
   ]
 }

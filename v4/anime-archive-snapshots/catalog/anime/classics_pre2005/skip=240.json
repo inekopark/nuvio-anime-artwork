@@ -1,162 +1,162 @@
 {
   "metas": [
     {
-      "id": "mal:401",
+      "id": "mal:95",
       "type": "series",
-      "name": "Samurai X: Reflection",
-      "poster": "https://cdn.myanimelist.net/images/anime/1971/90877l.jpg",
+      "name": "∀ Gundam",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/78330l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2001"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:696",
+      "id": "mal:2559",
       "type": "series",
-      "name": "Tenchi Muyo! Tenchi Universe",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/61663l.jpg",
+      "name": "Romeo's Blue Skies",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/17979l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1995"
     },
     {
-      "id": "mal:190",
+      "id": "mal:569",
       "type": "series",
-      "name": "Love Hina Again",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/10289l.jpg",
+      "name": "The Irresponsible Captain Tylor",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/14898l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:341",
+      "type": "series",
+      "name": "Spiral: Bond of Reasoning",
+      "poster": "https://cdn.myanimelist.net/images/anime/1771/92118l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:168",
+      "id": "mal:192",
       "type": "series",
-      "name": "s-CRY-ed",
-      "poster": "https://cdn.myanimelist.net/images/anime/1181/138453l.jpg",
+      "name": "Love Hina Spring Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/82632l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2001"
     },
     {
-      "id": "mal:987",
+      "id": "mal:1087",
       "type": "series",
-      "name": "Dragon Ball GT: A Hero's Legacy",
-      "poster": "https://cdn.myanimelist.net/images/anime/1128/121990l.jpg",
+      "name": "Kimagure Orange Road",
+      "poster": "https://cdn.myanimelist.net/images/anime/1960/142715l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "1987"
     },
     {
-      "id": "mal:1365",
-      "type": "movie",
-      "name": "Case Closed Movie 06: The Phantom of Baker Street",
-      "poster": "https://cdn.myanimelist.net/images/anime/1400/94320l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:1002",
+      "id": "mal:242",
       "type": "series",
-      "name": "Gunbuster 2",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/50475l.jpg",
+      "name": "The Gokusen",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/25273l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:1453",
+      "id": "mal:984",
       "type": "series",
-      "name": "Maison Ikkoku",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/17576l.jpg",
+      "name": "Dragon Ball Z: Plan to Eradicate the Saiyans",
+      "poster": "https://cdn.myanimelist.net/images/anime/1021/116787l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1986"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:516",
+      "id": "mal:763",
       "type": "series",
-      "name": "Sgt. Frog",
-      "poster": "https://cdn.myanimelist.net/images/anime/1121/117792l.jpg",
+      "name": "Zoids",
+      "poster": "https://cdn.myanimelist.net/images/anime/1908/139655l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:731",
-      "type": "movie",
-      "name": "Interstella5555: The 5tory of The 5ecret 5tar 5ystem",
-      "poster": "https://cdn.myanimelist.net/images/anime/1618/146985l.jpg",
+      "id": "mal:4037",
+      "type": "series",
+      "name": "Cowboy Bebop: Session XX - Mish-Mash Blues",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/54341l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1668",
+      "type": "series",
+      "name": "Beyblade G Revolution",
+      "poster": "https://cdn.myanimelist.net/images/anime/1237/135138l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:1709",
+      "id": "mal:75",
       "type": "series",
-      "name": "Pokémon: Mewtwo Returns",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/87922l.jpg",
+      "name": "Fafner",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/50365l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:84",
+      "type": "series",
+      "name": "Mobile Suit Gundam 0083: Stardust Memory",
+      "poster": "https://cdn.myanimelist.net/images/anime/1404/106449l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:283",
+      "type": "series",
+      "name": "Anne of Green Gables",
+      "poster": "https://cdn.myanimelist.net/images/anime/1365/115824l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:51",
+      "type": "series",
+      "name": "Angel Sanctuary",
+      "poster": "https://cdn.myanimelist.net/images/anime/1627/146055l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2000"
     },
     {
-      "id": "mal:435",
+      "id": "mal:417",
       "type": "series",
-      "name": "Magic Knight Rayearth",
-      "poster": "https://cdn.myanimelist.net/images/anime/1683/97042l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:343",
-      "type": "series",
-      "name": "Tsukuyomi: Moon Phase",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/75255l.jpg",
+      "name": "Ragnarok the Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/2589l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2004"
     },
     {
-      "id": "mal:2248",
+      "id": "mal:86",
       "type": "series",
-      "name": "Naruto: Hidden Leaf Village Grand Sports Festival",
-      "poster": "https://cdn.myanimelist.net/images/anime/1/2473l.jpg",
+      "name": "Mobile Suit Gundam ZZ",
+      "poster": "https://cdn.myanimelist.net/images/anime/1964/149469l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
+      "releaseInfo": "1986"
     },
     {
-      "id": "mal:1251",
+      "id": "mal:253",
       "type": "series",
-      "name": "Nadia: The Secret of Blue Water",
-      "poster": "https://cdn.myanimelist.net/images/anime/1750/118570l.jpg",
+      "name": "Haré+Guu",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/24555l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1990"
+      "releaseInfo": "2001"
     },
     {
-      "id": "mal:514",
+      "id": "mal:5251",
       "type": "series",
-      "name": "Le Portrait de Petit Cossette",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/77004l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:1486",
-      "type": "series",
-      "name": "Kodocha",
-      "poster": "https://cdn.myanimelist.net/images/anime/1760/154408l.jpg",
+      "name": "Angel Densetsu",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/27104l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1996"
     },
     {
-      "id": "mal:393",
-      "type": "movie",
-      "name": "Escaflowne: A Girl in Gaea",
-      "poster": "https://cdn.myanimelist.net/images/anime/1539/94517l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:650",
+      "id": "mal:91",
       "type": "series",
-      "name": "Gunsmith Cats",
-      "poster": "https://cdn.myanimelist.net/images/anime/1461/152457l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:779",
-      "type": "movie",
-      "name": "Case Closed Movie 01: The Time Bombed Skyscraper",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/77131l.jpg",
+      "name": "Mobile Suit Gundam Wing: Endless Waltz",
+      "poster": "https://cdn.myanimelist.net/images/anime/1724/149786l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1997"
     }

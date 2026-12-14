@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:8883",
+      "id": "mal:39309",
       "type": "series",
-      "name": "Kikou Heidan J-Phoenix: PF Lips Shoutai",
-      "poster": "https://cdn.myanimelist.net/images/anime/13/32169l.jpg",
+      "name": "Ultraman Kids no Shouboutai",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
       "posterShape": "poster",
-      "releaseInfo": "2002"
+      "releaseInfo": "1990"
     },
     {
-      "id": "mal:22221",
+      "id": "mal:26313",
       "type": "series",
-      "name": "Monoshiri Daigaku: Ashita no Calendar",
-      "poster": "https://cdn.myanimelist.net/images/anime/1082/158294l.jpg",
+      "name": "Yakusoku: Africa Mizu to Midori",
+      "poster": "https://cdn.myanimelist.net/images/anime/1743/156658l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1966"
+      "releaseInfo": "1988"
     },
     {
-      "id": "mal:12529",
+      "id": "mal:52615",
       "type": "series",
-      "name": "Time-Patrol Bon: Fujiko F. Fujio Anime Special - SF Adventure",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/35117l.jpg",
+      "name": "Shounen Sunday CM: LOVe",
+      "poster": "https://cdn.myanimelist.net/images/anime/1837/126588l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1989"
+      "releaseInfo": "1996"
     },
     {
-      "id": "mal:22313",
+      "id": "mal:39153",
       "type": "series",
-      "name": "Shinken Densetsu: Tight Road",
-      "poster": "https://cdn.myanimelist.net/images/anime/1575/96382l.jpg",
+      "name": "Mary Bell no Hi no Youjin: Guratto Kitara Dousuru",
+      "poster": "https://cdn.myanimelist.net/images/anime/1699/98675l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:53025",
+      "type": "series",
+      "name": "Kashura II",
+      "poster": "https://cdn.myanimelist.net/images/anime/1315/127938l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:39343",
+      "type": "series",
+      "name": "Kobo-chan Special (1994)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1462/99318l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1994"
     },
     {
-      "id": "mal:7750",
+      "id": "mal:29740",
       "type": "series",
-      "name": "DigiGirl Pop!: Strawberry & Pop Mix Flavor",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/66695l.jpg",
+      "name": "Notteke Explet's",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/71508l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:51584",
+      "type": "series",
+      "name": "Butsu Zone",
+      "poster": "https://cdn.myanimelist.net/images/anime/1352/142605l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2003"
     },
     {
-      "id": "mal:23267",
-      "type": "movie",
-      "name": "Osaru no Tairyou",
-      "poster": "https://cdn.myanimelist.net/images/anime/1804/157350l.jpg",
+      "id": "mal:31694",
+      "type": "series",
+      "name": "Gakken no Zunou Kaihatsu Video",
+      "poster": "https://cdn.myanimelist.net/images/anime/1767/92074l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1933"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:19505",
+      "id": "mal:39353",
       "type": "series",
-      "name": "Kaizoku Ouji",
-      "poster": "https://cdn.myanimelist.net/images/anime/1677/100901l.jpg",
+      "name": "Chibi Maruko-chan no Konna Nori Kata Abunai yo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1517/99355l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1966"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:18815",
+      "id": "mal:35496",
       "type": "series",
-      "name": "Oh! Super Milk-chan Special",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/50619l.jpg",
+      "name": "Yuurei Yashiki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1207/160800l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:35331",
+      "type": "series",
+      "name": "Sguy and the Family Stone",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/85085l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:52397",
+      "type": "series",
+      "name": "Noman",
+      "poster": "https://cdn.myanimelist.net/images/anime/1528/125375l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1968"
+    },
+    {
+      "id": "mal:39157",
+      "type": "series",
+      "name": "Maple Town no Shouboutai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1416/121073l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:26327",
+      "type": "series",
+      "name": "Kitsune to Budou",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/66265l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:35577",
+      "type": "series",
+      "name": "Gerotan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1261/127127l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2002"
     },
     {
-      "id": "mal:10909",
-      "type": "movie",
-      "name": "Ultraman Kids: M7.8 Sei no Yukai na Nakama",
-      "poster": "https://cdn.myanimelist.net/images/anime/1738/142520l.jpg",
+      "id": "mal:35041",
+      "type": "series",
+      "name": "Uchuu Bouei-tai Taabou no Shinkirou Sei wo Sukue!",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/84574l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1984"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:9947",
+      "id": "mal:53024",
       "type": "series",
-      "name": "3000 Whys Of Blue Cat",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/27512l.jpg",
+      "name": "Kashura: Cardinal Funk",
+      "poster": "https://cdn.myanimelist.net/images/anime/1481/127936l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
-      "id": "mal:35390",
-      "type": "movie",
-      "name": "At the Border Checkpoint",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/85241l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1930"
-    },
-    {
-      "id": "mal:10815",
+      "id": "mal:41027",
       "type": "series",
-      "name": "UFO Senshi Dai Apolon 2",
-      "poster": "https://cdn.myanimelist.net/images/anime/1337/127058l.jpg",
+      "name": "Kaiketsu Zorori no Kyoufu no Hanayome Sakusen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1919/105323l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1976"
+      "releaseInfo": "2002"
     },
     {
-      "id": "mal:7698",
-      "type": "movie",
-      "name": "Sangokushi: Dai San Bu - Harukanaru Taichi",
-      "poster": "https://cdn.myanimelist.net/images/anime/1881/107570l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:17131",
+      "id": "mal:36591",
       "type": "series",
-      "name": "Dennou Sentai Voogie's★Angel: Forever and Ever",
-      "poster": "https://cdn.myanimelist.net/images/anime/1036/96489l.jpg",
+      "name": "Kerokero Keroppi no Bokura no Ohimesama",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/88435l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
-    },
-    {
-      "id": "mal:22241",
-      "type": "series",
-      "name": "Ribbon no Kishi Pilot",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/58317l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1966"
-    },
-    {
-      "id": "mal:16007",
-      "type": "movie",
-      "name": "Hyoutan Suzume",
-      "poster": "https://cdn.myanimelist.net/images/anime/1786/157260l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1959"
-    },
-    {
-      "id": "mal:7488",
-      "type": "movie",
-      "name": "Karo & Piyobupt: Imagination",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/17975l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:9885",
-      "type": "series",
-      "name": "Shin Bikkuriman",
-      "poster": "https://cdn.myanimelist.net/images/anime/1727/93730l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:7445",
-      "type": "movie",
-      "name": "Karo & Piyobupt: A House",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/17800l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:33358",
-      "type": "series",
-      "name": "Mahou no Star Magical Emi: Finale! Finale!",
-      "poster": "https://cdn.myanimelist.net/images/anime/1435/134562l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
+      "releaseInfo": "1993"
     }
   ]
 }

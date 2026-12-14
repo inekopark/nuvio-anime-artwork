@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:19513",
+      "id": "mal:26345",
       "type": "series",
-      "name": "Toki-iro Kaima",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/52345l.jpg",
+      "name": "Kogitsune no Okurimono",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/66285l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1989"
+      "releaseInfo": "1993"
     },
     {
-      "id": "mal:38722",
+      "id": "mal:25095",
       "type": "series",
-      "name": "Shadow Skill (1999)",
-      "poster": "https://cdn.myanimelist.net/images/anime/1816/161182l.jpg",
+      "name": "Hana Ichi Monme (OVA)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1371/160976l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:55041",
+      "type": "series",
+      "name": "Gegege no Kitarou: Copy Youkai vs. Kitarou - Fusei Shouhin ni wa Ki wo Tsukero!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1404/135371l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:30982",
+      "type": "series",
+      "name": "Shutter Chance",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/74526l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
-      "id": "mal:19971",
+      "id": "mal:26323",
       "type": "series",
-      "name": "The Stingiest Man in Town",
-      "poster": "https://cdn.myanimelist.net/images/anime/1749/157141l.jpg",
+      "name": "Hitotsu no Hana",
+      "poster": "https://cdn.myanimelist.net/images/anime/1652/160770l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1978"
+      "releaseInfo": "1991"
     },
     {
-      "id": "mal:19875",
+      "id": "mal:35105",
       "type": "series",
-      "name": "Robotan",
-      "poster": "https://cdn.myanimelist.net/images/anime/1315/154972l.jpg",
+      "name": "Together with Helen, Anne Sullivan",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/84698l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1966"
+      "releaseInfo": "1994"
     },
     {
-      "id": "mal:29363",
+      "id": "mal:48673",
       "type": "series",
-      "name": "Watashi no Ashinaga Ojisan Specials",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/70611l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:23855",
-      "type": "series",
-      "name": "Dennou Sentai Voogie's★Angel Gaiden: Susume! Super★Angels!",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/61707l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:6727",
-      "type": "series",
-      "name": "Mechanical Boy Dotakon",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/61425l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1981"
-    },
-    {
-      "id": "mal:5473",
-      "type": "series",
-      "name": "Tsuri Baka Nisshi",
-      "poster": "https://cdn.myanimelist.net/images/anime/1511/140779l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2002"
-    },
-    {
-      "id": "mal:30042",
-      "type": "movie",
-      "name": "Geori-eui Mubeopja",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/71955l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:41203",
-      "type": "series",
-      "name": "Infinite Ryvius Light",
-      "poster": "https://cdn.myanimelist.net/images/anime/1120/105783l.jpg",
+      "name": "SMAP 2000 Concert Anime",
+      "poster": "https://cdn.myanimelist.net/images/anime/1329/114206l.jpg",
       "posterShape": "poster",
       "releaseInfo": "2000"
     },
     {
-      "id": "mal:33791",
+      "id": "mal:26321",
       "type": "series",
-      "name": "Salaryman Man",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/81480l.jpg",
+      "name": "Soba no Hana Saita Hi",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/66259l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "2004"
+      "releaseInfo": "2000"
     },
     {
-      "id": "mal:24373",
+      "id": "mal:26297",
       "type": "series",
-      "name": "Bakabon Osomatsu no Karee wo Tazunete Sansenri",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/62947l.jpg",
+      "name": "Inori no Te",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/66235l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:26231",
+      "type": "series",
+      "name": "Kiniro no Kujira",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/66161l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:35280",
+      "type": "series",
+      "name": "Fuyuyasumi da. Zenin Shuugou!",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/84976l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:30977",
+      "type": "series",
+      "name": "Umi no Koumori",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/74521l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:28575",
+      "type": "series",
+      "name": "Hanshin Awaji Daishinsai ni Manabu: Boku wa, Ano Hi wo Wasurenai.",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/68955l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:26315",
+      "type": "series",
+      "name": "Okaasan, Nakanaide",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/66253l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:26249",
+      "type": "series",
+      "name": "Mina's Village and the River",
+      "poster": "https://cdn.myanimelist.net/images/anime/1508/155499l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:60355",
+      "type": "series",
+      "name": "Custom Robo The Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1328/146602l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:62343",
+      "type": "series",
+      "name": "Chibi Maruko-chan Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/1959/151690l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1991"
     },
     {
-      "id": "mal:17307",
+      "id": "mal:27961",
       "type": "series",
-      "name": "Dr. Typhoon",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/46205l.jpg",
+      "name": "Science Anime: Choudendou Monogatari",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:57113",
+      "type": "series",
+      "name": "Black Rubber Shoes",
+      "poster": "https://cdn.myanimelist.net/images/anime/1588/139576l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:31016",
+      "type": "series",
+      "name": "Juuroku Jizou Monogatari: Sensou no Gisei ni Natta Kodomo-tachi",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/74568l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1991"
-    },
-    {
-      "id": "mal:6072",
-      "type": "movie",
-      "name": "Eleven Cats and an Albatross",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/13275l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:5994",
-      "type": "series",
-      "name": "Midoriyama Koukou Koushien-hen",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/75589l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1989"
-    },
-    {
-      "id": "mal:29677",
-      "type": "movie",
-      "name": "Shadow",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/71335l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1967"
-    },
-    {
-      "id": "mal:33344",
-      "type": "movie",
-      "name": "Cello Hiki no Gauche",
-      "poster": "https://cdn.myanimelist.net/images/anime/1672/112935l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1963"
-    },
-    {
-      "id": "mal:31258",
-      "type": "movie",
-      "name": "Box",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/75697l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1982"
-    },
-    {
-      "id": "mal:8897",
-      "type": "series",
-      "name": "Marine Boy",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/24675l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1966"
-    },
-    {
-      "id": "mal:22461",
-      "type": "series",
-      "name": "Hello Kitty in The Dream Thief",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/58679l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1993"
     }
   ]
 }

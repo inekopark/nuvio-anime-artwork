@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:3185",
+      "id": "mal:31494",
       "type": "series",
-      "name": "Fortune Quest",
-      "poster": "https://cdn.myanimelist.net/images/anime/1173/96479l.jpg",
+      "name": "Mini-Chara Macross",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/75898l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "2002"
     },
     {
-      "id": "mal:2630",
+      "id": "mal:11268",
       "type": "series",
-      "name": "Doraemon Meets Hattori the Ninja",
-      "poster": "https://cdn.myanimelist.net/images/anime/4/16720l.jpg",
+      "name": "Ganso Tensai Bakabon",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/60841l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1982"
+      "releaseInfo": "1975"
     },
     {
-      "id": "mal:6734",
+      "id": "mal:2824",
       "type": "series",
-      "name": "Galaxy Express 999: Eternal Traveller Emeraldas",
-      "poster": "https://cdn.myanimelist.net/images/anime/1672/156953l.jpg",
+      "name": "Barbapapa Around the World",
+      "poster": "https://cdn.myanimelist.net/images/anime/1885/114869l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1980"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:5755",
+      "id": "mal:2599",
       "type": "series",
-      "name": "Blue Comet SPT Layzner",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/53335l.jpg",
+      "name": "Juusenki L-Gaim I: Pentagona Window + Lady Gavlet",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/3503l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1986"
     },
     {
-      "id": "mal:4044",
+      "id": "mal:9978",
       "type": "series",
-      "name": "Humanoid Monster Bem",
-      "poster": "https://cdn.myanimelist.net/images/anime/10/64521l.jpg",
+      "name": "Dinosaur Expedition Born Free",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/60897l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1968"
+      "releaseInfo": "1976"
     },
     {
-      "id": "mal:2282",
+      "id": "mal:33151",
       "type": "series",
-      "name": "In The Beginning: The Bible Stories",
-      "poster": "https://cdn.myanimelist.net/images/anime/1750/98941l.jpg",
+      "name": "Meitantei Conan: Kodai Kyouryuu no Nazo ni Semare!",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/79627l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1997"
+      "releaseInfo": "2002"
     },
     {
-      "id": "mal:3463",
-      "type": "movie",
-      "name": "A.LI.CE",
-      "poster": "https://cdn.myanimelist.net/images/anime/1401/112244l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:37865",
+      "id": "mal:23645",
       "type": "series",
-      "name": "Pokemon: Aki no Special",
-      "poster": "https://cdn.myanimelist.net/images/anime/1287/123875l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1997"
-    },
-    {
-      "id": "mal:2624",
-      "type": "series",
-      "name": "A Dog of Flanders: My Patrasche",
-      "poster": "https://cdn.myanimelist.net/images/anime/1168/156873l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1992"
-    },
-    {
-      "id": "mal:3990",
-      "type": "movie",
-      "name": "The Spider and the Tulip",
-      "poster": "https://cdn.myanimelist.net/images/anime/1666/158388l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1943"
-    },
-    {
-      "id": "mal:7366",
-      "type": "movie",
-      "name": "Please Save My Earth Movie: From Alice to Rin-kun",
-      "poster": "https://cdn.myanimelist.net/images/anime/9/17794l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1995"
-    },
-    {
-      "id": "mal:4966",
-      "type": "movie",
-      "name": "Self Portrait",
-      "poster": "https://cdn.myanimelist.net/images/anime/3/68385l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1988"
-    },
-    {
-      "id": "mal:2299",
-      "type": "series",
-      "name": "Tekkaman Blade: Burning Clock",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/17858l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:20667",
-      "type": "series",
-      "name": "Mobile Suit Gundam: Zeonic Front - Indignation of Zeon.",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/54731l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2001"
-    },
-    {
-      "id": "mal:3811",
-      "type": "series",
-      "name": "The Adventures of the Little Prince",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/36539l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1978"
-    },
-    {
-      "id": "mal:2066",
-      "type": "series",
-      "name": "Gall Force: The Revolution",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/26528l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:3519",
-      "type": "series",
-      "name": "Mr. Stain on Junk Alley",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/67227l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2003"
-    },
-    {
-      "id": "mal:2365",
-      "type": "series",
-      "name": "Grandeek",
-      "poster": "https://cdn.myanimelist.net/images/anime/1861/119405l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2000"
-    },
-    {
-      "id": "mal:2716",
-      "type": "series",
-      "name": "Urayasu Tekkin Kazoku",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/3656l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1998"
-    },
-    {
-      "id": "mal:8643",
-      "type": "series",
-      "name": "Dance Till Tomorrow",
-      "poster": "https://cdn.myanimelist.net/images/anime/1548/111843l.jpg",
+      "name": "Anime Art Video Collection: Douwa",
+      "poster": "https://cdn.myanimelist.net/images/anime/1708/156630l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:4013",
+      "type": "series",
+      "name": "Paul in Fantasy Island",
+      "poster": "https://cdn.myanimelist.net/images/anime/1257/156847l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "mal:13047",
+      "type": "series",
+      "name": "Symphonic Poem: Jungle Emperor Leo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1321/132902l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:3839",
+      "type": "series",
+      "name": "Himitsu no Akko-chan 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/1527/154303l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:8375",
+      "type": "series",
+      "name": "Chougattai Majutsu Robot Ginguiser",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/51471l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "mal:5833",
+      "type": "series",
+      "name": "Tondemo Senshi Muteking",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/88117l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:1892",
+      "type": "series",
+      "name": "YAT Anshin! Uchuu Ryokou 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1703/154430l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:7664",
+      "type": "series",
+      "name": "The Wonderful Adventures of Nils Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/69741l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:10313",
+      "type": "series",
+      "name": "Dallos Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/1752/116764l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:5829",
+      "type": "series",
+      "name": "Blocker Gundan IV Machine Blaster",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/72561l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "mal:3596",
+      "type": "series",
+      "name": "Lightning Trap: Leina & Laika",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/56759l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:27559",
+      "type": "series",
+      "name": "Mellow",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/66773l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:5104",
+      "type": "series",
+      "name": "Adventures of Pepero the Andes Boy",
+      "poster": "https://cdn.myanimelist.net/images/anime/1006/150386l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "mal:24089",
+      "type": "series",
+      "name": "High School Jingi",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/62609l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
     }
   ]
 }

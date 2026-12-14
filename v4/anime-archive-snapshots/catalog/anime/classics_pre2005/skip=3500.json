@@ -1,164 +1,164 @@
 {
   "metas": [
     {
-      "id": "mal:16530",
+      "id": "mal:25613",
       "type": "series",
-      "name": "Ojamanga Yamada-kun",
-      "poster": "https://cdn.myanimelist.net/images/anime/1213/134205l.jpg",
+      "name": "Genki Genki Non-tan: Utaou! Christmas",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/65135l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1980"
+      "releaseInfo": "2004"
     },
     {
-      "id": "mal:2028",
+      "id": "mal:29489",
       "type": "series",
-      "name": "Zettai Muteki Raijin-Oh (1992)",
-      "poster": "https://cdn.myanimelist.net/images/anime/1781/94499l.jpg",
+      "name": "Karasu no Puuta",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/70849l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:39371",
+      "type": "series",
+      "name": "Nintama Rantarou no Jitensha Anzen Kyoushitsu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1995/99402l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:33200",
+      "type": "series",
+      "name": "Shounen Ashibe Anzen Kyouiku Anime",
+      "poster": "https://cdn.myanimelist.net/images/anime/1230/99050l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1992"
     },
     {
-      "id": "mal:8723",
+      "id": "mal:26141",
       "type": "series",
-      "name": "Anime Rakugo Kan",
-      "poster": "https://cdn.myanimelist.net/images/anime/1912/160487l.jpg",
+      "name": "Hato yo: Hiroshima no Sora wo",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/66031l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1992"
+      "releaseInfo": "1999"
     },
     {
-      "id": "mal:20975",
+      "id": "mal:39154",
       "type": "series",
-      "name": "Seisenshi Dunbine Memorial",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/55405l.jpg",
+      "name": "Mary Bell no Koutsuu Anzen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1667/159400l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:35242",
+      "type": "series",
+      "name": "21-seiki wa Minna ga Shuyaku",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/84892l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:35060",
+      "type": "series",
+      "name": "Nihon no Obake-banashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/84591l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1988"
     },
     {
-      "id": "mal:52131",
+      "id": "mal:27851",
       "type": "series",
-      "name": "Boogiepop Dengeki Bunko CMs",
-      "poster": "https://cdn.myanimelist.net/images/anime/1272/124605l.jpg",
+      "name": "Ushiro no Seki no Ochiai-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/67467l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1999"
+      "releaseInfo": "1995"
     },
     {
-      "id": "mal:25027",
-      "type": "movie",
-      "name": "Little Polar Bear: Shirokuma-kun, Doko e?",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/64087l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:25029",
+      "id": "mal:25059",
       "type": "series",
-      "name": "Little Polar Bear: Shirokuma-kun, Fune ni Noru",
-      "poster": "https://cdn.myanimelist.net/images/anime/1820/143527l.jpg",
+      "name": "Nikoniko, Pun",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/64121l.jpg",
       "posterShape": "poster",
-      "releaseInfo": "1991"
+      "releaseInfo": "1988"
     },
     {
-      "id": "mal:2710",
-      "type": "movie",
-      "name": "Nintama Rantarou Movie",
-      "poster": "https://cdn.myanimelist.net/images/anime/1320/134317l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1996"
-    },
-    {
-      "id": "mal:32259",
+      "id": "mal:60018",
       "type": "series",
-      "name": "Mahou no Tenshi Creamy Mami: Perfect Memory",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/77437l.jpg",
+      "name": "The Adventures of Slaim",
+      "poster": "https://cdn.myanimelist.net/images/anime/1292/145887l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:48947",
+      "type": "series",
+      "name": "Twin Bee Paradise Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/1738/150538l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:39158",
+      "type": "series",
+      "name": "Maple Town no Koutsuu Anzen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1044/135533l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1987"
     },
     {
-      "id": "mal:13795",
+      "id": "mal:20227",
       "type": "series",
-      "name": "The Green Wind",
-      "poster": "https://cdn.myanimelist.net/images/anime/2/38303l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
-    },
-    {
-      "id": "mal:16454",
-      "type": "series",
-      "name": "Surf Side High-School",
-      "poster": "https://cdn.myanimelist.net/images/anime/11/44584l.jpg",
+      "name": "Yocchan no Biidama",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/53837l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1999"
     },
     {
-      "id": "mal:23975",
+      "id": "mal:35104",
       "type": "series",
-      "name": "Fukuyama Gekijou: Natsu no Himitsu",
-      "poster": "https://cdn.myanimelist.net/images/anime/1969/112457l.jpg",
+      "name": "A Christmas Carol",
+      "poster": "https://cdn.myanimelist.net/images/anime/1743/160387l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:55258",
+      "type": "series",
+      "name": "Popee The Performer: Kids Station IDs",
+      "poster": "https://cdn.myanimelist.net/images/anime/1765/135796l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:35095",
+      "type": "series",
+      "name": "Hiroshima no Enoki",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:28113",
+      "type": "series",
+      "name": "Hey, Addachi!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1158/155528l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:35177",
+      "type": "series",
+      "name": "Kyoro-chan no Koutsuu Anzen",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/84789l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:25589",
+      "type": "series",
+      "name": "Yeongsimi",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/65099l.jpg",
       "posterShape": "poster",
       "releaseInfo": "1990"
-    },
-    {
-      "id": "mal:11405",
-      "type": "series",
-      "name": "Skyers 5",
-      "poster": "https://cdn.myanimelist.net/images/anime/1010/130421l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1967"
-    },
-    {
-      "id": "mal:34878",
-      "type": "series",
-      "name": "Dr. Slump: Arale-chan - Penguin Mura no Shouboutai",
-      "poster": "https://cdn.myanimelist.net/images/anime/7/84158l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1984"
-    },
-    {
-      "id": "mal:10774",
-      "type": "series",
-      "name": "Soccer Fever",
-      "poster": "https://cdn.myanimelist.net/images/anime/1556/154971l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1994"
-    },
-    {
-      "id": "mal:19681",
-      "type": "series",
-      "name": "Hustle Punch",
-      "poster": "https://cdn.myanimelist.net/images/anime/8/59619l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1965"
-    },
-    {
-      "id": "mal:17603",
-      "type": "series",
-      "name": "Mr. Pen Pen",
-      "poster": "https://cdn.myanimelist.net/images/anime/12/47235l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1986"
-    },
-    {
-      "id": "mal:4097",
-      "type": "movie",
-      "name": "Praise be to Small Ills",
-      "poster": "https://cdn.myanimelist.net/images/anime/5/7481l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1973"
-    },
-    {
-      "id": "mal:12897",
-      "type": "series",
-      "name": "Space Patrol Hopper",
-      "poster": "https://cdn.myanimelist.net/images/anime/1113/102522l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "1965"
-    },
-    {
-      "id": "mal:33335",
-      "type": "series",
-      "name": "Japanese Classical Stories",
-      "poster": "https://cdn.myanimelist.net/images/anime/6/80091l.jpg",
-      "posterShape": "poster",
-      "releaseInfo": "2004"
     }
   ]
 }
