@@ -1,0 +1,28 @@
+{
+  "id": "com.inekopark.nuvio.winter2024.fanart",
+  "version": "0.1.0",
+  "name": "Nuvio Winter 2024 Fanart Logo Test",
+  "description": "Winter 2024 MAL catalog with reviewed Kitsu and Fanart.tv poster artwork.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "anime"
+  ],
+  "idPrefixes": [
+    "mal:"
+  ],
+  "catalogs": [
+    {
+      "id": "winter_2024",
+      "type": "anime",
+      "name": "🍥 Winter 2024 · Fanart Logo Test",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    }
+  ]
+}
