@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:249",
+      "type": "series",
+      "name": "InuYasha",
+      "poster": "https://cdn.myanimelist.net/images/anime/1589/95329l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:6",
+      "type": "series",
+      "name": "Trigun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1130/120002l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:437",
+      "type": "movie",
+      "name": "Perfect Blue",
+      "poster": "https://cdn.myanimelist.net/images/anime/1254/134212l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:270",
+      "type": "series",
+      "name": "Hellsing",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/19956l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:33",
+      "type": "series",
+      "name": "Berserk",
+      "poster": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:578",
+      "type": "movie",
+      "name": "Grave of the Fireflies",
+      "poster": "https://cdn.myanimelist.net/images/anime/1485/141208l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:392",
+      "type": "series",
+      "name": "Yu Yu Hakusho: Ghost Files",
+      "poster": "https://cdn.myanimelist.net/images/anime/1228/111372l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:43",
+      "type": "movie",
+      "name": "Ghost in the Shell",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/82594l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:263",
+      "type": "series",
+      "name": "Fighting Spirit",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/86334l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:527",
+      "type": "series",
+      "name": "Pokémon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1787/140239l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:225",
+      "type": "series",
+      "name": "Dragon Ball GT",
+      "poster": "https://cdn.myanimelist.net/images/anime/1262/93119l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:512",
+      "type": "movie",
+      "name": "Kiki's Delivery Service",
+      "poster": "https://cdn.myanimelist.net/images/anime/1579/140483l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:136",
+      "type": "series",
+      "name": "Hunter x Hunter",
+      "poster": "https://cdn.myanimelist.net/images/anime/1305/132237l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:120",
+      "type": "series",
+      "name": "Fruits Basket",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/75204l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:513",
+      "type": "movie",
+      "name": "Castle in the Sky",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/37799l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:71",
+      "type": "series",
+      "name": "Full Metal Panic!",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/75259l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:45",
+      "type": "series",
+      "name": "Rurouni Kenshin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1346/119505l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:59",
+      "type": "series",
+      "name": "Chobits",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/24648l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:232",
+      "type": "series",
+      "name": "Cardcaptor Sakura",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/60781l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:323",
+      "type": "series",
+      "name": "Paranoia Agent",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/10240l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    }
+  ]
+}

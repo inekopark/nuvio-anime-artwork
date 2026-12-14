@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:35020",
+      "type": "series",
+      "name": "Sekai Jinken Sengen",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/84549l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:52475",
+      "type": "series",
+      "name": "Ryuujin Kappei",
+      "poster": "https://cdn.myanimelist.net/images/anime/1100/127039l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:52153",
+      "type": "series",
+      "name": "Where's the Fish?",
+      "poster": "https://cdn.myanimelist.net/images/anime/1221/124629l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:50138",
+      "type": "movie",
+      "name": "Fire-blown Bamboo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1025/118813l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:43275",
+      "type": "movie",
+      "name": "Da Luo Bo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1103/118094l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1960"
+    },
+    {
+      "id": "mal:43236",
+      "type": "movie",
+      "name": "Lao Po Po De Zao Shu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1555/118026l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1958"
+    },
+    {
+      "id": "mal:39505",
+      "type": "series",
+      "name": "Doubutsu Mura no World Cup: Yoiko no Koutsuu Anzen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1434/99726l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:56762",
+      "type": "series",
+      "name": "Bikkuriman: Kirakira Tokubetsu Zoukan-gou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1298/138792l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:52090",
+      "type": "series",
+      "name": "25-fun de Wakaru Tegata Kogitte no Hanashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1918/155450l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:43266",
+      "type": "movie",
+      "name": "Gui Hou Fen Shu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1774/118058l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1959"
+    },
+    {
+      "id": "mal:43233",
+      "type": "movie",
+      "name": "Xiao Pengyou Men",
+      "poster": "https://cdn.myanimelist.net/images/anime/1236/118023l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1958"
+    },
+    {
+      "id": "mal:39229",
+      "type": "series",
+      "name": "Time Slip 1923: Mori no Miracle Jishin Taiken",
+      "poster": "https://cdn.myanimelist.net/images/anime/1511/98953l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:36322",
+      "type": "series",
+      "name": "Shippai Ippai mo Ikkai",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:53188",
+      "type": "movie",
+      "name": "Undercurrent",
+      "poster": "https://cdn.myanimelist.net/images/anime/1020/128598l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:52156",
+      "type": "series",
+      "name": "I Lost My Dad!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1082/124632l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:43347",
+      "type": "movie",
+      "name": "Meitounao He Bugaoxing",
+      "poster": "https://cdn.myanimelist.net/images/anime/1321/118132l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1962"
+    },
+    {
+      "id": "mal:39501",
+      "type": "series",
+      "name": "Kaminari Boy Pikatta-kun no Koutsuu Anzen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1026/152064l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:39342",
+      "type": "series",
+      "name": "Kobo-chan no Koutsuu Anzen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1725/99317l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:35085",
+      "type": "series",
+      "name": "Kyouiku Eiga-sai Jushou Anime Series",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/84672l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:48206",
+      "type": "series",
+      "name": "Mujigae Yojeong Tongtong",
+      "poster": "https://cdn.myanimelist.net/images/anime/1045/126933l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    }
+  ]
+}

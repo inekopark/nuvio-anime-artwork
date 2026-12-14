@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:1096",
+      "type": "movie",
+      "name": "Patlabor 2: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/74764l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:324",
+      "type": "series",
+      "name": "Patlabor: The Mobile Police - The TV Series",
+      "poster": "https://cdn.myanimelist.net/images/anime/1739/144310l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:1491",
+      "type": "series",
+      "name": "Galaxy Express 999",
+      "poster": "https://cdn.myanimelist.net/images/anime/1685/104554l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:1288",
+      "type": "series",
+      "name": "Patlabor: The Mobile Police",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/24151l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:1520",
+      "type": "series",
+      "name": "Black Jack",
+      "poster": "https://cdn.myanimelist.net/images/anime/1595/157673l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:252",
+      "type": "series",
+      "name": "Madlax",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/57237l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:2385",
+      "type": "series",
+      "name": "One Piece: Django's Dance Carnival",
+      "poster": "https://cdn.myanimelist.net/images/anime/1691/140427l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1372",
+      "type": "series",
+      "name": "You're Under Arrest (1996)",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/16767l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:466",
+      "type": "series",
+      "name": "One Piece: Defeat the Pirate Ganzack!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1365/154275l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:3014",
+      "type": "movie",
+      "name": "Legend of the Galactic Heroes: My Conquest is the Sea of Stars",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/51345l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:2775",
+      "type": "series",
+      "name": "Genocyber",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/3751l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:690",
+      "type": "series",
+      "name": "Vampire Princess Miyu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1427/134363l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:4793",
+      "type": "movie",
+      "name": "Pokémon: Pikachu and Pichu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1075/97384l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:304",
+      "type": "movie",
+      "name": "Ah! My Goddess: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/71211l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:155",
+      "type": "movie",
+      "name": "X: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/23579l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:568",
+      "type": "series",
+      "name": "Bubblegum Crisis Tokyo 2040",
+      "poster": "https://cdn.myanimelist.net/images/anime/1477/154267l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:2000",
+      "type": "movie",
+      "name": "Roujin Z",
+      "poster": "https://cdn.myanimelist.net/images/anime/1584/93628l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:800",
+      "type": "series",
+      "name": "NieA Under 7",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/18922l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:279",
+      "type": "series",
+      "name": "Requiem from the Darkness",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/30681l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:230",
+      "type": "series",
+      "name": "Air Master",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/21019l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    }
+  ]
+}

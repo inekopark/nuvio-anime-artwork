@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:30204",
+      "type": "movie",
+      "name": "Ryoukan-san",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/72271l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:23097",
+      "type": "movie",
+      "name": "Kousagi Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1275/148189l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1954"
+    },
+    {
+      "id": "mal:6760",
+      "type": "movie",
+      "name": "Cynical Hysterie Hour: Henshin!",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/27149l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:42248",
+      "type": "movie",
+      "name": "Eizou (Kage)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1078/108082l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:27371",
+      "type": "movie",
+      "name": "Sore Ike! Anpanman: Bokura wa Hero",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/66455l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:30213",
+      "type": "movie",
+      "name": "Be Vague",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/72283l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:19909",
+      "type": "movie",
+      "name": "Pipi Tobenai Hotaru",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/53081l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:16828",
+      "type": "movie",
+      "name": "Hokseong Robot Sseondeo A",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/45166l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:30392",
+      "type": "movie",
+      "name": "Tyo Story",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/72757l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:49351",
+      "type": "movie",
+      "name": "The Fullmoon Tradition: Indra Pilot Film",
+      "poster": "https://cdn.myanimelist.net/images/anime/1242/116284l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:29948",
+      "type": "movie",
+      "name": "Chibikuro Sambo to Futago no Otouto",
+      "poster": "https://cdn.myanimelist.net/images/anime/1077/157338l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1957"
+    },
+    {
+      "id": "mal:22887",
+      "type": "movie",
+      "name": "Hyokkori Hyoutan Shima",
+      "poster": "https://cdn.myanimelist.net/images/anime/1726/154974l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1967"
+    },
+    {
+      "id": "mal:10203",
+      "type": "movie",
+      "name": "Bikkuriman: Daiichiji Seima Taisen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1436/97580l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:27501",
+      "type": "movie",
+      "name": "Sore Ike! Anpanman: Anpanman to Tanoshii Nakama-tachi",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/66671l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:23633",
+      "type": "movie",
+      "name": "Poppoya-san: Nonki Ekichou",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/61211l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1948"
+    },
+    {
+      "id": "mal:36701",
+      "type": "movie",
+      "name": "Ari to Kaeru",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1935"
+    },
+    {
+      "id": "mal:16480",
+      "type": "movie",
+      "name": "Prince Mackaroo the Movie: The Promised Summer - Ojaru and Semira",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/44464l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:29833",
+      "type": "movie",
+      "name": "The Tree of Courage",
+      "poster": "https://cdn.myanimelist.net/images/anime/1496/157697l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "mal:30973",
+      "type": "movie",
+      "name": "Urashima Tarou (1952)",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1952"
+    },
+    {
+      "id": "mal:30065",
+      "type": "movie",
+      "name": "Osamishi Tani no Wakare Uta",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/72050l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1971"
+    }
+  ]
+}

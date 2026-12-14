@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:178",
+      "type": "series",
+      "name": "Ultra Maniac",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/53571l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2076",
+      "type": "series",
+      "name": "The File of Young Kindaichi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1702/120440l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:1055",
+      "type": "series",
+      "name": "Blame!",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/2713l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:396",
+      "type": "series",
+      "name": "Banner of the Stars",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/61111l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:1946",
+      "type": "series",
+      "name": "Tomorrow's Nadja",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/75381l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2354",
+      "type": "series",
+      "name": "Devilman: The Birth",
+      "poster": "https://cdn.myanimelist.net/images/anime/1549/137672l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:937",
+      "type": "series",
+      "name": "Appleseed",
+      "poster": "https://cdn.myanimelist.net/images/anime/1512/107901l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:785",
+      "type": "series",
+      "name": "Otaku no Video",
+      "poster": "https://cdn.myanimelist.net/images/anime/1217/117018l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:566",
+      "type": "series",
+      "name": "Birdy the Mighty",
+      "poster": "https://cdn.myanimelist.net/images/anime/1635/118380l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1237",
+      "type": "series",
+      "name": "One Piece: Open Upon the Great Sea! A Father's Huge, HUGE Dream!",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/20850l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:564",
+      "type": "series",
+      "name": "Puni Puni Poemy",
+      "poster": "https://cdn.myanimelist.net/images/anime/1353/133562l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2623",
+      "type": "movie",
+      "name": "The Dog of Flanders",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/75599l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:882",
+      "type": "movie",
+      "name": "Yu Yu Hakusho: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1807/125752l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:1397",
+      "type": "series",
+      "name": "Macross 7",
+      "poster": "https://cdn.myanimelist.net/images/anime/1740/98831l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:2800",
+      "type": "series",
+      "name": "Candy Candy",
+      "poster": "https://cdn.myanimelist.net/images/anime/1014/155437l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "mal:277",
+      "type": "series",
+      "name": "Mahoromatic ~Something More Beautiful~",
+      "poster": "https://cdn.myanimelist.net/images/anime/1367/98136l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:2363",
+      "type": "series",
+      "name": "Pokémon Chronicles",
+      "poster": "https://cdn.myanimelist.net/images/anime/1231/141945l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1356",
+      "type": "series",
+      "name": "Fist of the North Star 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1912/106020l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:299",
+      "type": "series",
+      "name": ".hack//Liminality",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/23079l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:403",
+      "type": "series",
+      "name": "Hanaukyou Maid-tai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1879/153234l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    }
+  ]
+}

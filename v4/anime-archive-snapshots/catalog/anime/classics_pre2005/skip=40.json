@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:268",
+      "type": "series",
+      "name": "Golden Boy",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/62867l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:185",
+      "type": "series",
+      "name": "Initial D First Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/1384/127972l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:66",
+      "type": "series",
+      "name": "Azumanga Daioh: The Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1066/117358l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:481",
+      "type": "series",
+      "name": "Yu-Gi-Oh!",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/77055l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:467",
+      "type": "series",
+      "name": "Ghost in the Shell: Stand Alone Complex",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/50857l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:552",
+      "type": "series",
+      "name": "Digimon: Digital Monsters",
+      "poster": "https://cdn.myanimelist.net/images/anime/1471/99249l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:530",
+      "type": "series",
+      "name": "Sailor Moon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1440/92258l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:572",
+      "type": "movie",
+      "name": "Nausicaä of the Valley of the Wind",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/75914l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:5",
+      "type": "movie",
+      "name": "Cowboy Bebop: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1439/93480l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:585",
+      "type": "movie",
+      "name": "Whisper of the Heart",
+      "poster": "https://cdn.myanimelist.net/images/anime/1764/138714l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:384",
+      "type": "series",
+      "name": "Gantz",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/5998l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:154",
+      "type": "series",
+      "name": "Shaman King",
+      "poster": "https://cdn.myanimelist.net/images/anime/1722/99235l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:57",
+      "type": "series",
+      "name": "Beck: Mongolian Chop Squad",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/11636l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:235",
+      "type": "series",
+      "name": "Case Closed",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/75199l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:820",
+      "type": "series",
+      "name": "Legend of the Galactic Heroes",
+      "poster": "https://cdn.myanimelist.net/images/anime/1976/142016l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:486",
+      "type": "series",
+      "name": "Kino's Journey",
+      "poster": "https://cdn.myanimelist.net/images/anime/1763/95397l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:202",
+      "type": "series",
+      "name": "Wolf's Rain",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/59403l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:387",
+      "type": "series",
+      "name": "Haibane Renmei",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/13134l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:24",
+      "type": "series",
+      "name": "School Rumble",
+      "poster": "https://cdn.myanimelist.net/images/anime/1465/142014l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:170",
+      "type": "series",
+      "name": "Slam Dunk",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/86890l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    }
+  ]
+}

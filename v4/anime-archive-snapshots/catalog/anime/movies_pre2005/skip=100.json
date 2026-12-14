@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:1089",
+      "type": "movie",
+      "name": "Super Dimension Fortress Macross: Do You Remember Love?",
+      "poster": "https://cdn.myanimelist.net/images/anime/1080/107017l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:1090",
+      "type": "movie",
+      "name": "Mobile Suit Gundam I",
+      "poster": "https://cdn.myanimelist.net/images/anime/1915/128896l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:1034",
+      "type": "movie",
+      "name": "Royal Space Force: The Wings of Honneamise",
+      "poster": "https://cdn.myanimelist.net/images/anime/1811/112663l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:2386",
+      "type": "movie",
+      "name": "One Piece: Dream Soccer King",
+      "poster": "https://cdn.myanimelist.net/images/anime/1065/145480l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:2962",
+      "type": "movie",
+      "name": "Digimon Movie 02 - Digimon Hurricane Touchdown! Supreme Evolution! The Golden Digimentals.",
+      "poster": "https://cdn.myanimelist.net/images/anime/1042/143225l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:1096",
+      "type": "movie",
+      "name": "Patlabor 2: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/74764l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:3014",
+      "type": "movie",
+      "name": "Legend of the Galactic Heroes: My Conquest is the Sea of Stars",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/51345l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:4793",
+      "type": "movie",
+      "name": "Pokémon: Pikachu and Pichu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1075/97384l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:304",
+      "type": "movie",
+      "name": "Ah! My Goddess: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/71211l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:155",
+      "type": "movie",
+      "name": "X: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/23579l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:2000",
+      "type": "movie",
+      "name": "Roujin Z",
+      "poster": "https://cdn.myanimelist.net/images/anime/1584/93628l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1240",
+      "type": "movie",
+      "name": "Sailor Moon SuperS the Movie: Black Dream Hole",
+      "poster": "https://cdn.myanimelist.net/images/anime/1952/117493l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:1091",
+      "type": "movie",
+      "name": "Mobile Suit Gundam II: Soldiers of Sorrow",
+      "poster": "https://cdn.myanimelist.net/images/anime/1336/143747l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:420",
+      "type": "movie",
+      "name": "Spriggan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1549/134328l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1092",
+      "type": "movie",
+      "name": "Mobile Suit Gundam III: Encounters in Space",
+      "poster": "https://cdn.myanimelist.net/images/anime/1318/128901l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:3016",
+      "type": "movie",
+      "name": "Legend of the Galactic Heroes: Overture to a New War",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/22498l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:1951",
+      "type": "movie",
+      "name": "Neo Tokyo",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/18685l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:1192",
+      "type": "movie",
+      "name": "Kakurenbo: Hide & Seek",
+      "poster": "https://cdn.myanimelist.net/images/anime/1799/112887l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:2490",
+      "type": "movie",
+      "name": "One Piece: Take Aim! The Pirate Baseball King",
+      "poster": "https://cdn.myanimelist.net/images/anime/1961/145481l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:88",
+      "type": "movie",
+      "name": "Mobile Suit Gundam F91",
+      "poster": "https://cdn.myanimelist.net/images/anime/1637/95288l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    }
+  ]
+}

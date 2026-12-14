@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:10059",
+      "type": "movie",
+      "name": "Sore Ike! Anpanman: Tsumikijou no Himitsu",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/27775l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:30965",
+      "type": "movie",
+      "name": "Ninpuu Kamui Gaiden: Tsukihigai no Maki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1407/141808l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "mal:27575",
+      "type": "movie",
+      "name": "Spy Gekimetsu",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/66779l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1942"
+    },
+    {
+      "id": "mal:24489",
+      "type": "series",
+      "name": "Trusty Ginjiro",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/63169l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:16786",
+      "type": "movie",
+      "name": "Defenders of Space",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/45126l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:17721",
+      "type": "movie",
+      "name": "Rennyo Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/47227l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:9950",
+      "type": "series",
+      "name": "Hulu Xiongdi",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/27547l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:8239",
+      "type": "series",
+      "name": "Call of the wild",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/56735l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:27723",
+      "type": "series",
+      "name": "Kasumin 2nd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/67257l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:25983",
+      "type": "series",
+      "name": "Private Eye Dol",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/66087l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:9421",
+      "type": "series",
+      "name": "SmaSTATION-3 SMAnime",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/26092l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:35519",
+      "type": "series",
+      "name": "Mahou no Yousei Persia: Kaiten Mokuba",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/85623l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:22477",
+      "type": "series",
+      "name": "Hello Kitty in The Day the Big Clock Stopped",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/58695l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:9383",
+      "type": "series",
+      "name": "Chie-chan Funsenki: Jarinko Chie",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/26026l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:28057",
+      "type": "movie",
+      "name": "Dangobei Torimonochou: Hirake - Goma no Maki",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/67927l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1952"
+    },
+    {
+      "id": "mal:25627",
+      "type": "movie",
+      "name": "\"Aesop\" no Ohanashi yori: Ushi to Kaeru, Yokubatta Inu",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/65151l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:16458",
+      "type": "movie",
+      "name": "Perrine Monogatari Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/44400l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:22975",
+      "type": "movie",
+      "name": "Kaibutsu-kun: Demon no Ken",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/59587l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:20027",
+      "type": "series",
+      "name": "Nihon Meisaku Douwa Series: Akai Tori no Kokoro",
+      "poster": "https://cdn.myanimelist.net/images/anime/1126/96190l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:23011",
+      "type": "series",
+      "name": "Otoko Doahou! Koushien",
+      "poster": "https://cdn.myanimelist.net/images/anime/1930/156448l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    }
+  ]
+}

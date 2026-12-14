@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:42279",
+      "type": "movie",
+      "name": "Wind",
+      "poster": "https://cdn.myanimelist.net/images/anime/1238/108146l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:25329",
+      "type": "movie",
+      "name": "The Story of a Whale Who Fell in Love With a Submarine",
+      "poster": "https://cdn.myanimelist.net/images/anime/1619/158885l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:16814",
+      "type": "movie",
+      "name": "Son O-gong gwa Byeoldeul-ui Jeonjaeng",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/45154l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:29800",
+      "type": "movie",
+      "name": "Urameshi Denwa",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/71587l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "mal:29928",
+      "type": "movie",
+      "name": "Jataka Monogatari: Kiniro no Shika",
+      "poster": "https://cdn.myanimelist.net/images/anime/1000/116454l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1969"
+    },
+    {
+      "id": "mal:42233",
+      "type": "movie",
+      "name": "Suirin: Karma (Ni)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1463/108057l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:28693",
+      "type": "movie",
+      "name": "A Biblic Fantasy: Adam and Eve",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/69263l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1951"
+    },
+    {
+      "id": "mal:24857",
+      "type": "movie",
+      "name": "Akagaki Genzou: Tokuri no Wakare",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/63851l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1924"
+    },
+    {
+      "id": "mal:16253",
+      "type": "movie",
+      "name": "Umi Da! Funade Da! Nikoniko, Pun",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/43743l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:26033",
+      "type": "movie",
+      "name": "Obake Entotsu no Uta",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/65869l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:34162",
+      "type": "movie",
+      "name": "Minikui Ahiru no Ko",
+      "poster": "https://cdn.myanimelist.net/images/anime/1416/160814l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1968"
+    },
+    {
+      "id": "mal:24683",
+      "type": "movie",
+      "name": "Manzai Taikouki",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/63535l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:33342",
+      "type": "movie",
+      "name": "Ari to Kirigirisu",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/80260l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1962"
+    },
+    {
+      "id": "mal:31017",
+      "type": "movie",
+      "name": "Neko wa Ikite Iru",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/75022l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "mal:31052",
+      "type": "movie",
+      "name": "Saru Getchu Movie: Ougon no Pipo Helmet - Ukki Battle",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/75754l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:27561",
+      "type": "movie",
+      "name": "J League wo 100-bai Tanoshiku Miru Houhou!!",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/66765l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:16552",
+      "type": "movie",
+      "name": "Hungry Best 5",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/44654l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:22991",
+      "type": "movie",
+      "name": "Obake no Q-Tarou: Susume! 1/100 Daisakusen",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/59615l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:22993",
+      "type": "movie",
+      "name": "Obake no Q-Tarou: Tobidase! Bake Bake Daisakusen",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/59617l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:33484",
+      "type": "movie",
+      "name": "Shiroi Zou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1718/160825l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    }
+  ]
+}

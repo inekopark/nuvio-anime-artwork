@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:5813",
+      "type": "movie",
+      "name": "Taro Urashima",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/12222l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "mal:2840",
+      "type": "movie",
+      "name": "Welcome to Lodoss Island!",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/61305l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:3847",
+      "type": "movie",
+      "name": "The Wild Swans",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/78477l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "mal:13755",
+      "type": "movie",
+      "name": "Shanshui Qing",
+      "poster": "https://cdn.myanimelist.net/images/anime/1058/145274l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:3203",
+      "type": "movie",
+      "name": "Chibi Maruko-chan Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1064/152214l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:7330",
+      "type": "movie",
+      "name": "Tottoko Hamtarou Movie 2: Ham-Ham Hamuuja! Maboroshi no Princess",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/17586l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:11659",
+      "type": "movie",
+      "name": "Pink: Water Thieves Rain Thieves",
+      "poster": "https://cdn.myanimelist.net/images/anime/1605/107687l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:3752",
+      "type": "movie",
+      "name": "Puss-in-Boots: Travels Around the World in 80 Days",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/61463l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "mal:29927",
+      "type": "movie",
+      "name": "Kaguya-hime (1961)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1651/112762l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1961"
+    },
+    {
+      "id": "mal:33232",
+      "type": "movie",
+      "name": "Area 88 Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1142/134481l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:19401",
+      "type": "movie",
+      "name": "Kuusou no Soratobu Kikai-tachi",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/52001l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:2069",
+      "type": "movie",
+      "name": "Gude Crest: The Emblem of Gude",
+      "poster": "https://cdn.myanimelist.net/images/anime/1427/97307l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:9087",
+      "type": "movie",
+      "name": "Musha, Knight, Commando: SD Gundam Emergency Sortie",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/25171l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:2646",
+      "type": "movie",
+      "name": "Dorami & Doraemons: Robot School's Seven Mysteries",
+      "poster": "https://cdn.myanimelist.net/images/anime/1257/134133l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:7491",
+      "type": "movie",
+      "name": "Dragon Quest - Emblem of Roto",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/17980l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:6994",
+      "type": "movie",
+      "name": "Kitty's Studio",
+      "poster": "https://cdn.myanimelist.net/images/anime/1818/121361l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1959"
+    },
+    {
+      "id": "mal:1833",
+      "type": "movie",
+      "name": "Garaga",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/28323l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:7786",
+      "type": "movie",
+      "name": "Arabian Nights: Sinbad's Adventures",
+      "poster": "https://cdn.myanimelist.net/images/anime/1600/158191l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1962"
+    },
+    {
+      "id": "mal:12663",
+      "type": "movie",
+      "name": "Patalliro! Stardust Keikaku",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/35537l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:2456",
+      "type": "movie",
+      "name": "Legend of the Forest",
+      "poster": "https://cdn.myanimelist.net/images/anime/1766/104285l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:36310",
+      "type": "series",
+      "name": "Gomen ne Chitchi",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/87712l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:56462",
+      "type": "series",
+      "name": "Umeyon Ekisu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1043/138092l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:49255",
+      "type": "movie",
+      "name": "Nonsense Monogatari Dai 2-hen: Kaizokusen",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "mal:43458",
+      "type": "movie",
+      "name": "Dingding vs. the Monkey King",
+      "poster": "https://cdn.myanimelist.net/images/anime/1019/154806l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:43346",
+      "type": "movie",
+      "name": "Yike Da Baicai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1532/118131l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1961"
+    },
+    {
+      "id": "mal:43287",
+      "type": "movie",
+      "name": "Deng Mingtian",
+      "poster": "https://cdn.myanimelist.net/images/anime/1547/118107l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1962"
+    },
+    {
+      "id": "mal:43277",
+      "type": "movie",
+      "name": "Mu Yang Shao Nian",
+      "poster": "https://cdn.myanimelist.net/images/anime/1453/118096l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1960"
+    },
+    {
+      "id": "mal:43267",
+      "type": "movie",
+      "name": "Ji Gong Dou Xi Shuai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1074/118059l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1959"
+    },
+    {
+      "id": "mal:43232",
+      "type": "movie",
+      "name": "Yi Ge Xin Zu Qiu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1429/118021l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1957"
+    },
+    {
+      "id": "mal:43231",
+      "type": "movie",
+      "name": "Shuang Bao Tai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1132/118020l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1957"
+    },
+    {
+      "id": "mal:43196",
+      "type": "movie",
+      "name": "Luotuo Xian Wu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1667/115465l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1935"
+    },
+    {
+      "id": "mal:39502",
+      "type": "series",
+      "name": "Kaminari Boy Pikatta-kun no Jitensha Kyoushitsu",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:39427",
+      "type": "series",
+      "name": "Higuma no Ongaeshi",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:39263",
+      "type": "series",
+      "name": "Hare Tokidoki Buta: Noriyasu-kun no Hi no Youjin",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:43501",
+      "type": "movie",
+      "name": "Lao Shan Dao Shi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1923/118250l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:43359",
+      "type": "movie",
+      "name": "Zhang Fa Mei",
+      "poster": "https://cdn.myanimelist.net/images/anime/1523/118139l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    },
+    {
+      "id": "mal:43358",
+      "type": "movie",
+      "name": "Huang Jin Meng",
+      "poster": "https://cdn.myanimelist.net/images/anime/1282/118137l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    },
+    {
+      "id": "mal:39409",
+      "type": "movie",
+      "name": "Chiro no Ki Ookiku Naare",
+      "poster": "https://cdn.myanimelist.net/images/anime/1778/99486l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:43345",
+      "type": "movie",
+      "name": "Si Yaodai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1886/118130l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1962"
+    },
+    {
+      "id": "mal:43259",
+      "type": "movie",
+      "name": "Mi Feng Yu Qiu Yin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1228/118051l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1959"
+    }
+  ]
+}

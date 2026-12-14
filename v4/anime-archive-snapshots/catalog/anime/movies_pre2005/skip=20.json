@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:543",
+      "type": "movie",
+      "name": "Vampire Hunter D: Bloodlust",
+      "poster": "https://cdn.myanimelist.net/images/anime/1571/135153l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:433",
+      "type": "movie",
+      "name": "The Place Promised in Our Early Days",
+      "poster": "https://cdn.myanimelist.net/images/anime/1725/133738l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1033",
+      "type": "movie",
+      "name": "Millennium Actress",
+      "poster": "https://cdn.myanimelist.net/images/anime/1648/93626l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:187",
+      "type": "movie",
+      "name": "Initial D Third Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/40397l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:570",
+      "type": "movie",
+      "name": "Jin-Roh: The Wolf Brigade",
+      "poster": "https://cdn.myanimelist.net/images/anime/1323/103343l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:1117",
+      "type": "movie",
+      "name": "Pokémon: The Movie 2000",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/41801l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:1118",
+      "type": "movie",
+      "name": "Pokémon 3: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/80288l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:468",
+      "type": "movie",
+      "name": "Ghost in the Shell 2: Innocence",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/75628l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:901",
+      "type": "movie",
+      "name": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1451/121524l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:905",
+      "type": "movie",
+      "name": "Dragon Ball Z: Fusion Reborn",
+      "poster": "https://cdn.myanimelist.net/images/anime/1015/93675l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:1029",
+      "type": "movie",
+      "name": "Only Yesterday",
+      "poster": "https://cdn.myanimelist.net/images/anime/1289/138708l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1119",
+      "type": "movie",
+      "name": "Pokémon 4Ever",
+      "poster": "https://cdn.myanimelist.net/images/anime/1906/94415l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:898",
+      "type": "movie",
+      "name": "Dragon Ball Z: Cooler's Revenge",
+      "poster": "https://cdn.myanimelist.net/images/anime/1113/121523l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1462",
+      "type": "movie",
+      "name": "Memories",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/74781l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:617",
+      "type": "movie",
+      "name": "Ninja Scroll",
+      "poster": "https://cdn.myanimelist.net/images/anime/1520/145971l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:459",
+      "type": "movie",
+      "name": "One Piece: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1770/97704l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:896",
+      "type": "movie",
+      "name": "Dragon Ball Z: The Tree of Might",
+      "poster": "https://cdn.myanimelist.net/images/anime/1956/90345l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:906",
+      "type": "movie",
+      "name": "Dragon Ball Z: Wrath of the Dragon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1704/93676l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:903",
+      "type": "movie",
+      "name": "Dragon Ball Z: Broly - Second Coming",
+      "poster": "https://cdn.myanimelist.net/images/anime/1191/93673l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:899",
+      "type": "movie",
+      "name": "Dragon Ball Z: The Return of Cooler",
+      "poster": "https://cdn.myanimelist.net/images/anime/1007/93669l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    }
+  ]
+}

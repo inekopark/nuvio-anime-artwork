@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:43280",
+      "type": "movie",
+      "name": "Xiao Yanzi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1835/118099l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1960"
+    },
+    {
+      "id": "mal:43271",
+      "type": "movie",
+      "name": "The Pigeon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1496/118062l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1960"
+    },
+    {
+      "id": "mal:43269",
+      "type": "movie",
+      "name": "San Zhi Hu Die",
+      "poster": "https://cdn.myanimelist.net/images/anime/1785/118060l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1959"
+    },
+    {
+      "id": "mal:43221",
+      "type": "movie",
+      "name": "Cuxin de Xiaopang",
+      "poster": "https://cdn.myanimelist.net/images/anime/1603/118075l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1955"
+    },
+    {
+      "id": "mal:36325",
+      "type": "series",
+      "name": "Wao-kun no Hane",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:36312",
+      "type": "series",
+      "name": "Nyanpara no Nakama-tachi",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/87714l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:57166",
+      "type": "series",
+      "name": "Shounen Miyamoto Musashi: Wanpaku Nitouryuu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1024/156710l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:51847",
+      "type": "movie",
+      "name": "Spiral Labyrinth",
+      "poster": "https://cdn.myanimelist.net/images/anime/1916/123894l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:43248",
+      "type": "movie",
+      "name": "Xiao Hou Yu Bai Pang",
+      "poster": "https://cdn.myanimelist.net/images/anime/1831/118040l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1958"
+    },
+    {
+      "id": "mal:43245",
+      "type": "movie",
+      "name": "Qiang Shang De Hua",
+      "poster": "https://cdn.myanimelist.net/images/anime/1799/118080l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1958"
+    },
+    {
+      "id": "mal:39254",
+      "type": "series",
+      "name": "Oyako de Manabu: Kaji no Youjin - Jishin no Youjin",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:48216",
+      "type": "movie",
+      "name": "Turtle Hero",
+      "poster": "https://cdn.myanimelist.net/images/anime/1737/126941l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:43246",
+      "type": "movie",
+      "name": "Guo Hou Shan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1570/118035l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1958"
+    },
+    {
+      "id": "mal:39405",
+      "type": "series",
+      "name": "Kaitei-koku no Koutsuu Anzen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1957/99484l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:39308",
+      "type": "series",
+      "name": "Fire Robo 119 tai Kyonshii Kyonta",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:39307",
+      "type": "series",
+      "name": "Kyonshii Kyonta no Koutsuu Anzen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1241/99144l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:36321",
+      "type": "series",
+      "name": "Itsumo Kokoro ni Hohoemi wo",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:54574",
+      "type": "movie",
+      "name": "Seizoki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1202/133604l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1964"
+    },
+    {
+      "id": "mal:47061",
+      "type": "movie",
+      "name": "Hao Mao Mimi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1579/115511l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:43357",
+      "type": "movie",
+      "name": "The Golden Conch",
+      "poster": "https://cdn.myanimelist.net/images/anime/1851/118136l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    }
+  ]
+}

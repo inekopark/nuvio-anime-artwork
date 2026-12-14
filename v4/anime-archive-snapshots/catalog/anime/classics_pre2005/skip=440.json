@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:2252",
+      "type": "series",
+      "name": "Devilman",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/72913l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "mal:579",
+      "type": "series",
+      "name": "Battle Programmer Shirase",
+      "poster": "https://cdn.myanimelist.net/images/anime/1561/152505l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1593",
+      "type": "series",
+      "name": "Azumanga Web Daioh",
+      "poster": "https://cdn.myanimelist.net/images/anime/1186/139941l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:130",
+      "type": "series",
+      "name": "Saiyuki Reload",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/24719l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2390",
+      "type": "series",
+      "name": "Kirby: Right Back at Ya!",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/22184l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:812",
+      "type": "series",
+      "name": "Arjuna",
+      "poster": "https://cdn.myanimelist.net/images/anime/1294/133834l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:407",
+      "type": "series",
+      "name": "Detective School Q",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/407l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1678",
+      "type": "series",
+      "name": "Cyborg 009",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/21620l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1485",
+      "type": "series",
+      "name": "Baby and Me",
+      "poster": "https://cdn.myanimelist.net/images/anime/1011/134392l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:788",
+      "type": "series",
+      "name": "Eiken",
+      "poster": "https://cdn.myanimelist.net/images/anime/1693/135144l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:229",
+      "type": "series",
+      "name": "Ninja Nonsense",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/6591l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:125",
+      "type": "series",
+      "name": "Twin Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/1498/145934l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1362",
+      "type": "movie",
+      "name": "Street Fighter II: The Animated Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1579/154835l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:7728",
+      "type": "series",
+      "name": "Hellsing: Psalm of the Darkness",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/19043l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:5526",
+      "type": "movie",
+      "name": "Pokémon: Pikachu's Summer Vacation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1927/97383l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:119",
+      "type": "series",
+      "name": "Final Approach",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/14607l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:573",
+      "type": "series",
+      "name": "Saber Marionette J",
+      "poster": "https://cdn.myanimelist.net/images/anime/1754/97053l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:455",
+      "type": "series",
+      "name": "Fantastic Children",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/77062l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1472",
+      "type": "series",
+      "name": "City Hunter 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/1147/94393l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:548",
+      "type": "movie",
+      "name": "Sky Blue",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/10332l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    }
+  ]
+}

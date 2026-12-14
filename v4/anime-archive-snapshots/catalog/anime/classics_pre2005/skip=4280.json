@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:4096",
+      "type": "movie",
+      "name": "The Water Seed",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/7480l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "mal:30096",
+      "type": "movie",
+      "name": "Lao Fu Zi Shui Hu Chuan",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/72100l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:22111",
+      "type": "movie",
+      "name": "Kattobase! Dreamers: Carp Tanjou Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1567/145981l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:19887",
+      "type": "movie",
+      "name": "Shouri Toushu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1937/156733l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:30814",
+      "type": "movie",
+      "name": "Landscape",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/74281l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:22567",
+      "type": "series",
+      "name": "Monkichi the Monkey in The Gold Axe and the Silver Axe",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/58883l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:29391",
+      "type": "series",
+      "name": "Pinky Wakuwaku Tabi Stroll",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/70661l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:23707",
+      "type": "series",
+      "name": "The Princess of the Desert Kingdom",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/61377l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:17479",
+      "type": "movie",
+      "name": "Bad Badtz-Maru no Ore no Pochi wa Sekaiichi",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/46703l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:11097",
+      "type": "movie",
+      "name": "Zou no Inai Doubutsuen",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/30721l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:22637",
+      "type": "series",
+      "name": "Keroppi in Let's Be Friends",
+      "poster": "https://cdn.myanimelist.net/images/anime/1784/148389l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:22615",
+      "type": "series",
+      "name": "Keroppi in the Frog's Secret House",
+      "poster": "https://cdn.myanimelist.net/images/anime/1769/160728l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:30012",
+      "type": "movie",
+      "name": "Tekusuke Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/71950l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1938"
+    },
+    {
+      "id": "mal:27557",
+      "type": "series",
+      "name": "Ajisai no Uta",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/66759l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:16804",
+      "type": "movie",
+      "name": "Super Metal Robot Solar 123",
+      "poster": "https://cdn.myanimelist.net/images/anime/1675/159525l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:16021",
+      "type": "series",
+      "name": "Miracle Psychicer Seizan",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/43185l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:42585",
+      "type": "movie",
+      "name": "Black Cat (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1322/108714l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "mal:22617",
+      "type": "series",
+      "name": "Pochacco in Exciting Birthday",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/58957l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:20113",
+      "type": "movie",
+      "name": "Sore Ike! Anpanman: Tekka no Maki-chan to Kin no Kamameshidon",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/53597l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:31644",
+      "type": "series",
+      "name": "Deniroo's Circus",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/76256l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    }
+  ]
+}

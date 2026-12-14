@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:2071",
+      "type": "movie",
+      "name": "Hana Yori Dango The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1935/157246l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:2460",
+      "type": "movie",
+      "name": "Maison Ikkoku: Final Chapter",
+      "poster": "https://cdn.myanimelist.net/images/anime/1571/135332l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:718",
+      "type": "series",
+      "name": "If I See You in My Dreams",
+      "poster": "https://cdn.myanimelist.net/images/anime/1949/127321l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1413",
+      "type": "series",
+      "name": "Lupin III: Alcatraz Connection",
+      "poster": "https://cdn.myanimelist.net/images/anime/1899/134187l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:3829",
+      "type": "movie",
+      "name": "The Diary of Anne Frank",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/46771l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:2203",
+      "type": "series",
+      "name": "Captain Harlock: Arcadia of my Youth - Endless Orbit SSX",
+      "poster": "https://cdn.myanimelist.net/images/anime/1541/92869l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:231",
+      "type": "series",
+      "name": "Shrine of the Morning Mist",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/75196l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:2060",
+      "type": "movie",
+      "name": "Gall Force 1: Eternal Story",
+      "poster": "https://cdn.myanimelist.net/images/anime/1720/121339l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:5967",
+      "type": "series",
+      "name": "Kinnikuman II Sei: Ultimate Muscle",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/22234l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:2598",
+      "type": "series",
+      "name": "Heavy Metal L-Gaim",
+      "poster": "https://cdn.myanimelist.net/images/anime/1312/148892l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:623",
+      "type": "series",
+      "name": "Shichinin no Nana",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/35193l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:752",
+      "type": "series",
+      "name": "Fish in the Trap",
+      "poster": "https://cdn.myanimelist.net/images/anime/1430/143802l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:783",
+      "type": "series",
+      "name": "Miami Guns",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/783l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:1199",
+      "type": "series",
+      "name": "Ninjaboy Rantaro",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/74028l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:496",
+      "type": "movie",
+      "name": "The Dagger of Kamui",
+      "poster": "https://cdn.myanimelist.net/images/anime/1073/94233l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:2486",
+      "type": "series",
+      "name": "Rumiko Takahashi Anthology",
+      "poster": "https://cdn.myanimelist.net/images/anime/1272/129752l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1777",
+      "type": "movie",
+      "name": "The Weathering Continent",
+      "poster": "https://cdn.myanimelist.net/images/anime/1796/114316l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:2463",
+      "type": "series",
+      "name": "Bomber Bikers of Shonan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1338/141478l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:244",
+      "type": "series",
+      "name": "Agatha Christie's Great Detectives Poirot and Marple",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/3149l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:3077",
+      "type": "series",
+      "name": "Laughing Salesman",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/61389l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    }
+  ]
+}

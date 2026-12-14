@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:17951",
+      "type": "series",
+      "name": "Hello Kitty in Snow White",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/47809l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:9376",
+      "type": "series",
+      "name": "Yamato Takeru: After War",
+      "poster": "https://cdn.myanimelist.net/images/anime/1240/96605l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:3817",
+      "type": "series",
+      "name": "Space Travelers",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/61225l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:5013",
+      "type": "series",
+      "name": "Adrift in the Pacific",
+      "poster": "https://cdn.myanimelist.net/images/anime/1124/157402l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:8956",
+      "type": "series",
+      "name": "Denkou Chou Tokkyuu Hikarian",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/75836l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:8753",
+      "type": "series",
+      "name": "Ultraman Kids: 30 Million Light-Years in Search of Mother",
+      "poster": "https://cdn.myanimelist.net/images/anime/1353/136492l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:7601",
+      "type": "series",
+      "name": "Mashin Eiyuuden Wataru: Owarinaki Toki no Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1090/94148l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:5223",
+      "type": "series",
+      "name": "Robotan (1986)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1121/154973l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:35158",
+      "type": "series",
+      "name": "Warau Salesman Special Program",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/84768l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:23581",
+      "type": "series",
+      "name": "Romeo no Aoi Sora Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/60941l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:3758",
+      "type": "movie",
+      "name": "Panda no Daibouken",
+      "poster": "https://cdn.myanimelist.net/images/anime/1169/112826l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1973"
+    },
+    {
+      "id": "mal:30886",
+      "type": "movie",
+      "name": "Mu Di",
+      "poster": "https://cdn.myanimelist.net/images/anime/1921/157903l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    },
+    {
+      "id": "mal:8155",
+      "type": "movie",
+      "name": "Spooky Kitaro: Crash!! The Great Rebellion of the Multi-Dimensional Yōkai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1383/100504l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:6074",
+      "type": "movie",
+      "name": "21-Emon: To Space! The Barefoot Princess",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/13278l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:13551",
+      "type": "series",
+      "name": "Shuukan Storyland",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/37873l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:7626",
+      "type": "movie",
+      "name": "Triton of the Sea (1979)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1736/153090l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:9881",
+      "type": "series",
+      "name": "Chou Supercar Gattiger",
+      "poster": "https://cdn.myanimelist.net/images/anime/1788/155101l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "mal:9391",
+      "type": "series",
+      "name": "Ginga Hyouryuu Vifam 13",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/73993l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:12981",
+      "type": "series",
+      "name": "Kono Shihai kara no Sotsugyou: Ozaki Yutaka",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/52725l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:30449",
+      "type": "series",
+      "name": "Dr. Slump: Robot Taiketsu! Shukuteki Dr. Mashirito Toujou / Keen de Yuushou!? Penguin Grand Prix",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/72852l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    }
+  ]
+}

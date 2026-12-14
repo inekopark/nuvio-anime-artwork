@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:1362",
+      "type": "movie",
+      "name": "Street Fighter II: The Animated Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1579/154835l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:5526",
+      "type": "movie",
+      "name": "Pokémon: Pikachu's Summer Vacation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1927/97383l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:548",
+      "type": "movie",
+      "name": "Sky Blue",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/10332l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2623",
+      "type": "movie",
+      "name": "The Dog of Flanders",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/75599l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:882",
+      "type": "movie",
+      "name": "Yu Yu Hakusho: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1807/125752l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:1078",
+      "type": "movie",
+      "name": "Cardcaptor Sakura: Leave it to Kero! Theatrical Version",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/28850l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:883",
+      "type": "movie",
+      "name": "Yu Yu Hakusho the Movie: Poltergeist Report",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/14592l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:1441",
+      "type": "movie",
+      "name": "Night on the Galactic Railroad",
+      "poster": "https://cdn.myanimelist.net/images/anime/1694/120347l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:3033",
+      "type": "movie",
+      "name": "Digimon Tamers: Runaway Locomon",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/4418l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:4792",
+      "type": "movie",
+      "name": "Pokémon: Pikachu's Rescue Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1488/97386l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:536",
+      "type": "movie",
+      "name": "Slayers: The Motion Picture",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/2644l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:1259",
+      "type": "movie",
+      "name": "Saint Seiya: The Heaven Chapter - Overture",
+      "poster": "https://cdn.myanimelist.net/images/anime/1373/156620l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:212",
+      "type": "movie",
+      "name": "Project A-Ko",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/58391l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:1006",
+      "type": "movie",
+      "name": "Tenchi Muyo! In Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/1319/160316l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:418",
+      "type": "movie",
+      "name": "Ranma ½: Big Trouble in Nekonron, China",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/76023l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1793",
+      "type": "movie",
+      "name": "A Wind Named Amnesia",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/1793l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:1921",
+      "type": "movie",
+      "name": "Urusei Yatsura Movie 2: Beautiful Dreamer",
+      "poster": "https://cdn.myanimelist.net/images/anime/1999/98665l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:792",
+      "type": "movie",
+      "name": "Ranma ½: The Movie 2 - The Battle of Togenkyo: Rescue the Brides!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1855/95323l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1301",
+      "type": "movie",
+      "name": "Galaxy Express 999",
+      "poster": "https://cdn.myanimelist.net/images/anime/1495/160574l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:3032",
+      "type": "movie",
+      "name": "Digimon Tamers: Battle of Adventurers",
+      "poster": "https://cdn.myanimelist.net/images/anime/1886/151065l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    }
+  ]
+}

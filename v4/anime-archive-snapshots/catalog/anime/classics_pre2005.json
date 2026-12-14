@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:20",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://cdn.myanimelist.net/images/anime/1141/142503l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:21",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://cdn.myanimelist.net/images/anime/1244/138851l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:269",
+      "type": "series",
+      "name": "Bleach",
+      "poster": "https://cdn.myanimelist.net/images/anime/1541/147774l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1",
+      "type": "series",
+      "name": "Cowboy Bebop",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/19644l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:30",
+      "type": "series",
+      "name": "Neon Genesis Evangelion",
+      "poster": "https://cdn.myanimelist.net/images/anime/1314/108941l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:199",
+      "type": "movie",
+      "name": "Spirited Away",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/79597l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:226",
+      "type": "series",
+      "name": "Elfen Lied",
+      "poster": "https://cdn.myanimelist.net/images/anime/1780/121555l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:121",
+      "type": "series",
+      "name": "Fullmetal Alchemist",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/75815l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:431",
+      "type": "movie",
+      "name": "Howl's Moving Castle",
+      "poster": "https://cdn.myanimelist.net/images/anime/1470/138723l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:164",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://cdn.myanimelist.net/images/anime/1355/147277l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:19",
+      "type": "series",
+      "name": "Monster",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/18793l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:205",
+      "type": "series",
+      "name": "Samurai Champloo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1370/135212l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:813",
+      "type": "series",
+      "name": "Dragon Ball Z",
+      "poster": "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:523",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://cdn.myanimelist.net/images/anime/1110/147278l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:223",
+      "type": "series",
+      "name": "Dragon Ball",
+      "poster": "https://cdn.myanimelist.net/images/anime/1887/92364l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:32",
+      "type": "movie",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://cdn.myanimelist.net/images/anime/1404/98182l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:47",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://cdn.myanimelist.net/images/anime/1408/114012l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:245",
+      "type": "series",
+      "name": "Great Teacher Onizuka",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/11460l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:339",
+      "type": "series",
+      "name": "Serial Experiments Lain",
+      "poster": "https://cdn.myanimelist.net/images/anime/1718/91550l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:227",
+      "type": "series",
+      "name": "FLCL",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/77356l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    }
+  ]
+}

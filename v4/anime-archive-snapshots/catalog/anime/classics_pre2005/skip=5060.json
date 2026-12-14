@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:30944",
+      "type": "series",
+      "name": "Muku Hatojuu no Meiken Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/74448l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:27849",
+      "type": "series",
+      "name": "Nezumi-kun no Chokki",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/67465l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:26273",
+      "type": "series",
+      "name": "Tenka wo Mezashita Sannin no Bushou",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/66211l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:43219",
+      "type": "movie",
+      "name": "Dongguo Xiansheng",
+      "poster": "https://cdn.myanimelist.net/images/anime/1839/113996l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1955"
+    },
+    {
+      "id": "mal:30284",
+      "type": "series",
+      "name": "Taabou no Ganbaru Sengen",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/72472l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:29709",
+      "type": "movie",
+      "name": "Introspection",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/71457l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:52032",
+      "type": "movie",
+      "name": "Gaksital",
+      "poster": "https://cdn.myanimelist.net/images/anime/1222/124343l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:27841",
+      "type": "series",
+      "name": "Karasu no Panya-san/Dorobou Gakkou",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/67457l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:51245",
+      "type": "movie",
+      "name": "Heungbuwa Nolbu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1729/121431l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1967"
+    },
+    {
+      "id": "mal:38928",
+      "type": "series",
+      "name": "Koeda-chan CMs",
+      "poster": "https://cdn.myanimelist.net/images/anime/1163/97979l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "mal:29209",
+      "type": "series",
+      "name": "Tomodachi de Iyou ne",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/70279l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:27847",
+      "type": "series",
+      "name": "Kyoushitsu wa Obake ga Ippai/Boku wa Yuusha da zo",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/67463l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:49257",
+      "type": "movie",
+      "name": "Gang to Odoriko",
+      "poster": "https://cdn.myanimelist.net/images/anime/1175/131595l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1934"
+    },
+    {
+      "id": "mal:49254",
+      "type": "movie",
+      "name": "Chongire Hebi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1657/157630l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "mal:33132",
+      "type": "movie",
+      "name": "Shin Kachikachi Yama",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1926"
+    },
+    {
+      "id": "mal:11713",
+      "type": "series",
+      "name": "Suisenzuki no Yokka",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/32677l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:50137",
+      "type": "movie",
+      "name": "A Memory",
+      "poster": "https://cdn.myanimelist.net/images/anime/1326/153230l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:26099",
+      "type": "series",
+      "name": "Hidamari no Ie",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/65975l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:53508",
+      "type": "series",
+      "name": "Yuki Terai in Virtual Hawaii",
+      "poster": "https://cdn.myanimelist.net/images/anime/1532/130422l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:52254",
+      "type": "movie",
+      "name": "Sea Battle",
+      "poster": "https://cdn.myanimelist.net/images/anime/1398/124861l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1960"
+    }
+  ]
+}

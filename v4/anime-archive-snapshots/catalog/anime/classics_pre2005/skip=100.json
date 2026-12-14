@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:61",
+      "type": "series",
+      "name": "D.N.Angel",
+      "poster": "https://cdn.myanimelist.net/images/anime/1126/98904l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1118",
+      "type": "movie",
+      "name": "Pokémon 3: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/80288l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:97",
+      "type": "series",
+      "name": "Last Exile",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/10888l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:195",
+      "type": "series",
+      "name": "Please Teacher!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1371/138517l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:721",
+      "type": "series",
+      "name": "Princess Tutu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1145/93646l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:93",
+      "type": "series",
+      "name": "Mobile Suit Gundam SEED",
+      "poster": "https://cdn.myanimelist.net/images/anime/1792/91081l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:330",
+      "type": "series",
+      "name": "Midori Days",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/56961l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:138",
+      "type": "series",
+      "name": "Hunter x Hunter: Greed Island",
+      "poster": "https://cdn.myanimelist.net/images/anime/1902/122320l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:468",
+      "type": "movie",
+      "name": "Ghost in the Shell 2: Innocence",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/75628l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:169",
+      "type": "series",
+      "name": "Lunar Legend Tsukihime",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/20669l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:182",
+      "type": "series",
+      "name": "The Vision of Escaflowne",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/30689l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:901",
+      "type": "movie",
+      "name": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1451/121524l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:257",
+      "type": "series",
+      "name": "Ikki Tousen: Battle Vixens",
+      "poster": "https://cdn.myanimelist.net/images/anime/1097/133583l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:153",
+      "type": "series",
+      "name": "The Twelve Kingdoms",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/50859l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:395",
+      "type": "series",
+      "name": "Gantz: Second Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/23247l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:740",
+      "type": "series",
+      "name": "Sailor Moon R",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/740l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:400",
+      "type": "series",
+      "name": "Outlaw Star",
+      "poster": "https://cdn.myanimelist.net/images/anime/1868/145122l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:90",
+      "type": "series",
+      "name": "Mobile Suit Gundam Wing",
+      "poster": "https://cdn.myanimelist.net/images/anime/1732/154282l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:905",
+      "type": "movie",
+      "name": "Dragon Ball Z: Fusion Reborn",
+      "poster": "https://cdn.myanimelist.net/images/anime/1015/93675l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:287",
+      "type": "series",
+      "name": "Baki the Grappler",
+      "poster": "https://cdn.myanimelist.net/images/anime/1782/128917l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    }
+  ]
+}

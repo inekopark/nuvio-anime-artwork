@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:1028",
+      "type": "movie",
+      "name": "Princess Arete",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/4327l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1046",
+      "type": "series",
+      "name": "Those Who Hunt Elves II",
+      "poster": "https://cdn.myanimelist.net/images/anime/1919/92736l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:1261",
+      "type": "series",
+      "name": "Samurai Pizza Cats",
+      "poster": "https://cdn.myanimelist.net/images/anime/1380/100202l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:294",
+      "type": "series",
+      "name": "Divergence Eve",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/3570l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1262",
+      "type": "series",
+      "name": "Super Dimensional Fortress Macross II: Lovers Again",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/61069l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1972",
+      "type": "series",
+      "name": "Sherlock Hound",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/75723l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:3272",
+      "type": "series",
+      "name": "Kinnikuman",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/5182l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:428",
+      "type": "series",
+      "name": "Kaleido Star: New Wings Extra Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/23761l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:633",
+      "type": "series",
+      "name": "Legend of Basara",
+      "poster": "https://cdn.myanimelist.net/images/anime/1992/154425l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:2782",
+      "type": "series",
+      "name": "Fire Emblem",
+      "poster": "https://cdn.myanimelist.net/images/anime/1586/96256l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1734",
+      "type": "series",
+      "name": "Ajimu: Kaigan Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/10174l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:373",
+      "type": "series",
+      "name": "All Purpose Cultural Cat Girl Nuku Nuku",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/10720l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:595",
+      "type": "series",
+      "name": "X: An Omen",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/83082l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1021",
+      "type": "series",
+      "name": "Kaikan Phrase",
+      "poster": "https://cdn.myanimelist.net/images/anime/1625/114978l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:83",
+      "type": "movie",
+      "name": "Mobile Suit Gundam: The 08th MS Team - Miller's Report",
+      "poster": "https://cdn.myanimelist.net/images/anime/1132/100198l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1704",
+      "type": "series",
+      "name": "Eat-Man",
+      "poster": "https://cdn.myanimelist.net/images/anime/1320/149803l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:704",
+      "type": "series",
+      "name": "Kanon Kazahana",
+      "poster": "https://cdn.myanimelist.net/images/anime/1716/132253l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1187",
+      "type": "series",
+      "name": "DNA² OVA",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/4537l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:1290",
+      "type": "movie",
+      "name": "Patlabor Movie 3: WXIII",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/1290l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:2747",
+      "type": "series",
+      "name": "Astro Boy",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/79582l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    }
+  ]
+}

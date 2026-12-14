@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:30859",
+      "type": "movie",
+      "name": "Memory of Red",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/74283l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:18533",
+      "type": "movie",
+      "name": "Jungle Taitei (2000)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1473/157360l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:23065",
+      "type": "movie",
+      "name": "Kaidan",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/59767l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:12569",
+      "type": "movie",
+      "name": "Himitsu no Akko-chan (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1076/154299l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:30668",
+      "type": "movie",
+      "name": "Walking Man",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/73782l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:8493",
+      "type": "movie",
+      "name": "Gegege no Kitarou: Kitarou's Ghost Train",
+      "poster": "https://cdn.myanimelist.net/images/anime/1697/124126l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:9957",
+      "type": "movie",
+      "name": "Hoshizora no Violin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1978/156347l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:3155",
+      "type": "movie",
+      "name": "Kingyo Chuuihou! (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1920/104412l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:28419",
+      "type": "movie",
+      "name": "Princess Katsura",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/68569l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1937"
+    },
+    {
+      "id": "mal:12803",
+      "type": "movie",
+      "name": "Chinkoroheibei and the Treasure Box",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/35953l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1936"
+    },
+    {
+      "id": "mal:29235",
+      "type": "movie",
+      "name": "Ninja Hattori-kun Plus Perman: Chounouryoku Wars",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/70411l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:11693",
+      "type": "movie",
+      "name": "The Little Match Girl",
+      "poster": "https://cdn.myanimelist.net/images/anime/1804/157463l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "mal:9795",
+      "type": "movie",
+      "name": "Atashin'chi Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/27153l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:8524",
+      "type": "movie",
+      "name": "The Kabocha Wine: Nita no Aijou Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1865/151531l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:10199",
+      "type": "movie",
+      "name": "Super Doll Licca-chan: Licca-chan Zettai Zetsumei! Doll Knights no Kiseki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1645/139106l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:19879",
+      "type": "movie",
+      "name": "Osomatsu-kun: Suika no Hoshi kara Konnichiwa zansu!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1943/134478l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:3758",
+      "type": "movie",
+      "name": "Panda no Daibouken",
+      "poster": "https://cdn.myanimelist.net/images/anime/1169/112826l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1973"
+    },
+    {
+      "id": "mal:30886",
+      "type": "movie",
+      "name": "Mu Di",
+      "poster": "https://cdn.myanimelist.net/images/anime/1921/157903l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    },
+    {
+      "id": "mal:8155",
+      "type": "movie",
+      "name": "Spooky Kitaro: Crash!! The Great Rebellion of the Multi-Dimensional Yōkai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1383/100504l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:6074",
+      "type": "movie",
+      "name": "21-Emon: To Space! The Barefoot Princess",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/13278l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    }
+  ]
+}

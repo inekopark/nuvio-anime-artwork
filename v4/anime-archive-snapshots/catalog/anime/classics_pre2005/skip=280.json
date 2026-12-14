@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:531",
+      "type": "movie",
+      "name": "Sailor Moon R: The Movie - The Promise of the Rose",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/18897l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:82",
+      "type": "series",
+      "name": "Mobile Suit Gundam 0080: War in the Pocket",
+      "poster": "https://cdn.myanimelist.net/images/anime/1839/92857l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:144",
+      "type": "series",
+      "name": "Kanon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1552/128388l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:298",
+      "type": "series",
+      "name": ".hack//Legend of The Twilight",
+      "poster": "https://cdn.myanimelist.net/images/anime/1445/159793l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2921",
+      "type": "series",
+      "name": "Tomorrow's Joe 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/45028l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:780",
+      "type": "movie",
+      "name": "Case Closed Movie 02: The Fourteenth Target",
+      "poster": "https://cdn.myanimelist.net/images/anime/1900/94316l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:276",
+      "type": "series",
+      "name": "Mahoromatic: Automatic Maiden",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/23051l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1364",
+      "type": "movie",
+      "name": "Case Closed Movie 05: Countdown to Heaven",
+      "poster": "https://cdn.myanimelist.net/images/anime/1144/92654l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1016",
+      "type": "series",
+      "name": "Battle Angel Alita",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/41257l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:1363",
+      "type": "movie",
+      "name": "Case Closed Movie 04: Captured In Her Eyes",
+      "poster": "https://cdn.myanimelist.net/images/anime/1196/94319l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:100",
+      "type": "series",
+      "name": "Prétear: The New Legend of Snow White",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/11709l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:893",
+      "type": "movie",
+      "name": "Dragon Ball: The Path to Power",
+      "poster": "https://cdn.myanimelist.net/images/anime/1497/93677l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1107",
+      "type": "movie",
+      "name": "Wicked City",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/50021l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:106",
+      "type": "series",
+      "name": "Hana Yori Dango",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/42871l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1347",
+      "type": "series",
+      "name": "Bubblegum Crisis",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/27361l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:1051",
+      "type": "series",
+      "name": "Blue Submarine No. 6",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/20750l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:104",
+      "type": "series",
+      "name": "Ceres: Celestial Legend",
+      "poster": "https://cdn.myanimelist.net/images/anime/1287/134408l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:2273",
+      "type": "movie",
+      "name": "Mobile Suit Gundam Wing: Endless Waltz",
+      "poster": "https://cdn.myanimelist.net/images/anime/1907/139447l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:508",
+      "type": "series",
+      "name": "Hamtaro",
+      "poster": "https://cdn.myanimelist.net/images/anime/1645/152927l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:892",
+      "type": "movie",
+      "name": "Dragon Ball: Mystical Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1825/90341l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:5631",
+      "type": "movie",
+      "name": "The Bat",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/11634l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1930"
+    },
+    {
+      "id": "mal:5246",
+      "type": "series",
+      "name": "Adesugata Mahou no Sannin Musume",
+      "poster": "https://cdn.myanimelist.net/images/anime/1477/104687l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:4390",
+      "type": "movie",
+      "name": "Momotaro's Sky Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1416/110223l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "mal:8966",
+      "type": "series",
+      "name": "Hamtaro: Ham-Ham Games",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/24829l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:5632",
+      "type": "movie",
+      "name": "Momotaro the Undefeated",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/11635l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1928"
+    },
+    {
+      "id": "mal:10105",
+      "type": "series",
+      "name": "Bavi Stock",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/27876l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:2085",
+      "type": "series",
+      "name": "NG Knight Ramune & 40 EX: Biku Biku Triangle Ai no Arashi Daisakusen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1065/152113l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:8554",
+      "type": "series",
+      "name": "Run Melos",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/76807l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:3533",
+      "type": "series",
+      "name": "Gakuentoshi Varanoir Joukan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1577/129371l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:2601",
+      "type": "series",
+      "name": "Juusenki L-Gaim III: Full Metal Soldier",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/24615l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:6823",
+      "type": "movie",
+      "name": "Omocha Bako Series Dai 3-wa: Ehon 1936-nen",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/15933l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1934"
+    },
+    {
+      "id": "mal:14181",
+      "type": "series",
+      "name": "Oedo wa Nemurenai!",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/39103l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:7158",
+      "type": "movie",
+      "name": "Dr. Slump and Arale-chan: N-cha!! Excited Heart of Summer Vacation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1122/97475l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:1154",
+      "type": "movie",
+      "name": "E.Y.E.S. of Mars",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/68115l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:12401",
+      "type": "series",
+      "name": "The Chohjotai",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/34829l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:9228",
+      "type": "movie",
+      "name": "Wanwan Chuushingura",
+      "poster": "https://cdn.myanimelist.net/images/anime/1761/112852l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1963"
+    },
+    {
+      "id": "mal:23189",
+      "type": "movie",
+      "name": "Dekobou Shingachou: Meian no Shippai",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1917"
+    },
+    {
+      "id": "mal:5151",
+      "type": "series",
+      "name": "Mahjong Hishouden: Naki no Ryuu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1556/96601l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:5934",
+      "type": "series",
+      "name": "Greed",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/47315l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:3969",
+      "type": "series",
+      "name": "Thunderbirds 2086",
+      "poster": "https://cdn.myanimelist.net/images/anime/1575/104710l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    }
+  ]
+}

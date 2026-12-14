@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:20587",
+      "type": "series",
+      "name": "Daddy Long-Legs",
+      "poster": "https://cdn.myanimelist.net/images/anime/1582/156808l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:18061",
+      "type": "movie",
+      "name": "Tiger Mask (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/74485l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:9531",
+      "type": "series",
+      "name": "Tezuka Osamu Monogatari: Boku wa Son Gokuu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1433/147708l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:5474",
+      "type": "series",
+      "name": "Yobarete Tobidete Akubi-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1744/100646l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:3277",
+      "type": "movie",
+      "name": "Kinnikuman: Haresugata! Seigi Choujin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1517/111937l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:1850",
+      "type": "series",
+      "name": "Lord of Lords Ryu Knight: Adeu's Legend II",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/52147l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:6523",
+      "type": "series",
+      "name": "Porong Porong Pororo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1775/154017l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:5534",
+      "type": "series",
+      "name": "Hai! Akko desu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1358/99405l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:20441",
+      "type": "movie",
+      "name": "Meitantei Holmes: Mrs. Hudson Hitojichi Jiken no Maki / Dover Kaikyou no Daikuuchuusen no Maki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1873/157395l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:3909",
+      "type": "series",
+      "name": "Bikkuriman",
+      "poster": "https://cdn.myanimelist.net/images/anime/1125/97578l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:16514",
+      "type": "movie",
+      "name": "Batsu & Terry",
+      "poster": "https://cdn.myanimelist.net/images/anime/1855/148573l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:9385",
+      "type": "movie",
+      "name": "Six God Combination GodMars: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/88344l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:32230",
+      "type": "series",
+      "name": "Journey to the West: Legends of the Monkey King",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/77384l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:4941",
+      "type": "series",
+      "name": "Osamu Tezuka's Last Mystery of the 20th Century",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/9503l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:17785",
+      "type": "series",
+      "name": "Haré+Guu: Movie Special - The Illusive Pilot Film",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/47343l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:9338",
+      "type": "series",
+      "name": "My Sky: Detective Story",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/25868l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:9438",
+      "type": "series",
+      "name": "Rainbow Sentai Robin",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/46831l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1966"
+    },
+    {
+      "id": "mal:10045",
+      "type": "series",
+      "name": "Seishun Fuufu Monogatari: Koiko no Mainichi",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/28050l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:8372",
+      "type": "movie",
+      "name": "Makoto-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1641/109775l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:1547",
+      "type": "series",
+      "name": "Obake no Q-tarou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1542/156180l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1965"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:12361",
+      "type": "series",
+      "name": "Track City",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/34761l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:5870",
+      "type": "movie",
+      "name": "The Larks' Moving Day",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/12513l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1933"
+    },
+    {
+      "id": "mal:6834",
+      "type": "movie",
+      "name": "Ta-chan's Underwater Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/15837l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1935"
+    },
+    {
+      "id": "mal:4597",
+      "type": "series",
+      "name": "Kouya no Shounen Isamu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1390/157303l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1973"
+    },
+    {
+      "id": "mal:7621",
+      "type": "movie",
+      "name": "Chuumon no Ooi Ryouriten",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/36605l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1958"
+    },
+    {
+      "id": "mal:6841",
+      "type": "movie",
+      "name": "Mabo as Tokichiro Kinoshita",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/15845l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1938"
+    },
+    {
+      "id": "mal:3361",
+      "type": "series",
+      "name": "UFO Senshi Dai Apolon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1948/124434l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "mal:8158",
+      "type": "series",
+      "name": "Gegege no Kitarou: Jigoku-hen",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/90097l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:6674",
+      "type": "series",
+      "name": "Reporter Blues",
+      "poster": "https://cdn.myanimelist.net/images/anime/1846/152466l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:5237",
+      "type": "series",
+      "name": "Compiler 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/61471l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:10964",
+      "type": "movie",
+      "name": "Heavy",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/30317l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:4991",
+      "type": "series",
+      "name": "Little Women",
+      "poster": "https://cdn.myanimelist.net/images/anime/1604/157051l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:4418",
+      "type": "series",
+      "name": "Catman Series II",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/9524l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:4088",
+      "type": "series",
+      "name": "The Amazing 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/33155l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1965"
+    },
+    {
+      "id": "mal:5071",
+      "type": "series",
+      "name": "Croket!",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/88729l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:5022",
+      "type": "series",
+      "name": "Gordian Warrior",
+      "poster": "https://cdn.myanimelist.net/images/anime/1898/110642l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:28733",
+      "type": "series",
+      "name": "Ginga Tetsudou 999 (ONA)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1676/145078l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:8553",
+      "type": "series",
+      "name": "Time Bokan Series: Time Patroltai Otasukeman",
+      "poster": "https://cdn.myanimelist.net/images/anime/1226/155278l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:9163",
+      "type": "movie",
+      "name": "Attack No.1 (1970)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1319/150387l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:24087",
+      "type": "series",
+      "name": "Be-Bop Kaizokuban",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/62799l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    }
+  ]
+}

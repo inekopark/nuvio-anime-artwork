@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:60",
+      "type": "series",
+      "name": "Chrono Crusade",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/14141l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:482",
+      "type": "series",
+      "name": "Yu-Gi-Oh! GX",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/20873l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1313",
+      "type": "series",
+      "name": "Digimon Adventure 02",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/20360l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:433",
+      "type": "movie",
+      "name": "The Place Promised in Our Early Days",
+      "poster": "https://cdn.myanimelist.net/images/anime/1725/133738l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:64",
+      "type": "series",
+      "name": "Rozen Maiden",
+      "poster": "https://cdn.myanimelist.net/images/anime/1424/108431l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:267",
+      "type": "series",
+      "name": "Gungrave",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/75724l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:18",
+      "type": "series",
+      "name": "Initial D Fourth Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/10521l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1033",
+      "type": "movie",
+      "name": "Millennium Actress",
+      "poster": "https://cdn.myanimelist.net/images/anime/1648/93626l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:874",
+      "type": "series",
+      "name": "Digimon Tamers",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/73696l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:187",
+      "type": "movie",
+      "name": "Initial D Third Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/40397l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:570",
+      "type": "movie",
+      "name": "Jin-Roh: The Wolf Brigade",
+      "poster": "https://cdn.myanimelist.net/images/anime/1323/103343l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:1254",
+      "type": "series",
+      "name": "Saint Seiya: Knights of the Zodiac",
+      "poster": "https://cdn.myanimelist.net/images/anime/1180/133782l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:134",
+      "type": "series",
+      "name": "Gunslinger Girl",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/3088l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1564",
+      "type": "series",
+      "name": "Pokémon: Advanced",
+      "poster": "https://cdn.myanimelist.net/images/anime/1036/142698l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1117",
+      "type": "movie",
+      "name": "Pokémon: The Movie 2000",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/41801l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:174",
+      "type": "series",
+      "name": "Tenjho Tenge",
+      "poster": "https://cdn.myanimelist.net/images/anime/1507/101835l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:22",
+      "type": "series",
+      "name": "The Prince of Tennis",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/21624l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:48",
+      "type": "series",
+      "name": ".hack//Sign",
+      "poster": "https://cdn.myanimelist.net/images/anime/1443/94665l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:240",
+      "type": "series",
+      "name": "Genshiken",
+      "poster": "https://cdn.myanimelist.net/images/anime/1890/94707l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:885",
+      "type": "series",
+      "name": "Angel's Egg",
+      "poster": "https://cdn.myanimelist.net/images/anime/1034/135640l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    }
+  ]
+}

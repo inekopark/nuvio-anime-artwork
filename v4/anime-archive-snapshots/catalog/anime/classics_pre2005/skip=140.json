@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:25",
+      "type": "series",
+      "name": "Desert Punk",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/75536l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:743",
+      "type": "series",
+      "name": "The Ocean Waves",
+      "poster": "https://cdn.myanimelist.net/images/anime/1498/131411l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:896",
+      "type": "movie",
+      "name": "Dragon Ball Z: The Tree of Might",
+      "poster": "https://cdn.myanimelist.net/images/anime/1956/90345l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:147",
+      "type": "series",
+      "name": "Rumbling Hearts",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/10227l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:135",
+      "type": "series",
+      "name": "Hikaru no Go",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/78317l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:906",
+      "type": "movie",
+      "name": "Dragon Ball Z: Wrath of the Dragon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1704/93676l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:949",
+      "type": "series",
+      "name": "Gunbuster",
+      "poster": "https://cdn.myanimelist.net/images/anime/1303/92309l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:903",
+      "type": "movie",
+      "name": "Dragon Ball Z: Broly - Second Coming",
+      "poster": "https://cdn.myanimelist.net/images/anime/1191/93673l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:967",
+      "type": "series",
+      "name": "Fist of the North Star",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/18502l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:899",
+      "type": "movie",
+      "name": "Dragon Ball Z: The Return of Cooler",
+      "poster": "https://cdn.myanimelist.net/images/anime/1007/93669l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1430",
+      "type": "movie",
+      "name": "Lupin III: The Castle of Cagliostro",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/26182l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:166",
+      "type": "series",
+      "name": "Samurai 7",
+      "poster": "https://cdn.myanimelist.net/images/anime/1190/95421l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:250",
+      "type": "series",
+      "name": "Zatch Bell!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1151/125951l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:137",
+      "type": "series",
+      "name": "Hunter x Hunter: Original Video Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/137l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:762",
+      "type": "series",
+      "name": "Bleach: Memories in the Rain",
+      "poster": "https://cdn.myanimelist.net/images/anime/1022/129092l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:900",
+      "type": "movie",
+      "name": "Dragon Ball Z: Super Android 13!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1723/93670l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:985",
+      "type": "series",
+      "name": "Dragon Ball Z: The History of Trunks",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/10207l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:904",
+      "type": "movie",
+      "name": "Dragon Ball Z: Bio-Broly",
+      "poster": "https://cdn.myanimelist.net/images/anime/1035/93674l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:894",
+      "type": "movie",
+      "name": "Dragon Ball Z: Dead Zone",
+      "poster": "https://cdn.myanimelist.net/images/anime/1258/90343l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:902",
+      "type": "movie",
+      "name": "Dragon Ball Z: Bojack Unbound",
+      "poster": "https://cdn.myanimelist.net/images/anime/1730/93672l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    }
+  ]
+}

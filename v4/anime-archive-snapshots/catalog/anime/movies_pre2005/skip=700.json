@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:6840",
+      "type": "movie",
+      "name": "Mabo's Big Race",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/15844l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1936"
+    },
+    {
+      "id": "mal:7807",
+      "type": "movie",
+      "name": "Mahou Shoujo Lalabel: Umi ga Yobu Natsuyasumi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1912/106130l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:3278",
+      "type": "movie",
+      "name": "Kinnikuman: New York Kiki Ippatsu!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1783/97583l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:18637",
+      "type": "movie",
+      "name": "Tetsuwan Atom: Ivan no Wakusei - Robot to Ningen no Yuujou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1209/152879l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:30212",
+      "type": "movie",
+      "name": "This Mayonnaise is too Liquid.",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/72282l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:8647",
+      "type": "movie",
+      "name": "Animated Self Portraits: A Portrait of Kawamoto",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/23821l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:37112",
+      "type": "movie",
+      "name": "Doraemon the Movie 25th Anniversary",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/90052l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:9496",
+      "type": "movie",
+      "name": "Itoshi no Betty Mamonogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/26264l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:42135",
+      "type": "movie",
+      "name": "Pokemon Advanced Generation Planetarium: Tenkuu Kara no Chousen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1069/107847l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:6831",
+      "type": "movie",
+      "name": "Hatanosuke and the Haunted House",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/15834l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1935"
+    },
+    {
+      "id": "mal:28695",
+      "type": "movie",
+      "name": "Nonsense Story, Volume 1: Monkey Island",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/69265l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "mal:5895",
+      "type": "movie",
+      "name": "Tistou the Green Thumb",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/68841l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:2830",
+      "type": "movie",
+      "name": "Chibikko Remi to Meiken Kapi",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/28419l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:15455",
+      "type": "movie",
+      "name": "Sakura",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/42929l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1946"
+    },
+    {
+      "id": "mal:8150",
+      "type": "movie",
+      "name": "Spooky Kitaro: The All Seeing Eye",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/84231l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:6095",
+      "type": "movie",
+      "name": "Azuki-chan the Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1744/156062l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:8442",
+      "type": "movie",
+      "name": "Maze☆Bakunetsu Jikuu: Tenpen Kyoui no Giant",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/24234l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:8156",
+      "type": "movie",
+      "name": "Spooky Kitaro: The Obake Nighter",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/77085l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:5931",
+      "type": "movie",
+      "name": "Camelot",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/57437l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:11093",
+      "type": "movie",
+      "name": "Ziggy: Soreyuke! R&R Band",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/30717l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    }
+  ]
+}

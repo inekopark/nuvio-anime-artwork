@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:1028",
+      "type": "movie",
+      "name": "Princess Arete",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/4327l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:83",
+      "type": "movie",
+      "name": "Mobile Suit Gundam: The 08th MS Team - Miller's Report",
+      "poster": "https://cdn.myanimelist.net/images/anime/1132/100198l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1290",
+      "type": "movie",
+      "name": "Patlabor Movie 3: WXIII",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/1290l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1920",
+      "type": "movie",
+      "name": "Urusei Yatsura Movie 1: Only You",
+      "poster": "https://cdn.myanimelist.net/images/anime/1034/134474l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:2670",
+      "type": "movie",
+      "name": "Doraemon the Movie: Nobita's Dorabian Nights",
+      "poster": "https://cdn.myanimelist.net/images/anime/1577/133690l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1901",
+      "type": "movie",
+      "name": "They Were Eleven",
+      "poster": "https://cdn.myanimelist.net/images/anime/1771/96658l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:5529",
+      "type": "movie",
+      "name": "Pokémon: Gotta Dance!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1370/160242l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2452",
+      "type": "movie",
+      "name": "Space Adventure Cobra: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/42525l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:2450",
+      "type": "movie",
+      "name": "Crayon Shin-chan: The Storm Called - The Adult Empire Strikes Back",
+      "poster": "https://cdn.myanimelist.net/images/anime/1824/94859l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:7045",
+      "type": "movie",
+      "name": "Doraemon the Movie: Nobita's the Legend of the Sun King",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/72426l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:2761",
+      "type": "movie",
+      "name": "The Ideon: Be Invoked",
+      "poster": "https://cdn.myanimelist.net/images/anime/1146/91266l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:1670",
+      "type": "movie",
+      "name": "Beyblade the Movie: Decisive Battle! Takao VS Daichi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1986/97773l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:3488",
+      "type": "movie",
+      "name": "The Tale of Genji",
+      "poster": "https://cdn.myanimelist.net/images/anime/1522/145272l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:1494",
+      "type": "movie",
+      "name": "Darkside Blues",
+      "poster": "https://cdn.myanimelist.net/images/anime/1582/95393l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:1419",
+      "type": "movie",
+      "name": "Lupin III: Farewell to Nostradamus",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/21668l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:1432",
+      "type": "movie",
+      "name": "Lupin III: The Fuma Conspiracy",
+      "poster": "https://cdn.myanimelist.net/images/anime/1142/94365l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:2202",
+      "type": "movie",
+      "name": "Captain Harlock: Arcadia of my Youth",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/52037l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:1416",
+      "type": "movie",
+      "name": "Lupin III: Dead or Alive",
+      "poster": "https://cdn.myanimelist.net/images/anime/1408/94363l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1796",
+      "type": "movie",
+      "name": "Dirty Pair: Project Eden",
+      "poster": "https://cdn.myanimelist.net/images/anime/1855/92685l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:2560",
+      "type": "movie",
+      "name": "Toward the Terra",
+      "poster": "https://cdn.myanimelist.net/images/anime/1256/148786l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    }
+  ]
+}

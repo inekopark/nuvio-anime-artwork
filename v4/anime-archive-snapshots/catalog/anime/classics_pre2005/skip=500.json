@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:89",
+      "type": "series",
+      "name": "Mobile Suit Victory Gundam",
+      "poster": "https://cdn.myanimelist.net/images/anime/1913/102693l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:2182",
+      "type": "series",
+      "name": "Robot Carnival",
+      "poster": "https://cdn.myanimelist.net/images/anime/1834/92929l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:883",
+      "type": "movie",
+      "name": "Yu Yu Hakusho the Movie: Poltergeist Report",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/14592l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:1674",
+      "type": "series",
+      "name": "Captain Tsubasa J",
+      "poster": "https://cdn.myanimelist.net/images/anime/1140/92113l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:432",
+      "type": "series",
+      "name": "Iria: Zeiram The Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1193/112905l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:10189",
+      "type": "series",
+      "name": "Hunter x Hunter Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/1142/122815l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1457",
+      "type": "series",
+      "name": "Key the Metal Idol",
+      "poster": "https://cdn.myanimelist.net/images/anime/1793/115026l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:175",
+      "type": "series",
+      "name": "Tokyo Underground",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/21036l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:300",
+      "type": "series",
+      "name": "3x3 Eyes",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/26940l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1471",
+      "type": "series",
+      "name": "City Hunter 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1272/138953l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:499",
+      "type": "series",
+      "name": "Demon City Shinjuku",
+      "poster": "https://cdn.myanimelist.net/images/anime/1554/149689l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:764",
+      "type": "series",
+      "name": "Zoids: New Century",
+      "poster": "https://cdn.myanimelist.net/images/anime/1159/133229l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2321",
+      "type": "series",
+      "name": "Giant Robo the Animation: The Day the Earth Stood Still",
+      "poster": "https://cdn.myanimelist.net/images/anime/1784/95157l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:620",
+      "type": "series",
+      "name": "Mermaid Forest",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/21590l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:524",
+      "type": "series",
+      "name": "Please Twins!: The Summer Never Ends",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/67017l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:472",
+      "type": "series",
+      "name": "To Heart",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/29922l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:285",
+      "type": "series",
+      "name": "Argento Soma",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/9440l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:2582",
+      "type": "series",
+      "name": "Armored Trooper Votoms",
+      "poster": "https://cdn.myanimelist.net/images/anime/1295/91064l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:1441",
+      "type": "movie",
+      "name": "Night on the Galactic Railroad",
+      "poster": "https://cdn.myanimelist.net/images/anime/1694/120347l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:540",
+      "type": "series",
+      "name": "Tenchi Muyo! Ryo-Ohki 2nd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/2437l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    }
+  ]
+}

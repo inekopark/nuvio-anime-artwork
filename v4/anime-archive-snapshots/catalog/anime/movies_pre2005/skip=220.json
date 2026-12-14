@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:1302",
+      "type": "movie",
+      "name": "Adieu Galaxy Express 999",
+      "poster": "https://cdn.myanimelist.net/images/anime/1774/93957l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:1400",
+      "type": "movie",
+      "name": "Macross 7: The Galaxy is Calling Me",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/80064l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:6654",
+      "type": "movie",
+      "name": "The Dull Sword",
+      "poster": "https://cdn.myanimelist.net/images/anime/1959/109257l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1917"
+    },
+    {
+      "id": "mal:1204",
+      "type": "movie",
+      "name": "Glassy Ocean",
+      "poster": "https://cdn.myanimelist.net/images/anime/1022/112889l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:8358",
+      "type": "movie",
+      "name": "Crayon Shin-chan Movie 01: Action Kamen vs. Haigure Maou",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/22017l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:1922",
+      "type": "movie",
+      "name": "Urusei Yatsura Movie 3: Remember My Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/1660/154815l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:1925",
+      "type": "movie",
+      "name": "Urusei Yatsura Movie 6: Always My Darling",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/88665l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:2665",
+      "type": "movie",
+      "name": "Doraemon the Movie: Nobita and the Steel Troops",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/72412l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:1433",
+      "type": "movie",
+      "name": "Lupin III: The Legend of the Gold of Babylon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1915/134262l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:1203",
+      "type": "movie",
+      "name": "Nitaboh",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/14630l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:484",
+      "type": "movie",
+      "name": "Saiyuki: Requiem",
+      "poster": "https://cdn.myanimelist.net/images/anime/1628/106419l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1924",
+      "type": "movie",
+      "name": "Urusei Yatsura Movie 5: The Final Chapter",
+      "poster": "https://cdn.myanimelist.net/images/anime/1776/113284l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:2656",
+      "type": "movie",
+      "name": "Doraemon the Movie: Nobita in the Wan-Nyan Spacetime Odyssey",
+      "poster": "https://cdn.myanimelist.net/images/anime/1819/133756l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:2675",
+      "type": "movie",
+      "name": "Doraemon the Movie: Nobita and the Galaxy Super-express",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/72422l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:1141",
+      "type": "movie",
+      "name": "A Tree of Palme",
+      "poster": "https://cdn.myanimelist.net/images/anime/1637/144014l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1474",
+      "type": "movie",
+      "name": "City Hunter: .357 Magnum",
+      "poster": "https://cdn.myanimelist.net/images/anime/1978/94391l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:1044",
+      "type": "movie",
+      "name": "Horus: Prince of the Sun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1181/147218l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1968"
+    },
+    {
+      "id": "mal:8359",
+      "type": "movie",
+      "name": "Crayon Shin-chan Movie 04: Henderland no Daibouken",
+      "poster": "https://cdn.myanimelist.net/images/anime/1429/94854l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:2098",
+      "type": "movie",
+      "name": "New Kimagure Orange Road: Summer's Beginning",
+      "poster": "https://cdn.myanimelist.net/images/anime/1106/139433l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:8362",
+      "type": "movie",
+      "name": "Crayon Shin-chan Movie 08: Arashi wo Yobu Jungle",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/22024l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:4201",
+      "type": "movie",
+      "name": "Chocchan Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1696/112292l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:2428",
+      "type": "series",
+      "name": "Unico: Black Cloud White Feather",
+      "poster": "https://cdn.myanimelist.net/images/anime/1470/111870l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:3640",
+      "type": "series",
+      "name": "Alice",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/6246l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:52159",
+      "type": "series",
+      "name": "Slam Dunk: Ketsui no Shouhoku Basket-bu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1208/124649l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:6452",
+      "type": "series",
+      "name": "Macron One",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/14674l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:2095",
+      "type": "series",
+      "name": "Salamander",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/27161l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:4199",
+      "type": "series",
+      "name": "Entaku no Kishi Monogatari: Moero Arthur",
+      "poster": "https://cdn.myanimelist.net/images/anime/1064/154099l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:11799",
+      "type": "series",
+      "name": "The Green Cat",
+      "poster": "https://cdn.myanimelist.net/images/anime/1619/112107l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:3264",
+      "type": "series",
+      "name": "Lemon Angel (1988/II)",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/5174l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:2256",
+      "type": "series",
+      "name": "Dancougar: Requiem for Victims",
+      "poster": "https://cdn.myanimelist.net/images/anime/1592/92618l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:42441",
+      "type": "series",
+      "name": "Bishoujo Senshi Sailor Moon S: Kotaete Moon Call!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1504/158316l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:8972",
+      "type": "movie",
+      "name": "Mahou no Princess Minky Momo vs. Mahou no Tenshi Creamy Mami",
+      "poster": "https://cdn.myanimelist.net/images/anime/1813/142510l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:18603",
+      "type": "series",
+      "name": "Kennosuke-sama",
+      "poster": "https://cdn.myanimelist.net/images/anime/1521/94554l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:15347",
+      "type": "movie",
+      "name": "Sherlock Hound: The Adventure of the Blue Carbuncle / Treasure Under the Sea",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/42601l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:12769",
+      "type": "series",
+      "name": "Yumemakura Baku Twilight Gekijou",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/35855l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:38372",
+      "type": "series",
+      "name": "Magic Knight Rayearth Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/1439/160469l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:5647",
+      "type": "series",
+      "name": "Doukyuusei 2 Special: Sotsugyousei",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/11674l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:16261",
+      "type": "series",
+      "name": "Arisa☆Good Luck",
+      "poster": "https://cdn.myanimelist.net/images/anime/1259/135603l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:2633",
+      "type": "movie",
+      "name": "The☆Doraemons: Dokidoki Kikansha Daibakusou!",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/59531l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:35102",
+      "type": "series",
+      "name": "Hinamatsuri (OVA)",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/84695l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    }
+  ]
+}

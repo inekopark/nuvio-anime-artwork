@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:2409",
+      "type": "series",
+      "name": "Gokudo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1483/94117l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:2042",
+      "type": "movie",
+      "name": "The Five Star Stories",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/76054l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:1879",
+      "type": "series",
+      "name": "Goku: Midnight Eye",
+      "poster": "https://cdn.myanimelist.net/images/anime/1699/106790l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:3015",
+      "type": "movie",
+      "name": "Legend of the Galactic Heroes: Golden Wings",
+      "poster": "https://cdn.myanimelist.net/images/anime/1570/119418l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1944",
+      "type": "series",
+      "name": "Photon: The Idiot Adventures",
+      "poster": "https://cdn.myanimelist.net/images/anime/1984/94161l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:2044",
+      "type": "series",
+      "name": "Magical Angel Creamy Mami",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/50081l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:678",
+      "type": "series",
+      "name": "Shadow Skill: Eigi",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/61189l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:327",
+      "type": "series",
+      "name": "Petite Princess Yucie",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/20142l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:321",
+      "type": "series",
+      "name": "Najica Blitz Tactics",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/22210l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2500",
+      "type": "series",
+      "name": "The Cockpit",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/18697l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:3044",
+      "type": "series",
+      "name": "Astro Boy (1980)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1967/129099l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:3135",
+      "type": "series",
+      "name": "Dragon's Heaven",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/33209l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:2400",
+      "type": "series",
+      "name": "Ghost Sweeper Mikami",
+      "poster": "https://cdn.myanimelist.net/images/anime/1979/105878l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:346",
+      "type": "series",
+      "name": "Double Wish",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/346l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:682",
+      "type": "series",
+      "name": "Angel Tales",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/21092l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:4794",
+      "type": "movie",
+      "name": "Pokémon: Pikachu's Pikaboo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1225/97385l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:426",
+      "type": "series",
+      "name": "Legend of the Crystals: Final Fantasy",
+      "poster": "https://cdn.myanimelist.net/images/anime/1204/152080l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:2513",
+      "type": "series",
+      "name": "Detective Conan OVA 03: Conan and Heiji and the Vanished Boy",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/72319l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:758",
+      "type": "movie",
+      "name": "RahXephon: Pluralitas Concentio",
+      "poster": "https://cdn.myanimelist.net/images/anime/1771/94881l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:6016",
+      "type": "series",
+      "name": "The Guyver: Bio-Booster Armor",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/13102l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    }
+  ]
+}

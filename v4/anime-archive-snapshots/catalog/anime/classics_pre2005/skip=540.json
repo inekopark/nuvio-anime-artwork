@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:782",
+      "type": "series",
+      "name": "Gasaraki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1622/99582l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:917",
+      "type": "series",
+      "name": "Riding Bean",
+      "poster": "https://cdn.myanimelist.net/images/anime/1310/112637l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:1205",
+      "type": "series",
+      "name": "A Traveller's Diary",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/2291l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:3033",
+      "type": "movie",
+      "name": "Digimon Tamers: Runaway Locomon",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/4418l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:222",
+      "type": "series",
+      "name": "Mezzo DSA",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/3235l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:4792",
+      "type": "movie",
+      "name": "Pokémon: Pikachu's Rescue Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1488/97386l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:1278",
+      "type": "series",
+      "name": "Sailor Moon SuperS Plus: Ami's First Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/68371l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:610",
+      "type": "series",
+      "name": "Popotan",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/34457l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:233",
+      "type": "series",
+      "name": "UFO Baby",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/21166l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:554",
+      "type": "series",
+      "name": "Steel Angel Kurumi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1036/97570l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:1728",
+      "type": "series",
+      "name": "Super GALS!",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/25047l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:688",
+      "type": "series",
+      "name": "Utakata",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/25392l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:2355",
+      "type": "series",
+      "name": "Devilman: The Demon Bird",
+      "poster": "https://cdn.myanimelist.net/images/anime/1362/106934l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:3371",
+      "type": "series",
+      "name": "Legend of the Galactic Heroes Gaiden",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/28463l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:197",
+      "type": "series",
+      "name": "Rizelmine",
+      "poster": "https://cdn.myanimelist.net/images/anime/1575/153253l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:836",
+      "type": "series",
+      "name": "Sister Princess",
+      "poster": "https://cdn.myanimelist.net/images/anime/1931/161502l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2043",
+      "type": "series",
+      "name": "Cat's Eye",
+      "poster": "https://cdn.myanimelist.net/images/anime/1864/96171l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:1935",
+      "type": "series",
+      "name": "Megazone 23",
+      "poster": "https://cdn.myanimelist.net/images/anime/1153/94528l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:113",
+      "type": "series",
+      "name": "Stellvia",
+      "poster": "https://cdn.myanimelist.net/images/anime/1587/134660l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1335",
+      "type": "series",
+      "name": "Ghost in the Shell: Stand Alone Complex: Tachikomatic Days",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/4166l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    }
+  ]
+}

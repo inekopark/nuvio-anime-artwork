@@ -936,6 +936,28 @@
           "name": "skip"
         }
       ]
+    },
+    {
+      "id": "classics_pre2005",
+      "name": "🏛️ Classics",
+      "type": "anime",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "movies_pre2005",
+      "name": "🍥 Classical Anime Movies",
+      "type": "anime",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     }
   ]
 }

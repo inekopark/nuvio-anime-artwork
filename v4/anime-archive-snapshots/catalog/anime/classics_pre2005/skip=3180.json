@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:7026",
+      "type": "movie",
+      "name": "Mado",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/69021l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1965"
+    },
+    {
+      "id": "mal:6448",
+      "type": "series",
+      "name": "Prince Planet",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/46719l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1965"
+    },
+    {
+      "id": "mal:18063",
+      "type": "movie",
+      "name": "Tiger Mask: War against the League of Masked Wrestlers",
+      "poster": "https://cdn.myanimelist.net/images/anime/1761/138906l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:41612",
+      "type": "series",
+      "name": "Oshougatsuda yo! Pokemon Special!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1045/106871l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:20463",
+      "type": "series",
+      "name": "Little Nemo Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/1218/107263l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:10820",
+      "type": "movie",
+      "name": "Sengoku Majin Goushougun (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/82706l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:5917",
+      "type": "movie",
+      "name": "On A Paper Crane: Tomoko's Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/12804l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:36287",
+      "type": "series",
+      "name": "Early English with Doraemon",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/87657l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:9061",
+      "type": "series",
+      "name": "RPG Densetsu Hepoi",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/25075l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:3131",
+      "type": "series",
+      "name": "A Great Super Shot Boy",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/64569l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:6071",
+      "type": "movie",
+      "name": "Eleven Cats",
+      "poster": "https://cdn.myanimelist.net/images/anime/1329/96647l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:8774",
+      "type": "series",
+      "name": "3-tsu no Hanashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/24207l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1960"
+    },
+    {
+      "id": "mal:4509",
+      "type": "series",
+      "name": "Captain Future: Kareinaru Taiyokei Race",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/8631l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:28071",
+      "type": "series",
+      "name": "Itsumo Kokoro ni Taiyou wo!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1968/154444l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:17403",
+      "type": "series",
+      "name": "Kaitou Lupin: 813 no Nazo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1759/148685l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:9905",
+      "type": "series",
+      "name": "Captain (TV)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1393/92204l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:19921",
+      "type": "series",
+      "name": "Ogami Matsugorou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1291/138003l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:8324",
+      "type": "series",
+      "name": "Pelican Road Club Caroucha",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/21894l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:20075",
+      "type": "series",
+      "name": "Obocchama-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/53513l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:12441",
+      "type": "series",
+      "name": "Soukou Kihei Votoms Vol.II: Highlights from the \"A.T.Votoms\"",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/53115l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    }
+  ]
+}

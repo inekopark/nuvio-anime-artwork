@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:31264",
+      "type": "movie",
+      "name": "Photodiary",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/75691l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:7713",
+      "type": "movie",
+      "name": "Nihon Mukashibanashi: Saru Kani",
+      "poster": "https://cdn.myanimelist.net/images/anime/1536/157545l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "mal:34993",
+      "type": "movie",
+      "name": "The Lazy Fox",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/84496l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1941"
+    },
+    {
+      "id": "mal:22035",
+      "type": "movie",
+      "name": "Sore Ike! Anpanman: Lyrical☆Magical Mahou no Gakkou",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/57819l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:19433",
+      "type": "movie",
+      "name": "Sore Ike! Anpanman: Omusubiman",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/52081l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:17217",
+      "type": "movie",
+      "name": "Kankara Sanshin",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/45973l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:22977",
+      "type": "movie",
+      "name": "Kaibutsu-kun: Kaibutsu Land e no Shoutai",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/59885l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:22171",
+      "type": "movie",
+      "name": "A Portrait of Keiichi Tanaami",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/58121l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:18309",
+      "type": "movie",
+      "name": "Hopiwa Chadolbawi",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/49137l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1967"
+    },
+    {
+      "id": "mal:30666",
+      "type": "movie",
+      "name": "Scenes of My Childhood",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/73777l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:14821",
+      "type": "movie",
+      "name": "Taekwon Dongja Maruchi Arachi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1214/155507l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "mal:35212",
+      "type": "movie",
+      "name": "Adauchi Karasu",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1934"
+    },
+    {
+      "id": "mal:21761",
+      "type": "movie",
+      "name": "Ari to Hato",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1918"
+    },
+    {
+      "id": "mal:30673",
+      "type": "movie",
+      "name": "Made in Japan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1063/153634l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1972"
+    },
+    {
+      "id": "mal:23865",
+      "type": "movie",
+      "name": "Ojisan Kaizou Kouza",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/61743l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:22649",
+      "type": "movie",
+      "name": "Kerokero Keroppi no Sanjuushi",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/58989l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:29667",
+      "type": "movie",
+      "name": "Transparent Man",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/71325l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1969"
+    },
+    {
+      "id": "mal:24981",
+      "type": "movie",
+      "name": "Yowamushi Chinsengumi",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/64013l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1935"
+    },
+    {
+      "id": "mal:21467",
+      "type": "movie",
+      "name": "Ikkyuu-san to Yancha Hime",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/56635l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:30336",
+      "type": "movie",
+      "name": "The Bird",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/72726l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    }
+  ]
+}

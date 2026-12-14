@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:5053",
+      "type": "movie",
+      "name": "Love City",
+      "poster": "https://cdn.myanimelist.net/images/anime/1859/97113l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:799",
+      "type": "series",
+      "name": "Heart Library",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/21207l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2089",
+      "type": "series",
+      "name": "The Super Dimension Century Orguss",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/24517l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:2617",
+      "type": "series",
+      "name": "Ghiblies",
+      "poster": "https://cdn.myanimelist.net/images/anime/1679/138721l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:695",
+      "type": "series",
+      "name": "Canvas: Sepia-iro no Motif",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/22124l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1178",
+      "type": "series",
+      "name": "Detonator Orgun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1172/92855l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:2755",
+      "type": "movie",
+      "name": "Cleopatra: Queen of Sex",
+      "poster": "https://cdn.myanimelist.net/images/anime/1694/119751l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:1169",
+      "type": "series",
+      "name": "Green Legend Ran",
+      "poster": "https://cdn.myanimelist.net/images/anime/1882/96360l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1421",
+      "type": "series",
+      "name": "Lupin III: The Hemingway Papers",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/60641l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:333",
+      "type": "series",
+      "name": "Mama is Just a Fourth Grade Pupil",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/87408l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1424",
+      "type": "series",
+      "name": "Lupin III: Operation Return the Treasure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1688/146710l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:22419",
+      "type": "movie",
+      "name": "There is Here",
+      "poster": "https://cdn.myanimelist.net/images/anime/1908/119359l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1961"
+    },
+    {
+      "id": "mal:1420",
+      "type": "series",
+      "name": "Lupin III: From Siberia With Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/61697l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:2151",
+      "type": "series",
+      "name": "Wonderful Adventures of Nils",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/2296l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:3327",
+      "type": "series",
+      "name": "Giant Gorg",
+      "poster": "https://cdn.myanimelist.net/images/anime/1784/97034l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:1423",
+      "type": "series",
+      "name": "Lupin III: Napoleon's Dictionary",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/61695l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:176",
+      "type": "series",
+      "name": "Triangle Heart: Sweet Songs Forever",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/17439l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2257",
+      "type": "series",
+      "name": "Taiyou no Kiba Dougram",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/14395l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:2317",
+      "type": "series",
+      "name": "Strange Love",
+      "poster": "https://cdn.myanimelist.net/images/anime/1514/146401l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:5712",
+      "type": "series",
+      "name": "Moomin: Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/11862l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    }
+  ]
+}

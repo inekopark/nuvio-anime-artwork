@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:2003",
+      "type": "series",
+      "name": "The Tokyo Project",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/54321l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:3600",
+      "type": "series",
+      "name": "Yotoden: Chronicle of the Warlord Period",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/57127l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:7329",
+      "type": "movie",
+      "name": "Hamtaro Movie 1: Ham Ham Land Big Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/17422l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2573",
+      "type": "series",
+      "name": "Lucy-May of the Southern Rainbow",
+      "poster": "https://cdn.myanimelist.net/images/anime/1769/102083l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:4240",
+      "type": "series",
+      "name": "Galactic Cyclone Braiger",
+      "poster": "https://cdn.myanimelist.net/images/anime/1640/96448l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:8920",
+      "type": "series",
+      "name": "Inuki Kanako Zekkyou Collection: Gakkou ga Kowai!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1254/112156l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:5997",
+      "type": "series",
+      "name": "Sabu & Ichi's Arrest Warrant",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/84054l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1968"
+    },
+    {
+      "id": "mal:5292",
+      "type": "series",
+      "name": "Getter Robo Go",
+      "poster": "https://cdn.myanimelist.net/images/anime/1171/134638l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:23933",
+      "type": "series",
+      "name": "Kyutai Panic Adventure!",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/62123l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:8228",
+      "type": "movie",
+      "name": "Hell Teacher Nube: 0 a.m. Nube Dead",
+      "poster": "https://cdn.myanimelist.net/images/anime/1140/148921l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:20353",
+      "type": "series",
+      "name": "Gakkou no Yuurei",
+      "poster": "https://cdn.myanimelist.net/images/anime/1533/150500l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:2072",
+      "type": "series",
+      "name": "Idol Project",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/2736l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:2823",
+      "type": "series",
+      "name": "Barbapapa",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/3921l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "mal:2818",
+      "type": "series",
+      "name": "Mado King Granzort",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/11702l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:8889",
+      "type": "series",
+      "name": "Majo demo Steady",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/24678l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:1820",
+      "type": "series",
+      "name": "Power Dolls",
+      "poster": "https://cdn.myanimelist.net/images/anime/1602/97126l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:215",
+      "type": "series",
+      "name": "Pia Carrot e Youkoso!! 2 DX",
+      "poster": "https://cdn.myanimelist.net/images/anime/1884/153618l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:7643",
+      "type": "series",
+      "name": "Domo-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/18406l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:2651",
+      "type": "movie",
+      "name": "Doraemon: Doraemon Comes Back (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1511/150392l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:4061",
+      "type": "series",
+      "name": "Grimm's Fairy Tale Classics",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/44608l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    }
+  ]
+}

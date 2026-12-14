@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:191",
+      "type": "series",
+      "name": "Love Hina Christmas Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/82467l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:419",
+      "type": "series",
+      "name": "Samurai Deeper Kyo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1376/147349l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1172",
+      "type": "series",
+      "name": "Slayers Try",
+      "poster": "https://cdn.myanimelist.net/images/anime/1262/139054l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:553",
+      "type": "series",
+      "name": "Descendants of Darkness",
+      "poster": "https://cdn.myanimelist.net/images/anime/1414/109717l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:129",
+      "type": "series",
+      "name": "Saiyuki",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/75282l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:539",
+      "type": "series",
+      "name": "Tenchi Muyo! Ryo-Ohki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1224/95301l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:1060",
+      "type": "series",
+      "name": "Oruchuban Ebichu",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/79591l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:49",
+      "type": "series",
+      "name": "Oh! My Goddess",
+      "poster": "https://cdn.myanimelist.net/images/anime/1566/152081l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:302",
+      "type": "series",
+      "name": "Future Boy Conan",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/17529l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:290",
+      "type": "series",
+      "name": "Crest of the Stars",
+      "poster": "https://cdn.myanimelist.net/images/anime/1585/99289l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:997",
+      "type": "movie",
+      "name": "Sailor Moon S Movie: Hearts in Ice",
+      "poster": "https://cdn.myanimelist.net/images/anime/1601/98566l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:795",
+      "type": "series",
+      "name": "Dear Brother",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/18531l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1095",
+      "type": "movie",
+      "name": "Patlabor: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/74786l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:1366",
+      "type": "movie",
+      "name": "Detective Conan Movie 07: Crossroad in the Ancient Capital",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/20984l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:474",
+      "type": "series",
+      "name": "Macross Plus",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/75807l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:181",
+      "type": "series",
+      "name": "Vandread: The Second Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/75447l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2398",
+      "type": "movie",
+      "name": "Digimon Adventure 02: Revenge of Diaboromon",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/82620l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2006",
+      "type": "movie",
+      "name": "Yu☆Gi☆Oh! (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1704/143278l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:95",
+      "type": "series",
+      "name": "∀ Gundam",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/78330l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:2559",
+      "type": "series",
+      "name": "Romeo's Blue Skies",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/17979l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    }
+  ]
+}

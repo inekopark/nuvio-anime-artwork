@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:43399",
+      "type": "movie",
+      "name": "The Fox and the Hunter",
+      "poster": "https://cdn.myanimelist.net/images/anime/1729/118179l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:32904",
+      "type": "series",
+      "name": "Norimono Atsumare: Hit Song-shuu",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/78925l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:60019",
+      "type": "series",
+      "name": "The Adventures of Slaim: Wolf Goes For It!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1226/145874l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:48197",
+      "type": "series",
+      "name": "Milo's Bug Quest",
+      "poster": "https://cdn.myanimelist.net/images/anime/1272/125167l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:35103",
+      "type": "series",
+      "name": "Tanabata Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1345/157552l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:26229",
+      "type": "series",
+      "name": "Kaze no Tabibito",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/66159l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:43215",
+      "type": "movie",
+      "name": "Hao Pengyou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1903/115652l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1954"
+    },
+    {
+      "id": "mal:39255",
+      "type": "series",
+      "name": "Tong Tong - You You no Hi no Youjin",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:35091",
+      "type": "movie",
+      "name": "Hachigatsu Kokonoka Nagasaki",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:26319",
+      "type": "series",
+      "name": "Mimizuku to Tsuki-sama",
+      "poster": "https://cdn.myanimelist.net/images/anime/1408/157547l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:45344",
+      "type": "series",
+      "name": "Happy Father Happy Son",
+      "poster": "https://cdn.myanimelist.net/images/anime/1703/126065l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:43225",
+      "type": "movie",
+      "name": "The Red Flower",
+      "poster": "https://cdn.myanimelist.net/images/anime/1297/118076l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1956"
+    },
+    {
+      "id": "mal:35056",
+      "type": "movie",
+      "name": "Tsuki no Mine no Ookami",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/84587l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:31008",
+      "type": "series",
+      "name": "Makeruna! Senta: Sayonara Ijime Mushi",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/74561l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:31004",
+      "type": "series",
+      "name": "Niji no Kakehashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1031/109820l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:26233",
+      "type": "series",
+      "name": "Kitsune no Kan Chigai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1213/160703l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:51459",
+      "type": "series",
+      "name": "Nakazaki Tatsuya Super Gag Theater I",
+      "poster": "https://cdn.myanimelist.net/images/anime/1564/159736l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:49399",
+      "type": "movie",
+      "name": "Mutou Guniang",
+      "poster": "https://cdn.myanimelist.net/images/anime/1789/116415l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1958"
+    },
+    {
+      "id": "mal:36313",
+      "type": "series",
+      "name": "Shouka Robo Zeres: Fire Dragon wo Taose!",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/87715l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:58845",
+      "type": "movie",
+      "name": "Tongari Boushi no Memole (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1005/142980l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    }
+  ]
+}

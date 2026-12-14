@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:687",
+      "type": "series",
+      "name": "Mew Mew Power",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/89298l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1029",
+      "type": "movie",
+      "name": "Only Yesterday",
+      "poster": "https://cdn.myanimelist.net/images/anime/1289/138708l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1132",
+      "type": "series",
+      "name": "Digimon Frontier",
+      "poster": "https://cdn.myanimelist.net/images/anime/1048/117727l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1119",
+      "type": "movie",
+      "name": "Pokémon 4Ever",
+      "poster": "https://cdn.myanimelist.net/images/anime/1906/94415l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:898",
+      "type": "movie",
+      "name": "Dragon Ball Z: Cooler's Revenge",
+      "poster": "https://cdn.myanimelist.net/images/anime/1113/121523l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:256",
+      "type": "series",
+      "name": "Voices of a Distant Star",
+      "poster": "https://cdn.myanimelist.net/images/anime/1980/112997l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1462",
+      "type": "movie",
+      "name": "Memories",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/74781l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:617",
+      "type": "movie",
+      "name": "Ninja Scroll",
+      "poster": "https://cdn.myanimelist.net/images/anime/1520/145971l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:160",
+      "type": "series",
+      "name": "Now and Then, Here and There",
+      "poster": "https://cdn.myanimelist.net/images/anime/1094/109008l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:241",
+      "type": "series",
+      "name": "Girls Bravo",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/48027l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:264",
+      "type": "series",
+      "name": "Fighting Spirit: Champion Road",
+      "poster": "https://cdn.myanimelist.net/images/anime/1521/137978l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:532",
+      "type": "series",
+      "name": "Sailor Moon S",
+      "poster": "https://cdn.myanimelist.net/images/anime/1077/92346l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:459",
+      "type": "movie",
+      "name": "One Piece: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1770/97704l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:139",
+      "type": "series",
+      "name": "Hunter x Hunter: Greed Island Final",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/139l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:369",
+      "type": "series",
+      "name": "Boogiepop Phantom",
+      "poster": "https://cdn.myanimelist.net/images/anime/1327/95777l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:63",
+      "type": "series",
+      "name": "DearS",
+      "poster": "https://cdn.myanimelist.net/images/anime/1207/98872l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:114",
+      "type": "series",
+      "name": "Cromartie High School",
+      "poster": "https://cdn.myanimelist.net/images/anime/1782/130913l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:534",
+      "type": "series",
+      "name": "Slayers",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/19870l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:666",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1171/106036l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:80",
+      "type": "series",
+      "name": "Mobile Suit Gundam",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/88524l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    }
+  ]
+}

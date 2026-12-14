@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:35406",
+      "type": "movie",
+      "name": "Propagate",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/85268l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1935"
+    },
+    {
+      "id": "mal:28047",
+      "type": "movie",
+      "name": "Power of the Heart",
+      "poster": "https://cdn.myanimelist.net/images/anime/1697/129529l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "mal:23659",
+      "type": "movie",
+      "name": "Hi no Tori: Hagoromo-hen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1624/135629l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:9212",
+      "type": "series",
+      "name": "Ruri-iro Princess",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/25551l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:10135",
+      "type": "series",
+      "name": "Manga Hajimete Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1791/124109l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:6261",
+      "type": "series",
+      "name": "Koguma no Misha",
+      "poster": "https://cdn.myanimelist.net/images/anime/1310/156914l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:5477",
+      "type": "series",
+      "name": "Gozonji! Gekkou Kamen-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/11367l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:4940",
+      "type": "series",
+      "name": "Captain Kuppa",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/73649l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:16970",
+      "type": "series",
+      "name": "Nyuuin Bokki Monogatari: Odaijini!",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/45444l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:16393",
+      "type": "series",
+      "name": "Norakuro-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/44512l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:15399",
+      "type": "movie",
+      "name": "The Siamese: First Mission",
+      "poster": "https://cdn.myanimelist.net/images/anime/1899/112783l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:10763",
+      "type": "movie",
+      "name": "Voltar the Invincible",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/29661l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1976"
+    },
+    {
+      "id": "mal:23647",
+      "type": "movie",
+      "name": "Ninja Hattori-kun: Nin Nin Furusato Daisakusen no Maki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1027/96655l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:17117",
+      "type": "movie",
+      "name": "Aoi Kioku: Manmou Kaitaku to Shounen-tachi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1282/146072l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:5874",
+      "type": "movie",
+      "name": "Sanko and the Octopus: A Fight Over a Fortune",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/12517l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1933"
+    },
+    {
+      "id": "mal:22561",
+      "type": "series",
+      "name": "Virtual Star 2000",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/58877l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:12887",
+      "type": "series",
+      "name": "Uchuu Shounen Soran",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/36189l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1965"
+    },
+    {
+      "id": "mal:24679",
+      "type": "series",
+      "name": "Flanders no Inu Specials",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/63531l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:52389",
+      "type": "series",
+      "name": "Mobile Suit SD Gundam Mk-IV Special",
+      "poster": "https://cdn.myanimelist.net/images/anime/1795/125342l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:52642",
+      "type": "series",
+      "name": "Shounen Sunday CM: Shijou Saikyou no Deshi Kenichi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1461/126637l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    }
+  ]
+}

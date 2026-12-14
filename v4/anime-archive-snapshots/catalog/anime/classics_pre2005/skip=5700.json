@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:43360",
+      "type": "movie",
+      "name": "Si Dian Ban",
+      "poster": "https://cdn.myanimelist.net/images/anime/1855/118140l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1964"
+    },
+    {
+      "id": "mal:61547",
+      "type": "movie",
+      "name": "Triton of the Sea (2000)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1171/149353l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:60365",
+      "type": "series",
+      "name": "Sore Ike! Anpanman: Anpanman to Chiisana Santa no Christmas",
+      "poster": "https://cdn.myanimelist.net/images/anime/1665/146633l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:60322",
+      "type": "series",
+      "name": "Sore Ike! Anpanman: Bokura no Christmas Concert",
+      "poster": "https://cdn.myanimelist.net/images/anime/1795/146553l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:60309",
+      "type": "series",
+      "name": "Sore Ike! Anpanman: Meringue Sisters no Christmas",
+      "poster": "https://cdn.myanimelist.net/images/anime/1660/146530l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:49252",
+      "type": "movie",
+      "name": "Sameyo Yuukensha",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1925"
+    },
+    {
+      "id": "mal:43804",
+      "type": "movie",
+      "name": "Journey to the West: Five Magic Weapons",
+      "poster": "https://cdn.myanimelist.net/images/anime/1269/118675l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:43657",
+      "type": "movie",
+      "name": "Xiao Xiao Huajia",
+      "poster": "https://cdn.myanimelist.net/images/anime/1496/118617l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:43653",
+      "type": "movie",
+      "name": "The Tall Woman and Short Husband",
+      "poster": "https://cdn.myanimelist.net/images/anime/1670/118611l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:43516",
+      "type": "movie",
+      "name": "Lang Lai Le",
+      "poster": "https://cdn.myanimelist.net/images/anime/1586/118381l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:43391",
+      "type": "movie",
+      "name": "Shan Yang Hui Le Jia",
+      "poster": "https://cdn.myanimelist.net/images/anime/1618/118171l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1977"
+    },
+    {
+      "id": "mal:63331",
+      "type": "series",
+      "name": "Tekkaman Blade: A Fierce Battle Begins",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:60323",
+      "type": "series",
+      "name": "Sore Ike! Anpanman: Anpanman to Merry Christmas",
+      "poster": "https://cdn.myanimelist.net/images/anime/1542/146554l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:53983",
+      "type": "movie",
+      "name": "Shimajirou to Mimirin no Nagare Hoshi Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1163/132075l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:52316",
+      "type": "movie",
+      "name": "Letu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1255/152060l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:49251",
+      "type": "movie",
+      "name": "Kokka wo Suku e",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1925"
+    },
+    {
+      "id": "mal:44652",
+      "type": "movie",
+      "name": "Dongxi Nanbei",
+      "poster": "https://cdn.myanimelist.net/images/anime/1136/123646l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:43875",
+      "type": "series",
+      "name": "Bai Ge Dao",
+      "poster": "https://cdn.myanimelist.net/images/anime/1102/122514l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:43809",
+      "type": "movie",
+      "name": "Kuaile De Mai Mai Ti",
+      "poster": "https://cdn.myanimelist.net/images/anime/1374/118681l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:43658",
+      "type": "movie",
+      "name": "The Red Balloon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1806/118618l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    }
+  ]
+}

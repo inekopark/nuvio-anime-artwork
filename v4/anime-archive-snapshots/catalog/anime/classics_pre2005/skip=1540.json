@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:3736",
+      "type": "series",
+      "name": "Parappa the Rapper",
+      "poster": "https://cdn.myanimelist.net/images/anime/1833/143171l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:41306",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure: Phantom Blood Pilot",
+      "poster": "https://cdn.myanimelist.net/images/anime/1172/152863l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:2987",
+      "type": "series",
+      "name": "Ginga Hyouryuu Vifam",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/73992l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:2302",
+      "type": "series",
+      "name": "Mobile Suit SD Gundam Mk-I",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/51035l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:1495",
+      "type": "series",
+      "name": "Maetel Legend",
+      "poster": "https://cdn.myanimelist.net/images/anime/1/2396l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:5267",
+      "type": "series",
+      "name": "Adventure of Gamba",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/57873l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "mal:2415",
+      "type": "series",
+      "name": "Super Fishing Grander Musashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/21184l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:3356",
+      "type": "series",
+      "name": "Sally the Witch",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/67001l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1966"
+    },
+    {
+      "id": "mal:305",
+      "type": "series",
+      "name": "The Abashiri Family",
+      "poster": "https://cdn.myanimelist.net/images/anime/1492/94195l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:1638",
+      "type": "series",
+      "name": "Peter Pan & Wendy",
+      "poster": "https://cdn.myanimelist.net/images/anime/1845/104533l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:313",
+      "type": "movie",
+      "name": "Aim for the Ace!: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1249/142309l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:12347",
+      "type": "series",
+      "name": "Dirty Pair Flash 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/35247l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:4651",
+      "type": "series",
+      "name": "Crayon Kingdom of Dreams",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/28591l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:3512",
+      "type": "series",
+      "name": "Tenshi Nanka ja Nai",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/5868l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:2122",
+      "type": "series",
+      "name": "Captain Tsubasa: Saikyou no Teki! Holland Youth",
+      "poster": "https://cdn.myanimelist.net/images/anime/1478/135494l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:3898",
+      "type": "movie",
+      "name": "Mazinger Z vs. Devilman",
+      "poster": "https://cdn.myanimelist.net/images/anime/1446/122745l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1973"
+    },
+    {
+      "id": "mal:2760",
+      "type": "movie",
+      "name": "The Ideon: A Contact",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/23715l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:748",
+      "type": "series",
+      "name": "True Love Story Summer Days, and yet...",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/3798l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:23057",
+      "type": "movie",
+      "name": "The Thaw",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/59759l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:3964",
+      "type": "movie",
+      "name": "∀ Gundam II: Moonlight Butterfly",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/7122l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:133",
+      "type": "series",
+      "name": "Green Green",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/75251l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:379",
+      "type": "series",
+      "name": "Excel Saga",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/11744l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:522",
+      "type": "movie",
+      "name": "Metropolis",
+      "poster": "https://cdn.myanimelist.net/images/anime/1843/160607l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2961",
+      "type": "movie",
+      "name": "Digimon: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/72452l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:451",
+      "type": "movie",
+      "name": "InuYasha the Movie 3: Swords of an Honorable Ruler",
+      "poster": "https://cdn.myanimelist.net/images/anime/1658/95332l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:2402",
+      "type": "series",
+      "name": "Tomorrow's Joe",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/64671l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1970"
+    },
+    {
+      "id": "mal:122",
+      "type": "series",
+      "name": "Looking for the Full Moon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1900/99154l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:94",
+      "type": "series",
+      "name": "Mobile Suit Gundam SEED Destiny",
+      "poster": "https://cdn.myanimelist.net/images/anime/1700/91080l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:338",
+      "type": "series",
+      "name": "The Rose of Versailles",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/57043l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:986",
+      "type": "series",
+      "name": "Dragon Ball Z: Bardock, The Father of Goku",
+      "poster": "https://cdn.myanimelist.net/images/anime/1978/138488l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:53",
+      "type": "series",
+      "name": "Ai Yori Aoshi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1311/154076l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:462",
+      "type": "movie",
+      "name": "One Piece: Dead End Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1100/116767l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:732",
+      "type": "movie",
+      "name": "Vampire Hunter D",
+      "poster": "https://cdn.myanimelist.net/images/anime/1825/137673l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1985"
+    },
+    {
+      "id": "mal:460",
+      "type": "movie",
+      "name": "One Piece: Clockwork Island Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/1939/97699l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:1412",
+      "type": "series",
+      "name": "Lupin III",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/15625l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "mal:76",
+      "type": "series",
+      "name": "Magical Girl Lyrical Nanoha",
+      "poster": "https://cdn.myanimelist.net/images/anime/1052/136283l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:450",
+      "type": "movie",
+      "name": "InuYasha the Movie 2: The Castle Beyond the Looking Glass",
+      "poster": "https://cdn.myanimelist.net/images/anime/1162/92219l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:452",
+      "type": "movie",
+      "name": "InuYasha the Movie: Affections Touching Across Time",
+      "poster": "https://cdn.myanimelist.net/images/anime/1683/94370l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:567",
+      "type": "series",
+      "name": "The Big O",
+      "poster": "https://cdn.myanimelist.net/images/anime/1960/146892l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:627",
+      "type": "series",
+      "name": "Major S1",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/73973l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    }
+  ]
+}

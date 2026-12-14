@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:1240",
+      "type": "movie",
+      "name": "Sailor Moon SuperS the Movie: Black Dream Hole",
+      "poster": "https://cdn.myanimelist.net/images/anime/1952/117493l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:1000",
+      "type": "series",
+      "name": "Space Pirate Captain Harlock",
+      "poster": "https://cdn.myanimelist.net/images/anime/1362/90305l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1978"
+    },
+    {
+      "id": "mal:194",
+      "type": "series",
+      "name": "Macross Zero",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/76289l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:366",
+      "type": "series",
+      "name": "Agent AIKa",
+      "poster": "https://cdn.myanimelist.net/images/anime/1861/107739l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:173",
+      "type": "series",
+      "name": "Tactics",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/37549l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1091",
+      "type": "movie",
+      "name": "Mobile Suit Gundam II: Soldiers of Sorrow",
+      "poster": "https://cdn.myanimelist.net/images/anime/1336/143747l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:821",
+      "type": "series",
+      "name": "Initial D Battle Stage",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/13168l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:2225",
+      "type": "series",
+      "name": "Heidi: Girl of the Alps",
+      "poster": "https://cdn.myanimelist.net/images/anime/1338/110897l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "mal:3287",
+      "type": "series",
+      "name": "Skelter Heaven",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/62115l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:420",
+      "type": "movie",
+      "name": "Spriggan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1549/134328l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:1710",
+      "type": "series",
+      "name": "MegaMan NT Warrior",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/26575l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:1092",
+      "type": "movie",
+      "name": "Mobile Suit Gundam III: Encounters in Space",
+      "poster": "https://cdn.myanimelist.net/images/anime/1318/128901l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1982"
+    },
+    {
+      "id": "mal:1094",
+      "type": "series",
+      "name": "One Piece: Adventure in the Ocean's Navel",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/20923l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:1079",
+      "type": "series",
+      "name": "Armitage III",
+      "poster": "https://cdn.myanimelist.net/images/anime/1398/94072l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:206",
+      "type": "series",
+      "name": "Record of Lodoss War: Chronicles of the Heroic Knight",
+      "poster": "https://cdn.myanimelist.net/images/anime/1065/92495l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:2213",
+      "type": "series",
+      "name": "Black Jack (TV)",
+      "poster": "https://cdn.myanimelist.net/images/anime/1588/133791l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:509",
+      "type": "series",
+      "name": "I My Me! Strawberry Eggs",
+      "poster": "https://cdn.myanimelist.net/images/anime/1414/93964l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:335",
+      "type": "series",
+      "name": "Mythical Detective Loki Ragnarok",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/75300l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:851",
+      "type": "series",
+      "name": "Kyou kara Ore wa!!",
+      "poster": "https://cdn.myanimelist.net/images/anime/1042/110294l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:92",
+      "type": "series",
+      "name": "After War Gundam X",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/16054l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    }
+  ]
+}

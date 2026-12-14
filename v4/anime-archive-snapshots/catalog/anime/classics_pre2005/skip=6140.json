@@ -1,0 +1,108 @@
+{
+  "metas": [
+    {
+      "id": "mal:65291",
+      "type": "movie",
+      "name": "Oi no Oinomori to Zarumori, Mesutomori",
+      "poster": "https://cdn.myanimelist.net/images/anime/1354/160796l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:65131",
+      "type": "movie",
+      "name": "Hakobiya Maki-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1517/160430l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:65596",
+      "type": "series",
+      "name": "Fujifilm FX Cassette CMs",
+      "poster": "https://cdn.myanimelist.net/images/anime/1066/161461l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1974"
+    },
+    {
+      "id": "mal:65294",
+      "type": "movie",
+      "name": "Gonza to Souza",
+      "poster": "https://cdn.myanimelist.net/images/anime/1210/160801l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:65293",
+      "type": "movie",
+      "name": "Otsuki-san Momoiro",
+      "poster": "https://cdn.myanimelist.net/images/anime/1560/160799l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:65266",
+      "type": "series",
+      "name": "Tebukuro wo Kai ni",
+      "poster": "https://cdn.myanimelist.net/images/anime/1719/160706l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:65264",
+      "type": "series",
+      "name": "Yamanashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1247/160704l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:65525",
+      "type": "series",
+      "name": "Ongaku Fantasy Yume",
+      "poster": "https://cdn.myanimelist.net/images/anime/1892/161361l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:65265",
+      "type": "series",
+      "name": "Hana Ippai ni Naare",
+      "poster": "https://cdn.myanimelist.net/images/anime/1451/160705l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "mal:65727",
+      "type": "series",
+      "name": "We Love Music",
+      "poster": "https://cdn.myanimelist.net/images/anime/1215/161877l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:65729",
+      "type": "series",
+      "name": "Vibe-ID: Suitman",
+      "poster": "https://cdn.myanimelist.net/images/anime/1330/161880l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:65725",
+      "type": "series",
+      "name": "Takarajimasha CM",
+      "poster": "https://cdn.myanimelist.net/images/anime/1327/161875l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:65730",
+      "type": "series",
+      "name": "Vibe-ID: Madog",
+      "poster": "https://cdn.myanimelist.net/images/anime/1655/161893l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    }
+  ]
+}

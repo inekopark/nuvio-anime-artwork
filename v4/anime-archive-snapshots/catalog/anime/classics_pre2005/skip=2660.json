@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:27721",
+      "type": "series",
+      "name": "Mistin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1503/100643l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:7900",
+      "type": "movie",
+      "name": "Super Child",
+      "poster": "https://cdn.myanimelist.net/images/anime/1076/112100l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:8548",
+      "type": "movie",
+      "name": "Dr. Slump and Arale-chan: Hoyoyo!! Follow the Rescued Shark...",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/23176l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:2538",
+      "type": "series",
+      "name": "With You: Mitsumeteitai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1038/96384l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:4250",
+      "type": "movie",
+      "name": "That is an UFO! The Flying Saucer",
+      "poster": "https://cdn.myanimelist.net/images/anime/1454/153744l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1975"
+    },
+    {
+      "id": "mal:29617",
+      "type": "movie",
+      "name": "Good-bye Elvis and USA",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/71243l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1971"
+    },
+    {
+      "id": "mal:6428",
+      "type": "series",
+      "name": "Psychoarmor Govarian",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/65997l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:5936",
+      "type": "movie",
+      "name": "White Fang",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/29878l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:5661",
+      "type": "movie",
+      "name": "Momotaro's Underwater Adventure",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/85234l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1932"
+    },
+    {
+      "id": "mal:5868",
+      "type": "movie",
+      "name": "Spring Song",
+      "poster": "https://cdn.myanimelist.net/images/anime/1456/157399l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "mal:4025",
+      "type": "series",
+      "name": "Asobou! Hello Kitty",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/29204l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:8550",
+      "type": "movie",
+      "name": "Doctor Slump: Arale's Surprise",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/23177l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:3513",
+      "type": "series",
+      "name": "Tanjou: Debut",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/71728l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:3129",
+      "type": "series",
+      "name": "Kaibutsu-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/79850l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1968"
+    },
+    {
+      "id": "mal:2073",
+      "type": "series",
+      "name": "Hengen Taima Yakou Karura Mau! Sendai Kokeshi Enka",
+      "poster": "https://cdn.myanimelist.net/images/anime/1987/144116l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:1990",
+      "type": "movie",
+      "name": "Mahou Gakuen Lunar! Aoi Ryuu no Himitsu",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/37835l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:5289",
+      "type": "movie",
+      "name": "Beast Wars Second Chou Seimeitai Transformers: Lio Convoy Kiki Ippatsu! Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1082/94076l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1998"
+    },
+    {
+      "id": "mal:37789",
+      "type": "series",
+      "name": "Tenchi Muyou! Ryououki 3rd Season Picture Drama",
+      "poster": "https://cdn.myanimelist.net/images/anime/1763/92078l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:4085",
+      "type": "series",
+      "name": "Yonimo Osoroshii Grimm Douwa",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/27232l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:6557",
+      "type": "series",
+      "name": "Fortune Quest: Yonimo Shiawase na Boukensha-tachi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1891/152070l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    }
+  ]
+}

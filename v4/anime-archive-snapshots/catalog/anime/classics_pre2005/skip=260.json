@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:1894",
+      "type": "movie",
+      "name": "Yu-Gi-Oh!: The Movie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1404/135902l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:62",
+      "type": "series",
+      "name": "D.C.~Da Capo~",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/73936l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:326",
+      "type": "series",
+      "name": "Pet Shop of Horrors",
+      "poster": "https://cdn.myanimelist.net/images/anime/1293/152502l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:54",
+      "type": "movie",
+      "name": "Appleseed (Movie)",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/57231l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:208",
+      "type": "series",
+      "name": "R.O.D - Read or Die",
+      "poster": "https://cdn.myanimelist.net/images/anime/1824/98849l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:2981",
+      "type": "movie",
+      "name": "Midori",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/77662l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:158",
+      "type": "series",
+      "name": "Maria Watches Over Us",
+      "poster": "https://cdn.myanimelist.net/images/anime/1994/114208l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:1023",
+      "type": "series",
+      "name": "Wolf's Rain OVA",
+      "poster": "https://cdn.myanimelist.net/images/anime/1091/134883l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:143",
+      "type": "series",
+      "name": "Destiny of the Shrine Maiden",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/73955l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:109",
+      "type": "series",
+      "name": "Burst Angel",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/22647l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "mal:96",
+      "type": "series",
+      "name": "Mobile Fighter G Gundam",
+      "poster": "https://cdn.myanimelist.net/images/anime/1187/133654l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "mal:535",
+      "type": "series",
+      "name": "Slayers Next",
+      "poster": "https://cdn.myanimelist.net/images/anime/1165/92536l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:502",
+      "type": "movie",
+      "name": "Dragon Ball: Curse of the Blood Rubies",
+      "poster": "https://cdn.myanimelist.net/images/anime/1992/121522l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:209",
+      "type": "series",
+      "name": "R.O.D -The TV-",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/73350l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "mal:1669",
+      "type": "series",
+      "name": "Beyblade V-Force",
+      "poster": "https://cdn.myanimelist.net/images/anime/1230/118855l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "mal:238",
+      "type": "series",
+      "name": "Flame of Recca",
+      "poster": "https://cdn.myanimelist.net/images/anime/1646/113504l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "mal:2471",
+      "type": "series",
+      "name": "Doraemon",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/3953l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1979"
+    },
+    {
+      "id": "mal:891",
+      "type": "movie",
+      "name": "Dragon Ball: Sleeping Princess in Devil's Castle",
+      "poster": "https://cdn.myanimelist.net/images/anime/1220/121989l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "mal:1361",
+      "type": "movie",
+      "name": "Final Fantasy: The Spirits Within",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/51625l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:781",
+      "type": "movie",
+      "name": "Case Closed Movie 03: The Last Wizard of the Century",
+      "poster": "https://cdn.myanimelist.net/images/anime/1831/94317l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    }
+  ]
+}

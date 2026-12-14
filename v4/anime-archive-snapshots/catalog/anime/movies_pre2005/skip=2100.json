@@ -1,0 +1,108 @@
+{
+  "metas": [
+    {
+      "id": "mal:64780",
+      "type": "movie",
+      "name": "Shounen to Kodanuki",
+      "poster": "https://cdn.myanimelist.net/images/anime/1770/159425l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:65182",
+      "type": "movie",
+      "name": "Ama of the Light Wind",
+      "poster": "https://cdn.myanimelist.net/images/anime/1534/160526l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "mal:65162",
+      "type": "movie",
+      "name": "The Last Air Raid Kumagaya",
+      "poster": "https://cdn.myanimelist.net/images/anime/1452/160502l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:65163",
+      "type": "movie",
+      "name": "Himeyuri no Tou: \"Inochi do Takara\" Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1590/160503l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:65533",
+      "type": "movie",
+      "name": "Bai Niao Yi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1627/161349l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:65295",
+      "type": "movie",
+      "name": "Bekkanko Oni",
+      "poster": "https://cdn.myanimelist.net/images/anime/1392/160802l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1984"
+    },
+    {
+      "id": "mal:65164",
+      "type": "movie",
+      "name": "Genbaku no Ko",
+      "poster": "https://cdn.myanimelist.net/images/anime/1592/160496l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:64240",
+      "type": "movie",
+      "name": "Rina's Dream",
+      "poster": "https://cdn.myanimelist.net/images/anime/1153/158118l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "mal:65292",
+      "type": "movie",
+      "name": "Nightingale Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/1706/160798l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:65291",
+      "type": "movie",
+      "name": "Oi no Oinomori to Zarumori, Mesutomori",
+      "poster": "https://cdn.myanimelist.net/images/anime/1354/160796l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1996"
+    },
+    {
+      "id": "mal:65131",
+      "type": "movie",
+      "name": "Hakobiya Maki-chan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1517/160430l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:65294",
+      "type": "movie",
+      "name": "Gonza to Souza",
+      "poster": "https://cdn.myanimelist.net/images/anime/1210/160801l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "mal:65293",
+      "type": "movie",
+      "name": "Otsuki-san Momoiro",
+      "poster": "https://cdn.myanimelist.net/images/anime/1560/160799l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:43263",
+      "type": "movie",
+      "name": "Yi Zhi Xie",
+      "poster": "https://cdn.myanimelist.net/images/anime/1539/118054l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1959"
+    },
+    {
+      "id": "mal:61103",
+      "type": "movie",
+      "name": "Hito no Kurashi no Hyakuman-nen: Manimani March",
+      "poster": "https://cdn.myanimelist.net/images/anime/1380/148188l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1968"
+    },
+    {
+      "id": "mal:57587",
+      "type": "movie",
+      "name": "Tokyo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1230/140523l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "mal:43671",
+      "type": "movie",
+      "name": "Deer and Bull",
+      "poster": "https://cdn.myanimelist.net/images/anime/1039/129093l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:43499",
+      "type": "movie",
+      "name": "Nan Guo Xian Sheng",
+      "poster": "https://cdn.myanimelist.net/images/anime/1937/118248l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1981"
+    },
+    {
+      "id": "mal:44683",
+      "type": "series",
+      "name": "Dazhan Qiannian Chong",
+      "poster": "https://cdn.myanimelist.net/images/anime/1985/128215l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "mal:43807",
+      "type": "movie",
+      "name": "San",
+      "poster": "https://cdn.myanimelist.net/images/anime/1290/118679l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "mal:43455",
+      "type": "movie",
+      "name": "Wo de Peng You Xiao Hai Tun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1612/118199l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:43333",
+      "type": "movie",
+      "name": "Zhi Ren Dao Luan Ji",
+      "poster": "https://cdn.myanimelist.net/images/anime/1430/118126l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1931"
+    },
+    {
+      "id": "mal:39507",
+      "type": "series",
+      "name": "Sonotoki Kimi wa?: Ryouta to Pikari no Jishin Bousai Gaku",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:43526",
+      "type": "movie",
+      "name": "Zhuo Mi Cang",
+      "poster": "https://cdn.myanimelist.net/images/anime/1164/118398l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1983"
+    },
+    {
+      "id": "mal:43462",
+      "type": "movie",
+      "name": "Hei Gong Ji",
+      "poster": "https://cdn.myanimelist.net/images/anime/1387/118206l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1980"
+    },
+    {
+      "id": "mal:43019",
+      "type": "series",
+      "name": "Cyber Weapon Z",
+      "poster": "https://cdn.myanimelist.net/images/anime/1844/130399l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:48258",
+      "type": "series",
+      "name": "Noonnoppi English Super Talk Talk",
+      "poster": "https://cdn.myanimelist.net/images/anime/1934/114523l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "mal:43338",
+      "type": "movie",
+      "name": "Di Kang",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1935"
+    },
+    {
+      "id": "mal:43276",
+      "type": "movie",
+      "name": "Yuan Xing Bi Lu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1354/118095l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "1960"
+    },
+    {
+      "id": "mal:39504",
+      "type": "series",
+      "name": "Doctor X no Jitensha Anzen Seminar",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "mal:39488",
+      "type": "series",
+      "name": "Ponta-kun no Otegara",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1990"
+    },
+    {
+      "id": "mal:39253",
+      "type": "series",
+      "name": "Let's Go Nakama-tachi!: Bokura to Hakase no Bouka no Chikai",
+      "poster": "https://cdn.myanimelist.net/img/sp/icon/apple-touch-icon-256.png",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "mal:60364",
+      "type": "series",
+      "name": "Sore Ike! Anpanman: Anpanman no Christmas Show",
+      "poster": "https://cdn.myanimelist.net/images/anime/1034/146632l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    }
+  ]
+}
