@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "mal:63216",
+      "type": "series",
+      "name": "Gelpiyo",
+      "poster": "https://cdn.myanimelist.net/images/anime/1529/154774.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "mal:63106",
+      "type": "series",
+      "name": "Hoppe-chan: Mystery of the Sun Kingdom and the Black Hoppe Team",
+      "poster": "https://cdn.myanimelist.net/images/anime/1001/154350.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "mal:63142",
+      "type": "series",
+      "name": "Metal Cardbot W",
+      "poster": "https://cdn.myanimelist.net/images/anime/1332/154527.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "mal:62875",
+      "type": "series",
+      "name": "Naui Bimilchingu Haechi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1151/153163.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "mal:63428",
+      "type": "series",
+      "name": "Xi Yangyang Yu Hui Tailang: Gu Guguai Jie You Guguai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1604/155302.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "mal:63426",
+      "type": "series",
+      "name": "Boonie Squad 4",
+      "poster": "https://cdn.myanimelist.net/images/anime/1282/155300.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    }
+  ]
+}

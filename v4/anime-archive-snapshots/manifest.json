@@ -1,0 +1,105 @@
+{
+  "id": "com.inekopark.nuvio.animearchive",
+  "version": "0.1.0",
+  "name": "Nuvio Anime Archive",
+  "description": "Prebuilt, popularity-ranked MyAnimeList TV seasons with MAL posters.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "anime"
+  ],
+  "idPrefixes": [
+    "mal:"
+  ],
+  "catalogs": [
+    {
+      "id": "winter_2026",
+      "type": "anime",
+      "name": "🍥 Winter 2026",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "spring_2026",
+      "type": "anime",
+      "name": "🍥 Spring 2026",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "summer_2026",
+      "type": "anime",
+      "name": "🍥 Summer 2026",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "fall_2026",
+      "type": "anime",
+      "name": "🍥 Fall 2026",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "winter_2025",
+      "type": "anime",
+      "name": "🍥 Winter 2025",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "spring_2025",
+      "type": "anime",
+      "name": "🍥 Spring 2025",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "summer_2025",
+      "type": "anime",
+      "name": "🍥 Summer 2025",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "fall_2025",
+      "type": "anime",
+      "name": "🍥 Fall 2025",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    }
+  ]
+}
