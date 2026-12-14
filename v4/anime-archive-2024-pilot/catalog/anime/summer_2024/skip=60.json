@@ -1,0 +1,60 @@
+{
+  "metas": [
+    {
+      "id": "mal:59883",
+      "type": "series",
+      "name": "Metal Cardbot S",
+      "poster": "https://cdn.myanimelist.net/images/anime/1685/145585.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "mal:59387",
+      "type": "series",
+      "name": "Hello Carbot Star Guardian",
+      "poster": "https://cdn.myanimelist.net/images/anime/1333/144451.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "mal:60911",
+      "type": "series",
+      "name": "Pongdangpaemilli",
+      "poster": "https://cdn.myanimelist.net/images/anime/1972/147843.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "mal:61475",
+      "type": "series",
+      "name": "Basketball Whirlwind 2nd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/1046/149237.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "mal:62560",
+      "type": "series",
+      "name": "Koikeya SDGs Theater Suss & Tina Season 5",
+      "poster": "https://cdn.myanimelist.net/images/anime/1556/152208.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "mal:60711",
+      "type": "series",
+      "name": "Pleasant Goat and Big Big Wolf: Crazy Hubs",
+      "poster": "https://cdn.myanimelist.net/images/anime/1689/147391.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "mal:62453",
+      "type": "series",
+      "name": "Tobot: Daedosiui Yeongungdeul Season 2 Part 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1721/151973.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2024"
+    }
+  ]
+}

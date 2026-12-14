@@ -1,0 +1,61 @@
+{
+  "id": "com.inekopark.nuvio.animearchive.pilot",
+  "version": "0.1.0",
+  "name": "Nuvio Anime Archive 2024 Pilot",
+  "description": "Prebuilt, popularity-ranked MyAnimeList TV seasons with MAL posters.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "anime"
+  ],
+  "idPrefixes": [
+    "mal:"
+  ],
+  "catalogs": [
+    {
+      "id": "winter_2024",
+      "type": "anime",
+      "name": "🍥 Winter 2024 Pilot",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "spring_2024",
+      "type": "anime",
+      "name": "🍥 Spring 2024 Pilot",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "summer_2024",
+      "type": "anime",
+      "name": "🍥 Summer 2024 Pilot",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "id": "fall_2024",
+      "type": "anime",
+      "name": "🍥 Fall 2024 Pilot",
+      "pageSize": 20,
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
+    }
+  ]
+}
