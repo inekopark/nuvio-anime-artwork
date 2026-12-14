@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:51009",
+      "type": "series",
+      "name": "Jujutsu Kaisen Season 2",
+      "poster": "https://assets.fanart.tv/fanart/jujutsu-kaisen-64faf5d293b0e.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:51179",
+      "type": "series",
+      "name": "Mushoku Tensei: Jobless Reincarnation Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1898/138005l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:54112",
+      "type": "series",
+      "name": "Zom 100: Bucket List of the Dead",
+      "poster": "https://assets.fanart.tv/fanart/zom-100-bucket-list-of-the-dead-64a80f834402e.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:54856",
+      "type": "series",
+      "name": "Horimiya: The Missing Pieces",
+      "poster": "https://assets.fanart.tv/fanart/horimiya-the-missing-pieces-682c697de1659.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:53998",
+      "type": "series",
+      "name": "Bleach: Thousand-Year Blood War - The Separation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1164/138058l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:51552",
+      "type": "series",
+      "name": "My Happy Marriage",
+      "poster": "https://cdn.myanimelist.net/images/anime/1147/122444l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:54898",
+      "type": "series",
+      "name": "Bungo Stray Dogs 5",
+      "poster": "https://cdn.myanimelist.net/images/anime/1161/136691l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:51498",
+      "type": "series",
+      "name": "Masamune-kun's Revenge R",
+      "poster": "https://cdn.myanimelist.net/images/anime/1667/135587l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:54234",
+      "type": "series",
+      "name": "The Girl I Like Forgot Her Glasses",
+      "poster": "https://assets.fanart.tv/fanart/the-girl-i-like-forgot-her-glasses-64fabba918fe0.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:53632",
+      "type": "series",
+      "name": "The Dreaming Boy is a Realist",
+      "poster": "https://assets.fanart.tv/fanart/the-dreaming-boy-is-a-realist-64feaf3c6dbb4.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:53050",
+      "type": "series",
+      "name": "Rent-a-Girlfriend Season 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/1696/136634l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:52969",
+      "type": "series",
+      "name": "Am I Actually the Strongest?",
+      "poster": "https://assets.fanart.tv/fanart/am-i-actually-the-strongest-64f95499308d2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:52505",
+      "type": "series",
+      "name": "Dark Gathering",
+      "poster": "https://assets.fanart.tv/fanart/dark-gathering-6503e22c2b5de.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:50582",
+      "type": "series",
+      "name": "Reign of the Seven Spellblades",
+      "poster": "https://assets.fanart.tv/fanart/reign-of-the-seven-spellblades-650298a6059f7.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:52619",
+      "type": "series",
+      "name": "Reborn as a Vending Machine, I Now Wander the Dungeon",
+      "poster": "https://assets.fanart.tv/fanart/reborn-as-a-vending-machine-i-now-wander-the-dungeon-64bfd61b2147c.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:54790",
+      "type": "series",
+      "name": "Undead Murder Farce",
+      "poster": "https://cdn.myanimelist.net/images/anime/1946/136661l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:53200",
+      "type": "series",
+      "name": "The Devil is a Part-Timer! Season 2 Part 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1392/136670l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:48633",
+      "type": "series",
+      "name": "Liar Liar",
+      "poster": "https://assets.fanart.tv/fanart/liar-liar-6502a1262ecf8.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:51764",
+      "type": "series",
+      "name": "My Unique Skill Makes Me OP Even at Level 1",
+      "poster": "https://assets.fanart.tv/fanart/my-unique-skill-makes-me-op-even-at-level-1-65019a3351ff5.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "mal:50613",
+      "type": "series",
+      "name": "Rurouni Kenshin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1599/136532l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    }
+  ]
+}

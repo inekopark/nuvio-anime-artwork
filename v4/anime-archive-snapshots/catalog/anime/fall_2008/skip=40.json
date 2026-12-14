@@ -1,0 +1,76 @@
+{
+  "metas": [
+    {
+      "id": "mal:4905",
+      "type": "series",
+      "name": "Mach Girl",
+      "poster": "https://cdn.myanimelist.net/images/anime/1177/97974l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:5234",
+      "type": "series",
+      "name": "Zettai Yareru Greece Shinwa",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/53619l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:5089",
+      "type": "series",
+      "name": "Noramimi 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1161/133819l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:5184",
+      "type": "series",
+      "name": "Negibouzu no Asatarou",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/29843l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:32842",
+      "type": "series",
+      "name": "Panpaka Pantsu",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/84744l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:19501",
+      "type": "series",
+      "name": "Giga Tribe",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/52321l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:34363",
+      "type": "series",
+      "name": "Ocha-ken: Ryokutto Monogatari",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/82788l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:42852",
+      "type": "series",
+      "name": "Little Village People",
+      "poster": "https://cdn.myanimelist.net/images/anime/1730/109161l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:59358",
+      "type": "series",
+      "name": "Net Miracle Shopping",
+      "poster": "https://cdn.myanimelist.net/images/anime/1547/144363l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    }
+  ]
+}

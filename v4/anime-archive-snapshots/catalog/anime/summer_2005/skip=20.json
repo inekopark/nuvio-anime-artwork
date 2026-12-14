@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "mal:9070",
+      "type": "series",
+      "name": "Oden-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/25112l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "mal:48254",
+      "type": "series",
+      "name": "Shadow Fighter",
+      "poster": "https://cdn.myanimelist.net/images/anime/1153/115552l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "mal:48195",
+      "type": "series",
+      "name": "Mask Man",
+      "poster": "https://cdn.myanimelist.net/images/anime/1121/125165l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2005"
+    }
+  ]
+}

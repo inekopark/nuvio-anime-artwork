@@ -1,0 +1,76 @@
+{
+  "metas": [
+    {
+      "id": "mal:33430",
+      "type": "series",
+      "name": "Oscar's Oasis",
+      "poster": "https://cdn.myanimelist.net/images/anime/1188/135808l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:31898",
+      "type": "series",
+      "name": "Robocar Poli",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/76801l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:11733",
+      "type": "series",
+      "name": "Chi-Sui Maru 2nd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/32755l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:34666",
+      "type": "series",
+      "name": "Kemy",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/83627l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:45525",
+      "type": "series",
+      "name": "Binfen Baobao",
+      "poster": "https://cdn.myanimelist.net/images/anime/1034/115196l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:46296",
+      "type": "series",
+      "name": "Ao Ao Long",
+      "poster": "https://cdn.myanimelist.net/images/anime/1150/127680l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:46453",
+      "type": "series",
+      "name": "Shouwei Mayi Cun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1952/129585l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:59072",
+      "type": "series",
+      "name": "Eddy The Clever Fox",
+      "poster": "https://cdn.myanimelist.net/images/anime/1930/143578l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:46405",
+      "type": "series",
+      "name": "Kaixin Guo De Luse Jiayuan: Haha Senlin",
+      "poster": "https://cdn.myanimelist.net/images/anime/1864/129720l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    }
+  ]
+}

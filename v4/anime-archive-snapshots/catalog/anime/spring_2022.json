@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:50265",
+      "type": "series",
+      "name": "Spy x Family",
+      "poster": "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:43608",
+      "type": "series",
+      "name": "Kaguya-sama: Love is War -Ultra Romantic-",
+      "poster": "https://cdn.myanimelist.net/images/anime/1160/122627l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:40356",
+      "type": "series",
+      "name": "The Rising of the Shield Hero Season 2",
+      "poster": "https://assets.fanart.tv/fanart/the-rising-of-the-shield-hero-615844354c7fc.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:47194",
+      "type": "series",
+      "name": "Summer Time Rendering",
+      "poster": "https://assets.fanart.tv/fanart/summer-time-rendering-636b2ebe60e7c.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:45613",
+      "type": "series",
+      "name": "Shikimori's Not Just a Cutie",
+      "poster": "https://assets.fanart.tv/fanart/shikimoris-not-just-a-cutie-6509828a6c830.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:50631",
+      "type": "series",
+      "name": "Komi Can't Communicate Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1108/121157l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:50273",
+      "type": "series",
+      "name": "Tomodachi Game",
+      "poster": "https://assets.fanart.tv/fanart/tomodachi-game-62aec82c7828f.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:50461",
+      "type": "series",
+      "name": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+      "poster": "https://assets.fanart.tv/fanart/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-fo-6349381324989.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:49520",
+      "type": "series",
+      "name": "Aharen-san wa Hakarenai",
+      "poster": "https://cdn.myanimelist.net/images/anime/1612/120636l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:48760",
+      "type": "series",
+      "name": "Skeleton Knight in Another World",
+      "poster": "https://cdn.myanimelist.net/images/anime/1361/120706l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:50175",
+      "type": "series",
+      "name": "I'm Quitting Heroing",
+      "poster": "https://assets.fanart.tv/fanart/im-quitting-heroing-62c420dc32cc8.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:48415",
+      "type": "series",
+      "name": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
+      "poster": "https://assets.fanart.tv/fanart/the-greatest-demon-lord-is-reborn-as-a-typical-nobody-62bdc075ce08d.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:48675",
+      "type": "series",
+      "name": "A Couple of Cuckoos",
+      "poster": "https://cdn.myanimelist.net/images/anime/1285/120529l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:50380",
+      "type": "series",
+      "name": "Ya Boy Kongming!",
+      "poster": "https://assets.fanart.tv/fanart/ya-boy-kongming-627c18eaab0e5.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:41461",
+      "type": "series",
+      "name": "Date A Live IV",
+      "poster": "https://assets.fanart.tv/fanart/date-a-live-665c578cebca0.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:48643",
+      "type": "series",
+      "name": "Love After World Domination",
+      "poster": "https://assets.fanart.tv/fanart/love-after-world-domination-654a218d18d45.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:49052",
+      "type": "series",
+      "name": "Aoashi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1731/120871l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:42429",
+      "type": "series",
+      "name": "Ascendance of a Bookworm Season 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/1976/122302l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:47162",
+      "type": "series",
+      "name": "The Executioner and Her Way of Life",
+      "poster": "https://assets.fanart.tv/fanart/the-executioner-and-her-way-of-life-621e0bca1506a.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:48842",
+      "type": "series",
+      "name": "The Dawn of the Witch",
+      "poster": "https://assets.fanart.tv/fanart/the-dawn-of-the-witch-62d53289c0b36.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    }
+  ]
+}

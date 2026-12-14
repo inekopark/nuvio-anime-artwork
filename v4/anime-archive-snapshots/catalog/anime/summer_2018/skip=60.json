@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "id": "mal:56300",
+      "type": "series",
+      "name": "Hello Carbot Kung",
+      "poster": "https://cdn.myanimelist.net/images/anime/1696/137809l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:47704",
+      "type": "series",
+      "name": "Herb Family",
+      "poster": "https://cdn.myanimelist.net/images/anime/1271/123433l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:47650",
+      "type": "series",
+      "name": "Zhuanzhan Zhi Chao Xuan Doushi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1984/130182l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:47696",
+      "type": "series",
+      "name": "Tai Lao Niangniang Yu Baicha Xianzi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1483/130591l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:56413",
+      "type": "series",
+      "name": "Papa Dog Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1784/137997l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    }
+  ]
+}

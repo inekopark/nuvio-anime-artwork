@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:4224",
+      "type": "series",
+      "name": "Toradora!",
+      "poster": "https://assets.fanart.tv/fanart/toradora-604a064266704.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4181",
+      "type": "series",
+      "name": "Clannad: After Story",
+      "poster": "https://assets.fanart.tv/fanart/clannad-5fb6eca500bb0.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4898",
+      "type": "series",
+      "name": "Black Butler",
+      "poster": "https://assets.fanart.tv/fanart/kuroshitsuji-60b0f439b4e5c.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4654",
+      "type": "series",
+      "name": "A Certain Magical Index",
+      "poster": "https://assets.fanart.tv/fanart/a-certain-magical-index-5f2dbd533f482.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4214",
+      "type": "series",
+      "name": "Rosario + Vampire Capu2",
+      "poster": "https://assets.fanart.tv/fanart/rosario--vampire-67610af41f147.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4752",
+      "type": "series",
+      "name": "Vampire Knight Guilty",
+      "poster": "https://assets.fanart.tv/fanart/vampire-knight-63b525c2df529.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4975",
+      "type": "series",
+      "name": "ChäoS;HEAd",
+      "poster": "https://artworks.thetvdb.com/banners/posters/83358-5.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4722",
+      "type": "series",
+      "name": "Skip Beat!",
+      "poster": "https://artworks.thetvdb.com/banners/posters/83653-1.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:5040",
+      "type": "series",
+      "name": "One Outs",
+      "poster": "https://artworks.thetvdb.com/banners/series/84616/seasons/39492/posters/6041fbb85bccb.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4725",
+      "type": "series",
+      "name": "Ga-Rei-Zero",
+      "poster": "https://artworks.thetvdb.com/banners/posters/83359-2.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:5231",
+      "type": "series",
+      "name": "Inazuma Eleven",
+      "poster": "https://artworks.thetvdb.com/banners/v4/season/205041/posters/6a04b09c35d2a.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4087",
+      "type": "series",
+      "name": "Michiko & Hatchin",
+      "poster": "https://artworks.thetvdb.com/banners/v4/season/36401/posters/6a12ac7c1eefd.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4814",
+      "type": "series",
+      "name": "Junjo Romantica 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/38417l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4981",
+      "type": "series",
+      "name": "Casshern Sins",
+      "poster": "https://artworks.thetvdb.com/banners/posters/83316-3.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:3958",
+      "type": "series",
+      "name": "Kannagi: Crazy Shrine Maidens",
+      "poster": "https://artworks.thetvdb.com/banners/posters/83318-10.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4789",
+      "type": "series",
+      "name": "ef - a tale of melodies.",
+      "poster": "https://assets.fanart.tv/fanart/ef---a-tale-of-memories-5fff8e420703b.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4548",
+      "type": "series",
+      "name": "Yozakura Quartet",
+      "poster": "https://artworks.thetvdb.com/banners/v4/season/36723/posters/6a2d8e466e809.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:3927",
+      "type": "series",
+      "name": "Mobile Suit Gundam 00: Second Season",
+      "poster": "https://assets.fanart.tv/fanart/mobile-suit-gundam-00-53727777c48d5.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4744",
+      "type": "series",
+      "name": "The Hill Dyed Rose Madder",
+      "poster": "https://artworks.thetvdb.com/banners/posters/83315-3.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "mal:4551",
+      "type": "series",
+      "name": "Earl and Fairy",
+      "poster": "https://artworks.thetvdb.com/banners/posters/83586-1.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    }
+  ]
+}

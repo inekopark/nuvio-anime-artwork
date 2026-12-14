@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:31964",
+      "type": "series",
+      "name": "My Hero Academia",
+      "poster": "https://assets.fanart.tv/fanart/my-hero-academia-58e3dccd740c7.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31240",
+      "type": "series",
+      "name": "Re:ZERO -Starting Life in Another World-",
+      "poster": "https://assets.fanart.tv/fanart/rezero--starting-life-in-another-world--60a658fbe2299.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31478",
+      "type": "series",
+      "name": "Bungo Stray Dogs",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/79409l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31933",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure: Diamond Is Unbreakable",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/79156l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:28623",
+      "type": "series",
+      "name": "Kabaneri of the Iron Fortress",
+      "poster": "https://assets.fanart.tv/fanart/kabaneri-of-the-iron-fortress-6152fa4c2946c.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:32542",
+      "type": "series",
+      "name": "Haven't You Heard? I'm Sakamoto",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/79468l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31798",
+      "type": "series",
+      "name": "Kiznaiver",
+      "poster": "https://assets.fanart.tv/fanart/kiznaiver-623a00d16ec99.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31404",
+      "type": "series",
+      "name": "And you thought there is never a girl online?",
+      "poster": "https://assets.fanart.tv/fanart/and-you-thought-there-is-never-a-girl-online-61027806374a7.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:32105",
+      "type": "series",
+      "name": "Twin Star Exorcists",
+      "poster": "https://assets.fanart.tv/fanart/twin-star-exorcists-6151d6905ce65.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31741",
+      "type": "series",
+      "name": "Magi: Adventure of Sinbad",
+      "poster": "https://assets.fanart.tv/fanart/magi-adventure-of-sinbad-5872bc42de781.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:32093",
+      "type": "series",
+      "name": "Tanaka-kun is Always Listless",
+      "poster": "https://assets.fanart.tv/fanart/tanaka-kun-wa-itsumo-kedaruge-60ae592a6ae66.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31737",
+      "type": "series",
+      "name": "The Asterisk War Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/79107l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31338",
+      "type": "series",
+      "name": "Hundred",
+      "poster": "https://assets.fanart.tv/fanart/hundred-624ec23dbfed0.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31376",
+      "type": "series",
+      "name": "Flying Witch",
+      "poster": "https://assets.fanart.tv/fanart/flying-witch-60b2279b48f32.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31904",
+      "type": "series",
+      "name": "Big Order (TV)",
+      "poster": "https://assets.fanart.tv/fanart/big-order-613e15ed0bdda.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:32438",
+      "type": "series",
+      "name": "The Lost Village",
+      "poster": "https://assets.fanart.tv/fanart/mayoiga-622b2e71e860c.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31405",
+      "type": "series",
+      "name": "Joker Game",
+      "poster": "https://assets.fanart.tv/fanart/joker-game-60bb7bac2fd1c.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:32681",
+      "type": "series",
+      "name": "Space Patrol Luluco",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/79073l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:31680",
+      "type": "series",
+      "name": "Super Lovers",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/78450l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "mal:32245",
+      "type": "series",
+      "name": "Kuromukuro",
+      "poster": "https://assets.fanart.tv/fanart/kuromukuro-614afbd8d4a60.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "metas": [
+    {
+      "id": "mal:56307",
+      "type": "series",
+      "name": "Hello Carbot Season 12",
+      "poster": "https://cdn.myanimelist.net/images/anime/1259/137817l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "mal:62557",
+      "type": "series",
+      "name": "Koikeya SDGs Theater Suss & Tina Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1562/152205l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    }
+  ]
+}

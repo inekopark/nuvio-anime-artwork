@@ -1,0 +1,68 @@
+{
+  "metas": [
+    {
+      "id": "mal:3243",
+      "type": "series",
+      "name": "Elec-king The Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/50731l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:2930",
+      "type": "series",
+      "name": "Tensai? Dr. Hamax",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/74919l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:12185",
+      "type": "series",
+      "name": "Mameushi-kun (TV)",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/34397l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:20173",
+      "type": "series",
+      "name": "Mori no Senshi Bonolon",
+      "poster": "https://cdn.myanimelist.net/images/anime/1614/148393l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:35508",
+      "type": "series",
+      "name": "Shampoo Ouji",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/85586l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:40273",
+      "type": "series",
+      "name": "Fuwa",
+      "poster": "https://cdn.myanimelist.net/images/anime/1763/102677l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:54051",
+      "type": "series",
+      "name": "Dokan-kun Nanika no Ekaki Uta",
+      "poster": "https://cdn.myanimelist.net/images/anime/1668/132216l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:48160",
+      "type": "series",
+      "name": "Dao Baejji Bumhil Daesodong",
+      "poster": "https://cdn.myanimelist.net/images/anime/1609/130348l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    }
+  ]
+}

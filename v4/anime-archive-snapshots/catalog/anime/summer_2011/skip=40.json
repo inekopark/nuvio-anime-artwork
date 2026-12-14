@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "mal:47992",
+      "type": "series",
+      "name": "Jia You Dou Ding",
+      "poster": "https://cdn.myanimelist.net/images/anime/1682/118261l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:46597",
+      "type": "series",
+      "name": "Feichang Xiaozi Ma Ming Jia",
+      "poster": "https://cdn.myanimelist.net/images/anime/1189/131059l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "mal:46463",
+      "type": "series",
+      "name": "Bai Ji Xuetang",
+      "poster": "https://cdn.myanimelist.net/images/anime/1605/130008l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    }
+  ]
+}

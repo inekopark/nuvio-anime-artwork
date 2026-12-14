@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "id": "mal:48187",
+      "type": "series",
+      "name": "Arpo The Robot",
+      "poster": "https://cdn.myanimelist.net/images/anime/1313/114093l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "mal:46402",
+      "type": "series",
+      "name": "Ben Ben You Youji: Mala Xialingying",
+      "poster": "https://cdn.myanimelist.net/images/anime/1270/129718l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "mal:46332",
+      "type": "series",
+      "name": "Shi Er Shengxiao: Long Xing Tianxia",
+      "poster": "https://cdn.myanimelist.net/images/anime/1158/131002l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "mal:60414",
+      "type": "series",
+      "name": "Arms Micron Gekijou",
+      "poster": "https://cdn.myanimelist.net/images/anime/1963/146744l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2012"
+    }
+  ]
+}

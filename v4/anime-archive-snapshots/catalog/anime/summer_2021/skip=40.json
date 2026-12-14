@@ -1,0 +1,20 @@
+{
+  "metas": [
+    {
+      "id": "mal:56306",
+      "type": "series",
+      "name": "Hello Carbot Season 11",
+      "poster": "https://cdn.myanimelist.net/images/anime/1347/137815l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:56478",
+      "type": "series",
+      "name": "Cricket Pang",
+      "poster": "https://cdn.myanimelist.net/images/anime/1087/138128l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    }
+  ]
+}

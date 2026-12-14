@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "mal:56297",
+      "type": "series",
+      "name": "Hello Carbot Season 6",
+      "poster": "https://cdn.myanimelist.net/images/anime/1248/137806l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:56991",
+      "type": "series",
+      "name": "DinoCore Evolution",
+      "poster": "https://cdn.myanimelist.net/images/anime/1214/139302l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:44423",
+      "type": "series",
+      "name": "Shaonian Shiye: Shenmi Dadao",
+      "poster": "https://cdn.myanimelist.net/images/anime/1749/123109l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:44424",
+      "type": "series",
+      "name": "Shaonian Shiye: Duanan Chuanqi",
+      "poster": "https://cdn.myanimelist.net/images/anime/1488/123110l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:59584",
+      "type": "series",
+      "name": "Jurassic Cops",
+      "poster": "https://cdn.myanimelist.net/images/anime/1213/144838l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "mal:59590",
+      "type": "series",
+      "name": "Toy Cop Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1516/144845l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    }
+  ]
+}

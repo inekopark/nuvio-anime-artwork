@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "id": "mal:47996",
+      "type": "series",
+      "name": "Bai Niao Chao Feng",
+      "poster": "https://cdn.myanimelist.net/images/anime/1633/115359l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "mal:44426",
+      "type": "series",
+      "name": "Shaonian Shiye: Jishan Yang Ming",
+      "poster": "https://cdn.myanimelist.net/images/anime/1747/123112l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "mal:44425",
+      "type": "series",
+      "name": "Shaonian Shiye: Zhihui Si Lu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1326/123111l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "mal:47380",
+      "type": "series",
+      "name": "Eomma Katuri (TV) 3rd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/1355/151230l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    }
+  ]
+}

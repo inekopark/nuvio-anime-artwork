@@ -1,0 +1,84 @@
+{
+  "metas": [
+    {
+      "id": "mal:30173",
+      "type": "series",
+      "name": "Fruity Samurai",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/72213l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:27757",
+      "type": "series",
+      "name": "Anisava",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/67189l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:19305",
+      "type": "series",
+      "name": "Nyuru Nyuru!! Kakusen-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/51787l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:32819",
+      "type": "series",
+      "name": "Boonie Bears: Forest Frenzy",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/78683l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:18983",
+      "type": "series",
+      "name": "Yuuto-kun ga Iku",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/51247l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:46737",
+      "type": "series",
+      "name": "Xing Zi Xiao Chu Shen",
+      "poster": "https://cdn.myanimelist.net/images/anime/1037/128111l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:44419",
+      "type": "series",
+      "name": "Shaonian Shiye: Yongzhe Chuang Jiangnan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1261/123105l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:45417",
+      "type": "series",
+      "name": "Konglong Laile",
+      "poster": "https://cdn.myanimelist.net/images/anime/1821/126126l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:45509",
+      "type": "series",
+      "name": "Ruyi Ku Bao: Ben Ben Zhu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1724/131182l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:45505",
+      "type": "series",
+      "name": "Ruyi Ku Bao: Guai Li Shu",
+      "poster": "https://cdn.myanimelist.net/images/anime/1337/131176l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    }
+  ]
+}

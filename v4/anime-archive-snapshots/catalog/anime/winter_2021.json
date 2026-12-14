@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:40028",
+      "type": "series",
+      "name": "Attack on Titan: Final Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/1000/110531l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:42897",
+      "type": "series",
+      "name": "Horimiya",
+      "poster": "https://assets.fanart.tv/fanart/horimiya-6150ff743d310.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:39535",
+      "type": "series",
+      "name": "Mushoku Tensei: Jobless Reincarnation",
+      "poster": "https://cdn.myanimelist.net/images/anime/1530/117776l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:40852",
+      "type": "series",
+      "name": "Dr. Stone: Stone Wars",
+      "poster": "https://assets.fanart.tv/fanart/dr-stone-602ef57a049bd.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:39551",
+      "type": "series",
+      "name": "That Time I Got Reincarnated as a Slime Season 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1271/109841l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:42203",
+      "type": "series",
+      "name": "Re:ZERO -Starting Life in Another World- Season 2 Part 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1724/117421l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:39617",
+      "type": "series",
+      "name": "The Promised Neverland Season 2",
+      "poster": "https://assets.fanart.tv/fanart/the-promised-neverland--62f8f03ac95f3.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:43299",
+      "type": "series",
+      "name": "Wonder Egg Priority",
+      "poster": "https://cdn.myanimelist.net/images/anime/1079/110751l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:39783",
+      "type": "series",
+      "name": "The Quintessential Quintuplets 2",
+      "poster": "https://assets.fanart.tv/fanart/the-quintessential-quintuplets-614083b5cbc5e.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:42923",
+      "type": "series",
+      "name": "SK8 the Infinity",
+      "poster": "https://assets.fanart.tv/fanart/sk8-the-infinity-60ba0b1ca09d4.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:37984",
+      "type": "series",
+      "name": "So I'm a Spider, So What?",
+      "poster": "https://assets.fanart.tv/fanart/so-im-a-spider-so-what-60f54b5c42de6.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:40935",
+      "type": "series",
+      "name": "Beastars 2nd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/1097/109646l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:41491",
+      "type": "series",
+      "name": "The Seven Deadly Sins: Dragon's Judgement",
+      "poster": "https://assets.fanart.tv/fanart/the-seven-deadly-sins-5f557c323ceff.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:40530",
+      "type": "series",
+      "name": "Bottom-Tier Character Tomozaki",
+      "poster": "https://assets.fanart.tv/fanart/bottom-tier-character-tomozaki-679494072c9b0.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:41899",
+      "type": "series",
+      "name": "The Hidden Dungeon Only I Can Enter",
+      "poster": "https://assets.fanart.tv/fanart/the-hidden-dungeon-only-i-can-enter-60e69e4dca265.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:40908",
+      "type": "series",
+      "name": "Kemono Jihen",
+      "poster": "https://assets.fanart.tv/fanart/kemono-jihen-627f9832e8c55.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:40594",
+      "type": "series",
+      "name": "Suppose a Kid from the Last Dungeon Boonies Moved to a Starter Town?",
+      "poster": "https://assets.fanart.tv/fanart/suppose-a-kid-from-the-last-dungeon-boonies-moved-to-a-start-60e835547df8d.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:39586",
+      "type": "series",
+      "name": "Cells at Work!!",
+      "poster": "https://assets.fanart.tv/fanart/cells-at-work-61e6ca349b113.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:41109",
+      "type": "series",
+      "name": "Log Horizon: Destruction of the Round Table",
+      "poster": "https://assets.fanart.tv/fanart/log-horizon-6123759889451.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "mal:38474",
+      "type": "series",
+      "name": "Laid-Back Camp Season 2",
+      "poster": "https://assets.fanart.tv/fanart/laid-back-camp-6528d06fa4d9e.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    }
+  ]
+}

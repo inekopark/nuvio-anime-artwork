@@ -1,0 +1,44 @@
+{
+  "metas": [
+    {
+      "id": "mal:2552",
+      "type": "series",
+      "name": "Tetsuko no Tabi",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/3270l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:5276",
+      "type": "series",
+      "name": "Happy Happy Clover",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/17267l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:41117",
+      "type": "series",
+      "name": "Gozonji! Kakuza Tousan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1437/105576l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:38568",
+      "type": "series",
+      "name": "Susume! Dokan-kun",
+      "poster": "https://cdn.myanimelist.net/images/anime/1576/95811l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "mal:40406",
+      "type": "series",
+      "name": "Nanami-chan 4th Series",
+      "poster": "https://cdn.myanimelist.net/images/anime/1462/103064l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "metas": [
+    {
+      "id": "mal:48170",
+      "type": "series",
+      "name": "Duda & Dada 2nd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/1531/130314l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "mal:47106",
+      "type": "series",
+      "name": "Xingxing Meng",
+      "poster": "https://cdn.myanimelist.net/images/anime/1331/130505l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "mal:62774",
+      "type": "series",
+      "name": "Byeonsinjadongcha Tobot 18th Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/1025/152631l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "mal:64743",
+      "type": "series",
+      "name": "The Boy General",
+      "poster": "https://cdn.myanimelist.net/images/anime/1952/159332l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    }
+  ]
+}

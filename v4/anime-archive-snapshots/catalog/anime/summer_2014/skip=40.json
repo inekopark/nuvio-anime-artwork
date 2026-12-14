@@ -1,0 +1,76 @@
+{
+  "metas": [
+    {
+      "id": "mal:23375",
+      "type": "series",
+      "name": "Minarai Diva",
+      "poster": "https://cdn.myanimelist.net/images/anime/7/64441l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "mal:31674",
+      "type": "series",
+      "name": "Larva 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/1736/133011l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "mal:24417",
+      "type": "series",
+      "name": "Maido! Urayasu Tekkin Kazoku",
+      "poster": "https://cdn.myanimelist.net/images/anime/3/65115l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "mal:52390",
+      "type": "series",
+      "name": "Kotowaza Gundam-san",
+      "poster": "https://cdn.myanimelist.net/images/anime/1290/125343l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "mal:24969",
+      "type": "series",
+      "name": "Sumiko (TV)",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/63991l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "mal:35710",
+      "type": "series",
+      "name": "Baby Gamba",
+      "poster": "https://cdn.myanimelist.net/images/anime/4/86141l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "mal:46853",
+      "type": "series",
+      "name": "Choegang Top Plate Part 2",
+      "poster": "https://cdn.myanimelist.net/images/anime/1103/122340l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "mal:56277",
+      "type": "series",
+      "name": "Hello Carbot",
+      "poster": "https://cdn.myanimelist.net/images/anime/1729/137768l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "mal:48210",
+      "type": "series",
+      "name": "Biklonz",
+      "poster": "https://cdn.myanimelist.net/images/anime/1831/130307l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    }
+  ]
+}

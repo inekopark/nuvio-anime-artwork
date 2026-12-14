@@ -1,0 +1,164 @@
+{
+  "metas": [
+    {
+      "id": "mal:19703",
+      "type": "series",
+      "name": "Kyousougiga",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/85431l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:19291",
+      "type": "series",
+      "name": "Pokémon the Series: XY",
+      "poster": "https://cdn.myanimelist.net/images/anime/1759/140263l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:18195",
+      "type": "series",
+      "name": "Little Busters! ~Refrain~",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/55049l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:18001",
+      "type": "series",
+      "name": "Freezing Vibration",
+      "poster": "https://assets.fanart.tv/fanart/freezing-2011-601fe46b7c3f1.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:18893",
+      "type": "series",
+      "name": "Arpeggio of Blue Steel -Ars Nova-",
+      "poster": "https://assets.fanart.tv/fanart/arpeggio-of-blue-steel-ars-nova-56bfd72767c91.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:19151",
+      "type": "series",
+      "name": "Walkure Romanze",
+      "poster": "https://assets.fanart.tv/fanart/walkure-romanze-60c4aa31aaa0f.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:19365",
+      "type": "series",
+      "name": "Samurai Flamenco",
+      "poster": "https://assets.fanart.tv/fanart/samurai-flamenco-53b1c05ccd1e3.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:18497",
+      "type": "series",
+      "name": "Yozakura Quartet: Hana no Uta",
+      "poster": "https://assets.fanart.tv/fanart/yozakura-quartet-2013-64e025377b2c3.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:9479",
+      "type": "series",
+      "name": "Coppelion",
+      "poster": "https://assets.fanart.tv/fanart/coppelion-639ec72137824.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:18295",
+      "type": "series",
+      "name": "Valvrave the Liberator 2nd Season",
+      "poster": "https://cdn.myanimelist.net/images/anime/5/56573l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:18767",
+      "type": "series",
+      "name": "BlazBlue: Alter Memory",
+      "poster": "https://assets.fanart.tv/fanart/blazblue-alter-memory-626bfdb3e799a.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:19319",
+      "type": "series",
+      "name": "Gundam Build Fighters",
+      "poster": "https://assets.fanart.tv/fanart/gundam-build-fighters-6374a1cdc25c9.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:11763",
+      "type": "series",
+      "name": "Wanna Be the Strongest in the World",
+      "poster": "https://assets.fanart.tv/fanart/wanna-be-the-strongest-in-the-world-60c711f4eb2d5.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:18411",
+      "type": "series",
+      "name": "Gingitsune: Messenger Fox of the Gods",
+      "poster": "https://assets.fanart.tv/fanart/gingitsune-messenger-fox-of-the-gods-62bc2813d1158.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:19367",
+      "type": "series",
+      "name": "Galilei Donna: Storia di tre sorelle a caccia di un mistero",
+      "poster": "https://assets.fanart.tv/fanart/galilei-donna-666179a9d83b0.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:20033",
+      "type": "series",
+      "name": "Miss Monochrome The Animation",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/56165l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:15651",
+      "type": "series",
+      "name": "Phi Brain: Puzzle of God 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/12/54099l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:19841",
+      "type": "series",
+      "name": "Super Seisyun Brothers",
+      "poster": "https://cdn.myanimelist.net/images/anime/2/53807l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:19257",
+      "type": "series",
+      "name": "Megane-bu!",
+      "poster": "https://cdn.myanimelist.net/images/anime/8/56139l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "mal:20473",
+      "type": "series",
+      "name": "Teekyu 3",
+      "poster": "https://cdn.myanimelist.net/images/anime/11/73503l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    }
+  ]
+}

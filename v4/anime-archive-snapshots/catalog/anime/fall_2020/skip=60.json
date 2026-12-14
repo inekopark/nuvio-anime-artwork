@@ -1,0 +1,20 @@
+{
+  "metas": [
+    {
+      "id": "mal:56919",
+      "type": "series",
+      "name": "Bugsbot G",
+      "poster": "https://cdn.myanimelist.net/images/anime/1238/139114l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "mal:58949",
+      "type": "series",
+      "name": "Tish Tash",
+      "poster": "https://cdn.myanimelist.net/images/anime/1551/143346l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2020"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "mal:48221",
+      "type": "series",
+      "name": "Bubble Bubble Cook",
+      "poster": "https://cdn.myanimelist.net/images/anime/1241/115325l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "mal:45848",
+      "type": "series",
+      "name": "DiDi Bang Bang Zongdongyuan",
+      "poster": "https://cdn.myanimelist.net/images/anime/1890/128644l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "mal:46258",
+      "type": "series",
+      "name": "Daqi and Children Story Town",
+      "poster": "https://cdn.myanimelist.net/images/anime/1693/129827l.jpg",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    }
+  ]
+}
