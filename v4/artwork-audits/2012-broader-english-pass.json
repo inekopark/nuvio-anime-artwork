@@ -1,0 +1,2637 @@
+{
+  "years": [
+    2012
+  ],
+  "entries": 188,
+  "replacements": 42,
+  "cachedExisting": 63,
+  "withFanartLogo": 26,
+  "withTextTitle": 16,
+  "remainingMAL": 83,
+  "qualityPolicy": "Native cover width capped at 1000px; lossless composition output. Existing curated posters retain original decoded pixels.",
+  "summaries": [
+    {
+      "year": 2012,
+      "entries": 188,
+      "replacements": 42,
+      "cachedExisting": 63,
+      "remainingMAL": 83
+    }
+  ],
+  "changes": [
+    {
+      "id": "mal:11597",
+      "name": "Nisemonogatari",
+      "year": 2012,
+      "season": "winter",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6546/original.jpeg",
+      "logo": "https://assets.fanart.tv/fanart/monogatari-series-5c77ab718083a.png",
+      "title": "Nisemonogatari",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1044/103654l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/11597-e269bd7e7c.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/11597-e269bd7e7c.webp",
+      "dimensions": [
+        454,
+        681
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 345300,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11665",
+      "name": "Natsume's Book of Friends Season 4",
+      "year": 2012,
+      "season": "winter",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6557/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/natsume-yuujinchou-5c08e53406554.png",
+      "title": "Natsume's Book of Friends Season 4",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/37449l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/11665-0c9e43023f.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/11665-0c9e43023f.webp",
+      "dimensions": [
+        710,
+        1065
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 725390,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:10447",
+      "name": "Aquarion Evol",
+      "year": 2012,
+      "season": "winter",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6185/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/sousei-no-aquarion-55dd25d00a325.png",
+      "title": "Aquarion Evol",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/72743l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/10447-ce8f712d35.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/10447-ce8f712d35.webp",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 1346440,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11371",
+      "name": "The Prince of Tennis II",
+      "year": 2012,
+      "season": "winter",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11371-2lnI6nn8HiML.jpg",
+      "logo": "https://assets.fanart.tv/fanart/the-new-prince-of-tennis-5cd1d7e2b6496.png",
+      "title": "The Prince of Tennis II",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/33591l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/11371-0ca3453315.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/11371-0ca3453315.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 391658,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12191",
+      "name": "Glitter Force",
+      "year": 2012,
+      "season": "winter",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12191-nWmjNC2appDV.jpg",
+      "logo": "https://assets.fanart.tv/fanart/smile-precure-5c726528050a1.png",
+      "title": "Glitter Force",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/76179l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12191-72285fd16c.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12191-72285fd16c.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 530266,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11341",
+      "name": "Detective Opera Milky Holmes 2",
+      "year": 2012,
+      "season": "winter",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11341-QLilHfOnk46Q.jpg",
+      "logo": "https://assets.fanart.tv/fanart/detective-opera-milky-holmes-5c8cc1d370f88.png",
+      "title": "Detective Opera Milky Holmes 2",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/35372l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/11341-20448d873f.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/11341-20448d873f.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 394630,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11741",
+      "name": "Fate/Zero Season 2",
+      "year": 2012,
+      "season": "spring",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/7658/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/fate-stay-night-51cf1d7a8d333.png",
+      "title": "Fate/Zero Season 2",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1522/117645l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/11741-7d08fca227.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/11741-7d08fca227.webp",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 1292322,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12413",
+      "name": "Jormungand",
+      "year": 2012,
+      "season": "spring",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6726/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/jormungand-5c00dfc1f176b.png",
+      "title": "Jormungand",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/73280l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12413-e263fb24ac.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12413-e263fb24ac.webp",
+      "dimensions": [
+        628,
+        942
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 486202,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11785",
+      "name": "Nyaruko: Crawling With Love!",
+      "year": 2012,
+      "season": "spring",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6599/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/haiyore-nyaruko-san-54190ac2d83e1.png",
+      "title": "Nyaruko: Crawling With Love!",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/49081l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/11785-e47530aa60.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/11785-e47530aa60.webp",
+      "dimensions": [
+        600,
+        900
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 537924,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12431",
+      "name": "Space Brothers",
+      "year": 2012,
+      "season": "spring",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6729/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/space-brothers-5c8ea097525a5.png",
+      "title": "Space Brothers",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1290/135694l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12431-40f92b8d1c.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12431-40f92b8d1c.webp",
+      "dimensions": [
+        490,
+        735
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 339556,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12461",
+      "name": "Hiiro no Kakera: The Tamayori Princess Saga",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12461-zFf5p77KzVQZ.jpg",
+      "logo": "https://assets.fanart.tv/fanart/hiiro-no-kakera-5c4f89cc74ee5.png",
+      "title": "Hiiro no Kakera: The Tamayori Princess Saga",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/36925l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12461-0f8896722f.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12461-0f8896722f.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 341610,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13261",
+      "name": "Inazuma Eleven Go: Chrono Stones",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx13261-ONMwQFlAEKqO.jpg",
+      "logo": "https://assets.fanart.tv/fanart/inazuma-eleven-519bd616d91bd.png",
+      "title": "Inazuma Eleven Go: Chrono Stones",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1619/94705l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/13261-93c8708030.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/13261-93c8708030.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 533378,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12149",
+      "name": "AKB0048",
+      "year": 2012,
+      "season": "spring",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6678/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/akb0048-5bf9166c5531f.png",
+      "title": "AKB0048",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/74157l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12149-e711116147.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12149-e711116147.webp",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 1578270,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12929",
+      "name": "Saint Seiya Omega",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12929-CMxtDxuPwJmp.jpg",
+      "title": "Saint Seiya Omega",
+      "titleSource": "AniList English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/76052l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12929-ab48c8409e.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12929-ab48c8409e.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 412174,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12753",
+      "name": "Phi-Brain ~ Puzzle of God: The Orpheus Order",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12753-ykS2mm08alDd.jpg",
+      "logo": "https://assets.fanart.tv/fanart/phi-brain-kami-no-puzzle-5c590b842c6eb.png",
+      "title": "Phi-Brain ~ Puzzle of God: The Orpheus Order",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/39033l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12753-ec166d858d.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12753-ec166d858d.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 371946,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12119",
+      "name": "A Summer-Colored Miracle",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12119-DDxsnzXsveIW.jpg",
+      "title": "A Summer-Colored Miracle",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1904/141848l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12119-ef26f57802.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12119-ef26f57802.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 312370,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:10884",
+      "name": "Saki Episode of Side A",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10884-vx44EUBnCBUU.png",
+      "title": "Saki Episode of Side A",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/75513l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/10884-5a6bae9be4.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/10884-5a6bae9be4.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 323490,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13145",
+      "name": "Cardfight!! Vanguard Asia Circuit",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx13145-iJxgTIJqNk4X.png",
+      "title": "Cardfight!! Vanguard Asia Circuit",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1508/125013l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/13145-f5691045c5.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/13145-f5691045c5.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 362446,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12611",
+      "name": "Sengoku Collection",
+      "year": 2012,
+      "season": "spring",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6774/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/sengoku-collection-5e8ca11b6eeba.png",
+      "title": "Sengoku Collection",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/35329l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12611-2fcaa5bbb6.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12611-2fcaa5bbb6.webp",
+      "dimensions": [
+        596,
+        894
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 606002,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13231",
+      "name": "Beyblade: Shogun Steel",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx13231-l2tS23CDbinP.jpg",
+      "title": "Beyblade: Shogun Steel",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/37159l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/13231-2a81d8bb7f.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/13231-2a81d8bb7f.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 433898,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12863",
+      "name": "Pretty Rhythm: Dear My Future",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12863-YerEY4cnzlfl.png",
+      "title": "Pretty Rhythm: Dear My Future",
+      "titleSource": "AniList romanized",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/36633l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12863-faddc27f14.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12863-faddc27f14.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 444340,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:21997",
+      "name": "Duel Masters Victory V",
+      "year": 2012,
+      "season": "spring",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21021-yVDyWvwYp0OG.jpg",
+      "logo": "https://assets.fanart.tv/fanart/duel-masters-2004-652bbde0d576c.png",
+      "title": "Duel Masters Victory V",
+      "titleSource": "AniList romanized",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1549/105193l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/21997-ec2931e729.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/21997-ec2931e729.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 351198,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11757",
+      "name": "Sword Art Online",
+      "year": 2012,
+      "season": "summer",
+      "source": "Kitsu + text title",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6589/original.png",
+      "title": "Sword Art Online",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/39717l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/11757-4593fe2beb.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/11757-4593fe2beb.webp",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 1234934,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12031",
+      "name": "Kingdom",
+      "year": 2012,
+      "season": "summer",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12031-1nVQa5nXPt48.png",
+      "logo": "https://assets.fanart.tv/fanart/kingdom-2012-67f175b22309d.png",
+      "title": "Kingdom",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/13/39511l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12031-db25fba090.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12031-db25fba090.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 351436,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12403",
+      "name": "YuruYuri: Happy Go Lily ♪♪",
+      "year": 2012,
+      "season": "summer",
+      "source": "Kitsu + text title",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6724/original.jpg",
+      "title": "YuruYuri: Happy Go Lily ♪♪",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/75174l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12403-6c89eab7ae.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12403-6c89eab7ae.webp",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 978656,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11021",
+      "name": "Muv-Luv Alternative: Total Eclipse",
+      "year": 2012,
+      "season": "summer",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11021-GzdZljNpct4b.png",
+      "logo": "https://assets.fanart.tv/fanart/muv-luv-alternative-total-eclipse-64aa9279e9914.png",
+      "title": "Muv-Luv Alternative: Total Eclipse",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/44462l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/11021-4e17d8a685.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/11021-4e17d8a685.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 321074,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12487",
+      "name": "Horizon in the Middle of Nowhere II",
+      "year": 2012,
+      "season": "summer",
+      "source": "Kitsu + text title",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/6746/original.jpg",
+      "title": "Horizon in the Middle of Nowhere II",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/38227l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12487-7417f6a0e9.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/12487-7417f6a0e9.webp",
+      "dimensions": [
+        509,
+        764
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 415084,
+      "pixelIdenticalToRender": true,
+      "crop": [
+        0,
+        0.9329347826086957
+      ]
+    },
+    {
+      "id": "mal:13115",
+      "name": "Hakuoki: Demon of the Fleeting Blossom - Dawn of the Shinsengumi",
+      "year": 2012,
+      "season": "summer",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx13115-EgBCyO9pmicg.jpg",
+      "title": "Hakuoki: Demon of the Fleeting Blossom - Dawn of the Shinsengumi",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/71798l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/13115-aab3e4826d.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/13115-aab3e4826d.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 400788,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14333",
+      "name": "Tanken Driland",
+      "year": 2012,
+      "season": "summer",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx14333-wI6ZLhDg0DGm.png",
+      "logo": "https://assets.fanart.tv/fanart/driland-68b76f750c78f.png",
+      "title": "Tanken Driland",
+      "titleSource": "AniList romanized",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1330/100164l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/14333-8fb322798c.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/14333-8fb322798c.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 381462,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14513",
+      "name": "Magi: The Labyrinth of Magic",
+      "year": 2012,
+      "season": "fall",
+      "source": "Kitsu + text title",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/7129/original.jpg",
+      "title": "Magi: The Labyrinth of Magic",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/42773l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/14513-a4f1840fcb.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/14513-a4f1840fcb.webp",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 1364214,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14713",
+      "name": "Kamisama Kiss",
+      "year": 2012,
+      "season": "fall",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/7157/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/kamisama-hajimemashita-5c8205b6c86be.png",
+      "title": "Kamisama Kiss",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/85429l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/14713-64cf92b5a8.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/14713-64cf92b5a8.webp",
+      "dimensions": [
+        703,
+        1055
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 517468,
+      "pixelIdenticalToRender": true,
+      "crop": [
+        0,
+        0.8391847826086957
+      ]
+    },
+    {
+      "id": "mal:13663",
+      "name": "To LOVE Ru Darkness",
+      "year": 2012,
+      "season": "fall",
+      "source": "Kitsu + text title",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/7007/original.jpg",
+      "title": "To LOVE Ru Darkness",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/42217l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/13663-3e20600c6f.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/13663-3e20600c6f.webp",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 1164128,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13655",
+      "name": "Little Busters!",
+      "year": 2012,
+      "season": "fall",
+      "source": "Kitsu + text title",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/7005/original.png",
+      "title": "Little Busters!",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/43757l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/13655-7fe243681a.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/13655-7fe243681a.webp",
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 997386,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13331",
+      "name": "Jormungand Season 2: Perfect Order",
+      "year": 2012,
+      "season": "fall",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx13331-YNyNmU1CfNK7.png",
+      "logo": "https://assets.fanart.tv/fanart/jormungand-5c00dfc1f176b.png",
+      "title": "Jormungand Season 2: Perfect Order",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/73278l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/13331-35063f1a36.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/13331-35063f1a36.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 449450,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14765",
+      "name": "Ixion Saga DT",
+      "year": 2012,
+      "season": "fall",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx14765-znJDLKWjr0j9.jpg",
+      "logo": "https://assets.fanart.tv/fanart/ixion-saga-dimension-transfer-5d9049a14736a.png",
+      "title": "Ixion Saga DT",
+      "titleSource": "AniList English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/42863l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/14765-39f45957ef.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/14765-39f45957ef.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 409406,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:15125",
+      "name": "Teekyu",
+      "year": 2012,
+      "season": "fall",
+      "source": "Kitsu + Fanart.tv",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/7217/original.jpg",
+      "logo": "https://assets.fanart.tv/fanart/teekyuu-5cf48be165456.png",
+      "title": "Teekyu",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1703/98658l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/15125-84ab1e6819.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/15125-84ab1e6819.webp",
+      "dimensions": [
+        400,
+        600
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 284690,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14645",
+      "name": "Hiiro no Kakera: The Tamayori Princess Saga Season 2",
+      "year": 2012,
+      "season": "fall",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx14645-bBnbSsHiuoX3.jpg",
+      "logo": "https://assets.fanart.tv/fanart/hiiro-no-kakera-5c4f89cc74ee5.png",
+      "title": "Hiiro no Kakera: The Tamayori Princess Saga Season 2",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1701/129739l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/14645-722a245c77.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/14645-722a245c77.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 369466,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:15061",
+      "name": "Aikatsu!",
+      "year": 2012,
+      "season": "fall",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx15061-wqeJ1gtThHBK.png",
+      "logo": "https://assets.fanart.tv/fanart/aikatsu-5bf914bfb661c.png",
+      "title": "Aikatsu!",
+      "titleSource": "AniList romanized",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/74783l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/15061-258b3fe9ac.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/15061-258b3fe9ac.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 516060,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:15489",
+      "name": "Yu-Gi-Oh! Zexal II",
+      "year": 2012,
+      "season": "fall",
+      "source": "AniList + Fanart.tv",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx15489-bkJWvWqZSKXz.jpg",
+      "logo": "https://assets.fanart.tv/fanart/yu-gi-oh-zexal-5c33eb46594f6.png",
+      "title": "Yu-Gi-Oh! Zexal II",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/43491l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/15489-4346932cd5.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/15489-4346932cd5.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 486474,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:15547",
+      "name": "B-Daman Fireblast",
+      "year": 2012,
+      "season": "fall",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx15547-xmpvil0LHdUe.jpg",
+      "title": "B-Daman Fireblast",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/42247l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/15547-cc6c64c136.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/15547-cc6c64c136.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 393254,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14913",
+      "name": "Battle Spirits: Sword Eyes",
+      "year": 2012,
+      "season": "fall",
+      "source": "AniList + text title",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx14913-0loTaP0agXoa.jpg",
+      "title": "Battle Spirits: Sword Eyes",
+      "titleSource": "AniList romanized",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/49195l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/14913-6ca463a954.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/14913-6ca463a954.webp",
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 415794,
+      "pixelIdenticalToRender": true,
+      "crop": null
+    },
+    {
+      "id": "mal:15905",
+      "name": "Qin's Moon: The Great Wall",
+      "year": 2012,
+      "season": "fall",
+      "source": "Kitsu + text title",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/7337/original.jpg",
+      "title": "Qin's Moon: The Great Wall",
+      "titleSource": "MAL English",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1457/155943l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/15905-3c2adc75dd.webp",
+      "file": "v4/anime-archive-snapshots/posters/2012-english-composites/15905-3c2adc75dd.webp",
+      "dimensions": [
+        490,
+        735
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 330382,
+      "pixelIdenticalToRender": true,
+      "crop": [
+        0.11326086956521739,
+        0.915
+      ]
+    },
+    {
+      "id": "mal:11111",
+      "name": "Another",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/another-5f458d50bcc36.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/another-5f458d50bcc36.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11111-4054a103e5.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11111-4054a103e5.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 425790,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11617",
+      "name": "High School DxD",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/high-school-dxd-60e37f143a8b8.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/high-school-dxd-60e37f143a8b8.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11617-d66c699b2f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11617-d66c699b2f.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1001778,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11843",
+      "name": "Daily Lives of High School Boys",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/danshi-koukousei-no-nichijou-5fe4c2a742f58.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/danshi-koukousei-no-nichijou-5fe4c2a742f58.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11843-2bb74d501d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11843-2bb74d501d.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 543002,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11013",
+      "name": "Inu X Boku Secret Service",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/inu-x-boku-ss-528e7356b6599.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/inu-x-boku-ss-528e7356b6599.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11013-336f53bd04.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11013-336f53bd04.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 566097,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11319",
+      "name": "The Familiar of Zero F",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/zero-no-tsukaima-56d06d29d3983.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/zero-no-tsukaima-56d06d29d3983.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11319-24da2addc5.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11319-24da2addc5.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 627807,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11433",
+      "name": "Waiting in the Summer",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/waiting-in-the-summer-626e80a5625d8.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/waiting-in-the-summer-626e80a5625d8.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11433-85fee4a35e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11433-85fee4a35e.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 821803,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11285",
+      "name": "Black Rock Shooter",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/black-rock-shooter-5f7a06b3d22ff.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/black-rock-shooter-5f7a06b3d22ff.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11285-e7bdc6e611.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11285-e7bdc6e611.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 905969,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11179",
+      "name": "Listen to Me, Girls. I Am Your Father!",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/papa-no-iukoto-o-kikinasai-62a7074712e51.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/papa-no-iukoto-o-kikinasai-62a7074712e51.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11179-de385fd6b2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11179-de385fd6b2.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 814716,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11235",
+      "name": "Amagami SS+ plus",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/amagami-ss-5f42e6bd69638.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/amagami-ss-5f42e6bd69638.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11235-2dc7060c4b.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11235-2dc7060c4b.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 682986,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11241",
+      "name": "Brave 10",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/brave-10-58567a8004b81.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/brave-10-58567a8004b81.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11241-118106d1d8.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11241-118106d1d8.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 973950,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11079",
+      "name": "Kill Me Baby",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/kill-me-baby-538646b19a504.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/kill-me-baby-538646b19a504.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11079-765fe8742a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11079-765fe8742a.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 673519,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11751",
+      "name": "Symphogear",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/superb-song-of-the-valkyries-symphogear-6391c6ab805e1.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/superb-song-of-the-valkyries-symphogear-6391c6ab805e1.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11751-41bb6c103b.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11751-41bb6c103b.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 613113,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11697",
+      "name": "The Knight in the Area",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/area-no-kishi-6475cedc37a4e.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/area-no-kishi-6475cedc37a4e.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11697-06b4579681.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11697-06b4579681.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 508915,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11227",
+      "name": "Lagrange: The Flower of Rin-ne",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/rinne-no-lagrange-62ada07e05861.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/rinne-no-lagrange-62ada07e05861.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11227-37ef98e5c1.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11227-37ef98e5c1.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 724749,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:8917",
+      "name": "Bodacious Space Pirates",
+      "year": 2012,
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/bodacious-space-pirates-666ac169b0ecd.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/bodacious-space-pirates-666ac169b0ecd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/8917-7488c41017.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/8917-7488c41017.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1125228,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12189",
+      "name": "Hyouka",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/hyouka-60b61de122450.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/hyouka-60b61de122450.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12189-dfde4a0d95.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12189-dfde4a0d95.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 783816,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11759",
+      "name": "Accel World",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/accel-world-63f73e54cb824.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/accel-world-63f73e54cb824.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11759-1e57b32825.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11759-1e57b32825.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 542974,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11499",
+      "name": "Sankarea: Undying Love",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/sankarea-6124bef830e53.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/sankarea-6124bef830e53.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11499-508acb6401.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11499-508acb6401.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 922166,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12445",
+      "name": "Dusk Maiden of Amnesia",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/dusk-maiden-of-amnesia-5ff7b01e2be94.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/dusk-maiden-of-amnesia-5ff7b01e2be94.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12445-7bdf0ac323.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12445-7bdf0ac323.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 459191,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12531",
+      "name": "Kids on the Slope",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/kids-on-the-slope-618db70d2642f.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/kids-on-the-slope-618db70d2642f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12531-ae57f98f7c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12531-ae57f98f7c.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 650975,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12467",
+      "name": "Mysterious Girlfriend X",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/mysterious-girlfriend-x-65351b9b1c50f.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/mysterious-girlfriend-x-65351b9b1c50f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12467-f101738501.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12467-f101738501.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 660900,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12291",
+      "name": "Place to Place",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/acchi-kocchi-625fe2cb1f191.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/acchi-kocchi-625fe2cb1f191.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12291-2d463a8150.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12291-2d463a8150.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 486662,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11761",
+      "name": "Medaka Box",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/medaka-box-6128b0ad899dc.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/medaka-box-6128b0ad899dc.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11761-d771096902.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11761-d771096902.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 802128,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12883",
+      "name": "Tsuritama",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/tsuritama-62c95a914aca3.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/tsuritama-62c95a914aca3.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12883-e564f22848.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12883-e564f22848.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 697988,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11837",
+      "name": "Zetman",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/zetman-584d8f656218c.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/zetman-584d8f656218c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11837-2f125e21e2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11837-2f125e21e2.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 783751,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12471",
+      "name": "Eureka Seven AO",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/eureka-seven-600a1c3904bcd.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/eureka-seven-600a1c3904bcd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12471-f6c36565c7.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12471-f6c36565c7.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 663715,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11739",
+      "name": "You and Me 2",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/kimi-to-boku-613ddfe179861.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/kimi-to-boku-613ddfe179861.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11739-cbee114827.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11739-cbee114827.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 809238,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13203",
+      "name": "Lupin the Third: The Woman Called Fujiko Mine",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/lupin-iii---the-woman-called-fujiko-mine-5cdfc63ab8038.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/lupin-iii---the-woman-called-fujiko-mine-5cdfc63ab8038.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13203-0917043c92.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13203-0917043c92.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1091564,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11859",
+      "name": "Queen's Blade: Rebellion",
+      "year": 2012,
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/queens-blade-55dee1cc11e5a.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/queens-blade-55dee1cc11e5a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11859-4ad5eff5f8.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11859-4ad5eff5f8.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 788405,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11887",
+      "name": "Kokoro Connect",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/kokoro-connect-61388f90a48ad.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/kokoro-connect-61388f90a48ad.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11887-56c7e31aa3.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11887-56c7e31aa3.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 825983,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13161",
+      "name": "Aesthetica of a Rogue Hero",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/aesthetica-of-a-rogue-hero-62c5c196ec447.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/aesthetica-of-a-rogue-hero-62c5c196ec447.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13161-b8a238174b.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13161-b8a238174b.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 648475,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12549",
+      "name": "So, I Can't Play H!",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/so-i-cant-play-h-6399c0ca8ead7.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/so-i-cant-play-h-6399c0ca8ead7.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12549-a6515830a9.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12549-a6515830a9.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 532853,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12293",
+      "name": "Campione!",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/campione-61a33a9107889.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/campione-61a33a9107889.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12293-a8845c0aaa.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12293-a8845c0aaa.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 576985,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11933",
+      "name": "The Ambition of Oda Nobuna",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/oda-nobunas-ambition-603813ebec094.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/oda-nobunas-ambition-603813ebec094.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11933-dca1c75969.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11933-dca1c75969.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 854877,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12175",
+      "name": "Love, Election and Chocolate",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/love-election--chocolate-6141d9afdc08b.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/love-election--chocolate-6141d9afdc08b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12175-ea233998aa.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12175-ea233998aa.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 777623,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13535",
+      "name": "Good Luck Girl!",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/binbougami-ga-62691223cb96a.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/binbougami-ga-62691223cb96a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13535-9751e0df38.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13535-9751e0df38.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 790344,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13367",
+      "name": "NAKAIMO - My Little Sister Is Among Them!",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/nakaimo---my-little-sister-is-among-them-628cc34958d78.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/nakaimo---my-little-sister-is-among-them-628cc34958d78.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13367-1b62873b51.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13367-1b62873b51.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 526259,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12967",
+      "name": "La storia della Arcana Famiglia",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/arcana-famiglia-612e00a0de739.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/arcana-famiglia-612e00a0de739.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12967-5050797d11.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12967-5050797d11.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 728066,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:10357",
+      "name": "Humanity Has Declined",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/humanity-has-declined-6301c06dd052d.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/humanity-has-declined-6301c06dd052d.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/10357-da99c60cd2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/10357-da99c60cd2.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 600888,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12679",
+      "name": "Joshiraku",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/joshiraku-63971c3073b0b.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/joshiraku-63971c3073b0b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12679-d1c030842d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12679-d1c030842d.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 556037,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13333",
+      "name": "Tari Tari",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/tari-tari-61e7d28ad0530.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/tari-tari-61e7d28ad0530.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13333-82a4d0effe.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13333-82a4d0effe.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 494361,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11783",
+      "name": "Dog Days'",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/dog-days-63d50fd6d34e0.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/dog-days-63d50fd6d34e0.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11783-840ae371fc.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11783-840ae371fc.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 789520,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13585",
+      "name": "Natsuyuki Rendezvous",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/natsuyuki-rendezvous-63c0fc5a958fa.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/natsuyuki-rendezvous-63c0fc5a958fa.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13585-e130a5967a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13585-e130a5967a.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 786731,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12281",
+      "name": "Lagrange: The Flower of Rin-ne Season 2",
+      "year": 2012,
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/rinne-no-lagrange-62ada08a51908.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/rinne-no-lagrange-62ada08a51908.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12281-295c58387b.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12281-295c58387b.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 861951,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14719",
+      "name": "JoJo's Bizarre Adventure (2012)",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/jojos-bizarre-adventure-2012-5c9627313933e.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/jojos-bizarre-adventure-2012-5c9627313933e.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14719-51069b104f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14719-51069b104f.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1000038,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13601",
+      "name": "Psycho-Pass",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/psycho-pass-58607b88b15e0.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/psycho-pass-58607b88b15e0.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13601-3b2429c39a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13601-3b2429c39a.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 674244,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14741",
+      "name": "Love, Chunibyo & Other Delusions!",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/chuunibyou-demo-koi-ga-shitai-60c31591e0e07.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/chuunibyou-demo-koi-ga-shitai-60c31591e0e07.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14741-3503262dea.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14741-3503262dea.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 713385,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13759",
+      "name": "The Pet Girl of Sakurasou",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-pet-girl-of-sakurasou-64d33f39ed8b9.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-pet-girl-of-sakurasou-64d33f39ed8b9.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13759-8f953b972e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13759-8f953b972e.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 714138,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14227",
+      "name": "My Little Monster",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/my-little-monster-6246d3d81b376.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/my-little-monster-6246d3d81b376.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14227-1596e5cd98.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14227-1596e5cd98.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 662652,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14345",
+      "name": "BTOOOM!",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/btooom-5f8c63acc59db.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/btooom-5f8c63acc59db.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14345-457f3c6e1e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14345-457f3c6e1e.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 821610,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13125",
+      "name": "From the New World",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/from-the-new-world-6020041e97bb4.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/from-the-new-world-6020041e97bb4.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13125-46c2e08418.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13125-46c2e08418.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 664809,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14467",
+      "name": "K",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/k-6150c344449a9.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/k-6150c344449a9.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14467-c9613522ce.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14467-c9613522ce.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 817523,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14289",
+      "name": "Say \"I Love You.\"",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/say-i-love-you-60f0c665383a9.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/say-i-love-you-60f0c665383a9.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14289-02dc43548d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14289-02dc43548d.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 554214,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14075",
+      "name": "Blast of Tempest",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/blast-of-tempest-5f7b8b583ea0b.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/blast-of-tempest-5f7b8b583ea0b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14075-51308d90af.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14075-51308d90af.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 535678,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11703",
+      "name": "Code:Breaker",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/codebreaker-639c3b0cb6e59.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/codebreaker-639c3b0cb6e59.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11703-71f2791eb3.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11703-71f2791eb3.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 680202,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:12365",
+      "name": "Bakuman. Season 3",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/bakuman-5f61270ea9e5a.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/bakuman-5f61270ea9e5a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/12365-8c975b85fa.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/12365-8c975b85fa.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 822724,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14131",
+      "name": "Girls und Panzer",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/girls-und-panzer-64af8759685bf.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/girls-und-panzer-64af8759685bf.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14131-bd523668e7.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14131-bd523668e7.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 573864,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14199",
+      "name": "OniAi",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/oniai-61ac893d05b29.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/oniai-61ac893d05b29.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14199-ef5f256217.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14199-ef5f256217.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 740584,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:13599",
+      "name": "Robotics;Notes",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/roboticsnotes-580341ee334c6.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/roboticsnotes-580341ee334c6.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/13599-269c41f772.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/13599-269c41f772.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 723875,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:15059",
+      "name": "Initial D Fifth Stage",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/initial-d-6391982468f2a.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/initial-d-6391982468f2a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/15059-b69eea2aad.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/15059-b69eea2aad.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 435279,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14527",
+      "name": "Medaka Box Abnormal",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/medaka-box-6128b0c621f03.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/medaka-box-6128b0c621f03.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14527-e58b8e3fa9.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14527-e58b8e3fa9.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 836432,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:14653",
+      "name": "Hayate the Combat Butler: Can't Take My Eyes Off You",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/hayate-no-gotoku-60d7b593a036c.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/hayate-no-gotoku-60d7b593a036c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/14653-087b41f038.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/14653-087b41f038.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 851425,
+      "pixelIdentical": true,
+      "crop": null
+    },
+    {
+      "id": "mal:11239",
+      "name": "Hidamari Sketch x Honeycomb",
+      "year": 2012,
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/hidamari-sketch-60e1ef70ae481.jpg",
+      "originalPoster": "https://assets.fanart.tv/fanart/hidamari-sketch-60e1ef70ae481.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-native/11239-14244f42b3.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2012-native/11239-14244f42b3.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 833695,
+      "pixelIdentical": true,
+      "crop": null
+    }
+  ],
+  "retained": [
+    {
+      "id": "mal:11491",
+      "name": "Recorder and Randsell",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:11769",
+      "name": "Gokujo.: Gokurakuin Joshikou Ryou Monogatari",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12021",
+      "name": "Poyopoyo",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12651",
+      "name": "LBX: Little Battlers eXperience Season 2",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:34129",
+      "name": "Xia Lan",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13207",
+      "name": "Himitsukessha Taka no Tsume Gaiden: Mukashi no Yoshida-kun",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:27457",
+      "name": "Pororo the Little Penguin 4",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:32221",
+      "name": "Robocar Poli 2",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:33792",
+      "name": "Feng Shu Zhan Jing 2",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:33842",
+      "name": "Pukipuki and Poi",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:48341",
+      "name": "Kioka",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46711",
+      "name": "Songshan Qi Yuan",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46401",
+      "name": "Ben Ben You Youji: Chuanyue Huaxia",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:44414",
+      "name": "Shaonian Shiye: Zhihui Kuaile Xia",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:45511",
+      "name": "Ruyi Ku Bao: Qicai She",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46526",
+      "name": "Haoqi Tan Zhang",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:11771",
+      "name": "Kuroko's Basketball",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:10790",
+      "name": "Is This a Zombie? of the Dead",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12979",
+      "name": "Naruto Spin-Off: Rock Lee & His Ninja Pals",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12815",
+      "name": "Polar Bear Cafe",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12367",
+      "name": "Shining Hearts: Shiawase no Pan",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13377",
+      "name": "Recorder and Randsell Re",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12875",
+      "name": "Galaxy Kickoff!!",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12677",
+      "name": "Ozma",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13163",
+      "name": "Folktales from Japan",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13159",
+      "name": "Here Comes the Black Witch!!",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13141",
+      "name": "Shiba Inuko-san",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12123",
+      "name": "Yurumates 3D",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13139",
+      "name": "Gakkatsu!",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:12963",
+      "name": "Jewelpet Kira☆Deco!",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13143",
+      "name": "Baku Tech! Bakugan",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:18845",
+      "name": "Ninja Hattori-kun (2012)",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13029",
+      "name": "One Stormy Night: Secret Friends",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:7867",
+      "name": "Gon",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13431",
+      "name": "Himitsukessha Taka no Tsume NEO",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:18941",
+      "name": "Shimajirou no Wow!",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13455",
+      "name": "Zumomo to Nupepe",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13465",
+      "name": "Magical Journey: Little Charo in Tohoku",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:35317",
+      "name": "Mini Rope",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13463",
+      "name": "Panda no Taputapu",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:22585",
+      "name": "Nukko.",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13165",
+      "name": "Paboo & Mojies",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13459",
+      "name": "Ribbon-chan",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:40087",
+      "name": "Penguin no Mondai POW",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46907",
+      "name": "Dongnan Te Weidui",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:44415",
+      "name": "Shaonian Shiye: Xiayi Huanle Xing",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:48187",
+      "name": "Arpo The Robot",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46402",
+      "name": "Ben Ben You Youji: Mala Xialingying",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46332",
+      "name": "Shi Er Shengxiao: Long Xing Tianxia",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:60414",
+      "name": "Arms Micron Gekijou",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:14093",
+      "name": "Pokémon: Black & White: Rival Destinies",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13349",
+      "name": "Utakoi",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13409",
+      "name": "Moyashimon Returns",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:14277",
+      "name": "Chitose Get You!!",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:14563",
+      "name": "Maji de Otaku na English! Ribbon-chan: Eigo de Tatakau Mahou Shoujo",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:14693",
+      "name": "Yurumates 3D Plus",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:36423",
+      "name": "Infinity Nado",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15069",
+      "name": "Robin with his 100 Friends Season 2",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:48342",
+      "name": "Kijeu CSI",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:48200",
+      "name": "Meoteoldosa (TV)",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:48151",
+      "name": "Nae Salang Ddung",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:45513",
+      "name": "Ruyi Ku Bao: Sha Qi Ma",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15417",
+      "name": "Gintama: Enchousen",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:14237",
+      "name": "Busou Shinki: Armored War Goddess",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15045",
+      "name": "Lychee Light Club",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15313",
+      "name": "Wooser's Hand-to-Mouth Life",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15043",
+      "name": "Haitai Nanafa",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:13185",
+      "name": "Monsuno: World Master",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:14989",
+      "name": "Chousoku Henkei Gyrozetter",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:30151",
+      "name": "Kamiusagi Rope: Warau Asa ni wa Fukuraitaru tte Maji ssuka!?",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15545",
+      "name": "Bottom Biting Bug",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15787",
+      "name": "Backstage Idol Story",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15865",
+      "name": "Tamagotchi! Yume Kira Dream",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:15897",
+      "name": "Picchipichi Shizuku-chan",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:33753",
+      "name": "Ori-Princess 2nd Season",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:35641",
+      "name": "Huan Bian Jingling: Dangao Tianxin",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:45539",
+      "name": "Shuimu Youjiao: Xuetang Xilie - Bai Jia Xing",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46721",
+      "name": "Yi Tang Xiao Gushi",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:44416",
+      "name": "Shaonian Shiye: Ren Shanxing Tianxia",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46773",
+      "name": "Can Wa Yu Tianchi Guaishou",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:46755",
+      "name": "Tegong Tu: Xin De Maoxian",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:45508",
+      "name": "Ruyi Ku Bao: Mile Hou",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    },
+    {
+      "id": "mal:45510",
+      "name": "Ruyi Ku Bao: Xiao Shen Yang",
+      "year": 2012,
+      "reason": "Original retained after cover, resolution and visual review"
+    }
+  ]
+}
