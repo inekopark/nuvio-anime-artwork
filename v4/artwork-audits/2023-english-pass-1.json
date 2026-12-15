@@ -1,0 +1,247 @@
+{
+  "year": 2023,
+  "pass": 1,
+  "totalEntries": 285,
+  "replacements": 18,
+  "sources": {
+    "TVDB": 4,
+    "Fanart": 14
+  },
+  "retainedCandidates": [
+    {
+      "id": "mal:52093",
+      "name": "Trigun Stampede",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:49154",
+      "name": "High Card",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:53077",
+      "name": "Nijiyon Animation",
+      "reason": "Replacement does not clearly improve English readability or season certainty"
+    },
+    {
+      "id": "mal:53716",
+      "name": "Soaring Sky! Pretty Cure",
+      "reason": "Replacement does not clearly improve English readability or season certainty"
+    },
+    {
+      "id": "mal:53132",
+      "name": "UniteUp!",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:51139",
+      "name": "Kizuna no Allele",
+      "reason": "Replacement does not clearly improve English readability or season certainty"
+    },
+    {
+      "id": "mal:53237",
+      "name": "Shy",
+      "reason": "Original already has a readable English title"
+    }
+  ],
+  "changes": [
+    {
+      "id": "mal:50739",
+      "name": "The Angel Next Door Spoils Me Rotten",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1240/133638l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/the-angel-next-door-spoils-me-rotten-651158fb49cc2.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 414221,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:53446",
+      "name": "Campfire Cooking in Another World with My Absurd Skill",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1661/131889l.jpg",
+      "poster": "https://artworks.thetvdb.com/banners/v4/season/2027456/posters/6926541af360d.jpg",
+      "source": "TVDB",
+      "tvdbId": 426572,
+      "tvdbSeason": 1,
+      "evidence": "/series/tondemo-skill-de-isekai-hourou-meshi/seasons/official/1"
+    },
+    {
+      "id": "mal:51462",
+      "name": "Farming Life in Another World",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1983/132329l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/farming-life-in-another-world-6505566dd98bd.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 418367,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:51711",
+      "name": "The Iceblade Sorcerer Shall Rule the World",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1049/131580l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/the-iceblade-sorcerer-shall-rule-the-world-674e930693265.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 419502,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:49612",
+      "name": "Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1446/131578l.jpg",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/415188/posters/64299e4a5cd7b.jpg",
+      "source": "TVDB",
+      "tvdbId": 415188,
+      "tvdbSeason": 1,
+      "evidence": "/series/fushin-no-boukensha-tachi-ga-sekai-wo-sukuu-you-desu"
+    },
+    {
+      "id": "mal:50606",
+      "name": "Ayakashi Triangle",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1078/131921l.jpg",
+      "poster": "https://artworks.thetvdb.com/banners/v4/season/1971943/posters/676bc4e319548.jpg",
+      "source": "TVDB",
+      "tvdbId": 413542,
+      "tvdbSeason": 1,
+      "evidence": "/series/ayakashi-triangle/seasons/official/1"
+    },
+    {
+      "id": "mal:50384",
+      "name": "Malevolent Spirits: Mononogatari",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1173/131830l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/mononogatari-64d9ce88e2ee7.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 412626,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:52274",
+      "name": "The Tale of Outcasts",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1087/129002l.jpg",
+      "poster": "https://artworks.thetvdb.com/banners/v4/series/421893/posters/671480f12e7bc.jpg",
+      "source": "TVDB",
+      "tvdbId": 421893,
+      "tvdbSeason": 1,
+      "evidence": "/series/nokemono-tachi-no-yoru"
+    },
+    {
+      "id": "mal:43760",
+      "name": "The Fire Hunter",
+      "season": "winter",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1787/131675l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/the-firecatcher-lord-651fc7da44d07.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 402607,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:52211",
+      "name": "Mashle: Magic and Muscles",
+      "season": "spring",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1218/135107l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/mashle-magic-and-muscles-65408fe7bc124.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 421737,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:52578",
+      "name": "The Dangers in My Heart",
+      "season": "spring",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1545/133887l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/the-dangers-in-my-heart-643a4eaeaeb99.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 422981,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:52973",
+      "name": "The Café Terrace and Its Goddesses",
+      "season": "spring",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1963/136050l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/the-caf-terrace-of-the-goddesses-645dfb7b0d78a.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 424435,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:50613",
+      "name": "Rurouni Kenshin",
+      "season": "summer",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1599/136532l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/rurouni-kenshin-2023-654730cdd92bc.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 413578,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:52991",
+      "name": "Frieren: Beyond Journey's End",
+      "season": "fall",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/frieren-beyond-journeys-end-6513bda9abe4c.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 424536,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:54714",
+      "name": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+      "season": "fall",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1812/136764l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/the-100-girlfriends-who-really-really-really-really-really-l-6546e4149e0b9.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 432050,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:54852",
+      "name": "A Returner's Magic Should Be Special",
+      "season": "fall",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1222/145668l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/a-returners-magic-should-be-special-650c03bbcd2ca.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 432815,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:53879",
+      "name": "Ron Kamonohashi's Forbidden Deductions",
+      "season": "fall",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1799/137123l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/ron-kamonohashi-deranged-detective-66125b205c16c.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 427919,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    },
+    {
+      "id": "mal:50695",
+      "name": "MF Ghost",
+      "season": "fall",
+      "oldPoster": "https://cdn.myanimelist.net/images/anime/1249/132348l.jpg",
+      "poster": "https://assets.fanart.tv/fanart/mf-ghost-64e991bf048ed.jpg",
+      "source": "Fanart.tv",
+      "tvdbId": 414207,
+      "tvdbSeason": 1,
+      "evidence": "English Fanart.tv artwork visually checked against the first-season key art"
+    }
+  ]
+}
