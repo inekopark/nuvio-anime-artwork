@@ -1,0 +1,3032 @@
+{
+  "year": 2022,
+  "entries": 234,
+  "malEntriesReviewed": 155,
+  "posterReplacements": 63,
+  "englishTitleImprovements": 55,
+  "higherResolutionEnglishUpgrades": 8,
+  "existingPostersCached": 79,
+  "qualityPolicy": "Native dimensions and identical decoded pixels. Use lossless WebP only when smaller; otherwise retain original bytes.",
+  "originalBytes": 78805307,
+  "bytes": 78371556,
+  "changes": [
+    {
+      "id": "mal:48736",
+      "name": "My Dress-Up Darling",
+      "season": "winter",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1920206/posters/69f643e98601a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48736-5720b2592a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48736-5720b2592a.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 140367,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1179/119897l.jpg"
+    },
+    {
+      "id": "mal:44055",
+      "name": "Sasaki and Miyano",
+      "season": "winter",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/404886/posters/61e1c4e0f1a7c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/44055-bd449e4f15.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/44055-bd449e4f15.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 136810,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1182/119308l.jpg"
+    },
+    {
+      "id": "mal:49738",
+      "name": "The Heike Story",
+      "season": "winter",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/409529/posters/618abeae4fdae.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49738-a9a2162dcc.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49738-a9a2162dcc.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 79400,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1282/119979l.jpg"
+    },
+    {
+      "id": "mal:42892",
+      "name": "Requiem of the Rose King",
+      "season": "winter",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/399117/posters/617f85242fce4.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/42892-f61be739c2.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/42892-f61be739c2.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 201082,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1046/118527l.jpg"
+    },
+    {
+      "id": "mal:49385",
+      "name": "Miss Kuroitsu from the Monster Development Department",
+      "season": "winter",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/411002/posters/61d9f67f2fdf3.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49385-4f1676a79c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49385-4f1676a79c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 213036,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1975/121513l.jpg"
+    },
+    {
+      "id": "mal:49519",
+      "name": "Police in a Pod",
+      "season": "winter",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/407862/posters/62c4665f36e9a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49519-44f2a4f6f4.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49519-44f2a4f6f4.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 243965,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1302/119917l.jpg"
+    },
+    {
+      "id": "mal:50281",
+      "name": "Delicious Party Pretty Cure",
+      "season": "winter",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/414107/posters/63872bd3c9619.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50281-133fb700fd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50281-133fb700fd.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 270157,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1332/120430l.jpg"
+    },
+    {
+      "id": "mal:50599",
+      "name": "Theatre of Darkness: Yamishibai 10",
+      "season": "winter",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1976535/posters/6a85d7e132cdf.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50599-538cfb5381.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50599-538cfb5381.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 343601,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1760/120105l.jpg"
+    },
+    {
+      "id": "mal:49780",
+      "name": "I'm Kodama Kawashiri",
+      "season": "winter",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/414669/posters/6216060531e92.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49780-ff6c6ed715.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49780-ff6c6ed715.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 288529,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1996/120580l.jpg"
+    },
+    {
+      "id": "mal:50418",
+      "name": "Ninjala (TV)",
+      "season": "winter",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/413122/posters/61aa76c24cca4.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50418-c93505a3b4.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50418-c93505a3b4.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 268763,
+      "pixelIdentical": true,
+      "reason": "Higher-resolution source of the same already-English key art",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1552/119871l.jpg"
+    },
+    {
+      "id": "mal:50265",
+      "name": "Spy x Family",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/405920/posters/6225544f02014.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50265-d8cd7cbf7a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50265-d8cd7cbf7a.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 158407,
+      "pixelIdentical": true,
+      "reason": "Higher-resolution source of the same already-English key art",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg"
+    },
+    {
+      "id": "mal:43608",
+      "name": "Kaguya-sama: Love is War -Ultra Romantic-",
+      "season": "spring",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1876831/posters/61790ac3add73.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/43608-265c1f0118.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/43608-265c1f0118.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 169510,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1160/122627l.jpg"
+    },
+    {
+      "id": "mal:50631",
+      "name": "Komi Can't Communicate Season 2",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/402412/posters/622cc7f21d751.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50631-267509271c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50631-267509271c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 171068,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1108/121157l.jpg"
+    },
+    {
+      "id": "mal:49520",
+      "name": "Aharen-san wa Hakarenai",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/407833/posters/6248cc06eb437.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49520-8f38caec51.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49520-8f38caec51.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 165124,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1612/120636l.jpg"
+    },
+    {
+      "id": "mal:48760",
+      "name": "Skeleton Knight in Another World",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/401279/posters/623b2942bfc80.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48760-caee2a926c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48760-caee2a926c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 228017,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1361/120706l.jpg"
+    },
+    {
+      "id": "mal:48675",
+      "name": "A Couple of Cuckoos",
+      "season": "spring",
+      "source": "Fanart series",
+      "sourcePoster": "https://assets.fanart.tv/fanart/a-couple-of-cuckoos-6315d4e4eb419.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48675-377c4f8c41.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48675-377c4f8c41.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 725684,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1285/120529l.jpg"
+    },
+    {
+      "id": "mal:42429",
+      "name": "Ascendance of a Bookworm Season 3",
+      "season": "spring",
+      "source": "Fanart series",
+      "sourcePoster": "https://assets.fanart.tv/fanart/ascendance-of-a-bookworm-626e17beee210.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/42429-d6eac4aca4.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/42429-d6eac4aca4.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 834579,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1976/122302l.jpg"
+    },
+    {
+      "id": "mal:48702",
+      "name": "Dance Dance Danseur",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/402125/posters/624d281d1bf79.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48702-f5d5bf92aa.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48702-f5d5bf92aa.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 216515,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1571/121381l.jpg"
+    },
+    {
+      "id": "mal:50160",
+      "name": "Kingdom Season 4",
+      "season": "spring",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1963573/posters/68f4e2d996edc.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50160-5b0e51a4b4.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50160-5b0e51a4b4.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 199854,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1566/122794l.jpg"
+    },
+    {
+      "id": "mal:49692",
+      "name": "Heroines Run the Show: The Unpopular Girl and the Secret Task",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/409264/posters/624d2565bbae6.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49692-a7e98830d2.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49692-a7e98830d2.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 268893,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1311/120270l.jpg"
+    },
+    {
+      "id": "mal:50248",
+      "name": "Birdie Wing: Golf Girls' Story",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/411914/posters/61d7cb81ca247.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50248-8c862b295e.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50248-8c862b295e.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 182260,
+      "pixelIdentical": true,
+      "reason": "Higher-resolution source of the same already-English key art",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1343/120488l.jpg"
+    },
+    {
+      "id": "mal:49831",
+      "name": "Black★★Rock Shooter:  Dawn Fall",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/410063/posters/62b15bb7863ec.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49831-8e3a953a61.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49831-8e3a953a61.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 213304,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1549/121866l.jpg"
+    },
+    {
+      "id": "mal:48916",
+      "name": "Love Live! Nijigasaki High School Idol Club Season 2",
+      "season": "spring",
+      "source": "Fanart series",
+      "sourcePoster": "https://assets.fanart.tv/fanart/love-live-nijigasaki-high-school-idol-club-62f731bedb600.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48916-333daee0d4.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48916-333daee0d4.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 903596,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1586/121947l.jpg"
+    },
+    {
+      "id": "mal:49556",
+      "name": "Love All Play",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/408348/posters/62483745a0130.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49556-35b522f3aa.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49556-35b522f3aa.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 196359,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1346/120869l.jpg"
+    },
+    {
+      "id": "mal:48777",
+      "name": "Build Divide -#FFFFFF- Code White",
+      "season": "spring",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1988557/posters/62778272b3940.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48777-1cf0cf52e5.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48777-1cf0cf52e5.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 198131,
+      "pixelIdentical": true,
+      "reason": "Higher-resolution source of the same already-English key art",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1932/121458l.jpg"
+    },
+    {
+      "id": "mal:50012",
+      "name": "Detective Conan: Zero's Tea Time",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/416843/posters/658d8d4d64e61.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50012-35c8e13040.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50012-35c8e13040.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 142600,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1445/121082l.jpg"
+    },
+    {
+      "id": "mal:50955",
+      "name": "Onipan!",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/415681/posters/624d5a0399a92.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50955-3742ef0ccb.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50955-3742ef0ccb.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 147983,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1278/120805l.jpg"
+    },
+    {
+      "id": "mal:50678",
+      "name": "AMAIM Warrior at the Borderline Part 2",
+      "season": "spring",
+      "source": "Fanart series",
+      "sourcePoster": "https://assets.fanart.tv/fanart/amaim-warrior-at-the-borderline-636cafd39ae0f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50678-3845cfd313.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50678-3845cfd313.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 686668,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1968/122304l.jpg"
+    },
+    {
+      "id": "mal:50862",
+      "name": "Establishment in Life",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/414907/posters/676d3ac88228d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50862-dd61fd0c1a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50862-dd61fd0c1a.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 227718,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1811/121606l.jpg"
+    },
+    {
+      "id": "mal:50789",
+      "name": "Mahjong Soul Pon☆",
+      "season": "spring",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/418499/posters/6247fb8dd466b.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50789-a06a65af8a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50789-a06a65af8a.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 172358,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1080/124640l.jpg"
+    },
+    {
+      "id": "mal:50346",
+      "name": "Call of the Night",
+      "season": "summer",
+      "source": "Fanart series",
+      "sourcePoster": "https://assets.fanart.tv/fanart/call-of-the-night-62fb9e0beb3c7.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50346-58683d626f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50346-58683d626f.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 620547,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1045/123711l.jpg"
+    },
+    {
+      "id": "mal:48413",
+      "name": "The Devil is a Part-Timer! Season 2",
+      "season": "summer",
+      "source": "Fanart season",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-devil-is-a-part-timer-62d6800801abd.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48413-536cc58ccb.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48413-536cc58ccb.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 719012,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1502/124354l.jpg"
+    },
+    {
+      "id": "mal:42963",
+      "name": "Rent-a-Girlfriend Season 2",
+      "season": "summer",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1988559/posters/69934c9d188b6.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/42963-e3966c6a65.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/42963-e3966c6a65.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 182243,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1070/124592l.jpg"
+    },
+    {
+      "id": "mal:47164",
+      "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV",
+      "season": "summer",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1898741/posters/6516775112248.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/47164-353aaa0174.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/47164-353aaa0174.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 173917,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1318/126474l.jpg"
+    },
+    {
+      "id": "mal:51064",
+      "name": "Black Summoner",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/416588/posters/62e7d67b2bced.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51064-79440f955f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51064-79440f955f.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 219264,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1517/125496l.jpg"
+    },
+    {
+      "id": "mal:49782",
+      "name": "Shadows House 2nd Season",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/396876/posters/63ab26d969c3a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49782-b3db6ddad7.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49782-b3db6ddad7.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 131915,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1634/124231l.jpg"
+    },
+    {
+      "id": "mal:51368",
+      "name": "Orient: Awajishima Gekitou-hen",
+      "season": "summer",
+      "source": "Fanart series",
+      "sourcePoster": "https://assets.fanart.tv/fanart/orient-6317290ceba47.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51368-77716610bd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51368-77716610bd.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 684427,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1085/124639l.jpg"
+    },
+    {
+      "id": "mal:41589",
+      "name": "Tokyo Mew Mew New",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/397280/posters/62c51f6ad6d78.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/41589-84cc3fbfe0.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/41589-84cc3fbfe0.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 232353,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1001/116687l.jpg"
+    },
+    {
+      "id": "mal:40590",
+      "name": "Utawarerumono: Mask of Truth",
+      "season": "summer",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/2007492/posters/62ca7d7853a21.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/40590-ed49b43675.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/40590-ed49b43675.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 222886,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1516/123280l.jpg"
+    },
+    {
+      "id": "mal:50203",
+      "name": "Love Live! Superstar!! Season 2",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/400512/posters/62c71a869829d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50203-eb55a7b3c9.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50203-eb55a7b3c9.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 210789,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1238/124173l.jpg"
+    },
+    {
+      "id": "mal:50221",
+      "name": "Shine Post",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/411850/posters/62ec96a6ebff5.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50221-8083af6ef2.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50221-8083af6ef2.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 221899,
+      "pixelIdentical": true,
+      "reason": "Higher-resolution source of the same already-English key art",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1976/123710l.jpg"
+    },
+    {
+      "id": "mal:38006",
+      "name": "League of Nations Air Force Aviation Magic Band Luminous Witches",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/402223/posters/62c6b90467a33.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/38006-1058728d94.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/38006-1058728d94.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 191720,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1085/125306l.jpg"
+    },
+    {
+      "id": "mal:51092",
+      "name": "Yurei Deco",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/416802/posters/62d4663271d79.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51092-b7349a6242.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51092-b7349a6242.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 189784,
+      "pixelIdentical": true,
+      "reason": "Higher-resolution source of the same already-English key art",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1349/124349l.jpg"
+    },
+    {
+      "id": "mal:51692",
+      "name": "Nights with a Cat",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/419448/posters/6759accd0b870.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51692-66797cf515.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51692-66797cf515.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 166357,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1969/124909l.jpg"
+    },
+    {
+      "id": "mal:50985",
+      "name": "Chimimo",
+      "season": "summer",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/415454/posters/62c8d4eeeed84.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50985-0518c75df2.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50985-0518c75df2.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 187200,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1528/125308l.jpg"
+    },
+    {
+      "id": "mal:49596",
+      "name": "Blue Lock",
+      "season": "fall",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1949731/posters/630324f221159.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49596-b83c4c62a2.webp",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49596-b83c4c62a2.webp",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "lossless WebP",
+      "bytes": 620684,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1258/126929l.jpg"
+    },
+    {
+      "id": "mal:48316",
+      "name": "The Eminence in Shadow",
+      "season": "fall",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1945464/posters/653c540a259e3.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48316-cc1eec5fdc.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48316-cc1eec5fdc.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 264287,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1091/128729l.jpg"
+    },
+    {
+      "id": "mal:49918",
+      "name": "My Hero Academia Season 6",
+      "season": "fall",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/2017964/posters/63596cf794779.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49918-8b0c714502.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49918-8b0c714502.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 276794,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1483/126005l.jpg"
+    },
+    {
+      "id": "mal:41467",
+      "name": "Bleach: Thousand-Year Blood War",
+      "season": "fall",
+      "source": "Fanart season",
+      "sourcePoster": "https://assets.fanart.tv/fanart/bleach-thousand-year-blood-war-63517f2a6e30c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/41467-6eb27f13bf.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/41467-6eb27f13bf.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1088661,
+      "pixelIdentical": true,
+      "reason": "Higher-resolution source of the same already-English key art",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1908/135431l.jpg"
+    },
+    {
+      "id": "mal:49891",
+      "name": "Reincarnated as a Sword",
+      "season": "fall",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1957744/posters/6b19f892883fc.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49891-0b90cd9fda.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49891-0b90cd9fda.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 265193,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1191/127909l.jpg"
+    },
+    {
+      "id": "mal:49709",
+      "name": "To Your Eternity Season 2",
+      "season": "fall",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1988565/posters/634a5bf108b03.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49709-5e9bf5fe2f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49709-5e9bf5fe2f.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 249178,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1271/127700l.jpg"
+    },
+    {
+      "id": "mal:50710",
+      "name": "Urusei Yatsura",
+      "season": "fall",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1974392/posters/63547fe715a9f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50710-e9dad2875c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50710-e9dad2875c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 187836,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1233/129144l.jpg"
+    },
+    {
+      "id": "mal:51098",
+      "name": "Shinobi no Ittoki",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/416902/posters/63aa5bf9a68f1.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51098-aa65d241dd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51098-aa65d241dd.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 149126,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1476/125643l.jpg"
+    },
+    {
+      "id": "mal:49828",
+      "name": "Mobile Suit Gundam: The Witch from Mercury",
+      "season": "fall",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/1992436/posters/6498e3f222627.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49828-810ade83cc.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49828-810ade83cc.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 238953,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1440/127624l.jpg"
+    },
+    {
+      "id": "mal:50590",
+      "name": "Raven of the Inner Palace",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/413515/posters/653af1384e00a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50590-a76970e8fe.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50590-a76970e8fe.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 238688,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1932/127228l.jpg"
+    },
+    {
+      "id": "mal:50205",
+      "name": "Arknights Animation: Prelude to Dawn",
+      "season": "fall",
+      "source": "Fanart series",
+      "sourcePoster": "https://assets.fanart.tv/fanart/arknights-654a323183d7c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50205-71e789b243.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50205-71e789b243.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1414989,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1644/128406l.jpg"
+    },
+    {
+      "id": "mal:51680",
+      "name": "Play It Cool, Guys",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/419283/posters/67138957b4172.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51680-762ea2bc8f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51680-762ea2bc8f.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 140687,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1123/134677l.jpg"
+    },
+    {
+      "id": "mal:50923",
+      "name": "Bibliophile Princess",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/415310/posters/63aa5fee2754a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50923-18de99b81c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50923-18de99b81c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 201374,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1256/128714l.jpg"
+    },
+    {
+      "id": "mal:50663",
+      "name": "Pop Team Epic Season 2",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/339278-2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50663-0fd1cb04c7.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50663-0fd1cb04c7.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 434807,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1237/128067l.jpg"
+    },
+    {
+      "id": "mal:50010",
+      "name": "Detective Conan: The Culprit Hanzawa",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/416846/posters/63dcb15d99496.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50010-1af460c0f7.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50010-1af460c0f7.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 170948,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1560/125527l.jpg"
+    },
+    {
+      "id": "mal:51293",
+      "name": "Eternal Boys",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/423563/posters/659296d643678.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51293-eddb422297.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51293-eddb422297.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 283923,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1665/127107l.jpg"
+    },
+    {
+      "id": "mal:53012",
+      "name": "The Human Crazy University",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/423154/posters/631b197e3722d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/53012-9c7eae20e3.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/53012-9c7eae20e3.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 216812,
+      "pixelIdentical": true,
+      "reason": "English title with matching season/part key art or explicit season/arc label",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1265/128725l.jpg"
+    },
+    {
+      "id": "mal:43771",
+      "name": "Vazzrock the Animation",
+      "season": "fall",
+      "source": "TVDB series",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/423731/posters/6305e06dab640.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/43771-ea155a3f4f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/43771-ea155a3f4f.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "bytes": 182138,
+      "pixelIdentical": true,
+      "reason": "Higher-resolution source of the same already-English key art",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1488/127334l.jpg"
+    },
+    {
+      "id": "mal:47778",
+      "name": "Demon Slayer: Kimetsu no Yaiba Entertainment District Arc",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/demon-slayer-kimetsu-no-yaiba-62026f91bdba1.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/47778-30a4885605.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/47778-30a4885605.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1163232,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/demon-slayer-kimetsu-no-yaiba-62026f91bdba1.jpg"
+    },
+    {
+      "id": "mal:40507",
+      "name": "Arifureta: From Commonplace to World's Strongest Season 2",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/arifureta-from-commonplace-to-worlds-strongest-622c800d89558.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/40507-f6d5cd4b59.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/40507-f6d5cd4b59.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1150952,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/arifureta-from-commonplace-to-worlds-strongest-622c800d89558.jpg"
+    },
+    {
+      "id": "mal:47159",
+      "name": "The Genius Prince's Guide to Raising a Nation Out of Debt",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-genius-princes-guide-to-raising-a-nation-out-of-debt-621dd5f173eea.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/47159-3bf3dc8305.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/47159-3bf3dc8305.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 602181,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-genius-princes-guide-to-raising-a-nation-out-of-debt-621dd5f173eea.jpg"
+    },
+    {
+      "id": "mal:47161",
+      "name": "The Strongest Sage with the Weakest Crest",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-strongest-sage-with-the-weakest-crest-625402a913ce0.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/47161-72db470f15.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/47161-72db470f15.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 622565,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-strongest-sage-with-the-weakest-crest-625402a913ce0.jpg"
+    },
+    {
+      "id": "mal:48414",
+      "name": "Sabikui Bisco",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/sabikui-bisco-635682eac43e8.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48414-58f6576e47.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48414-58f6576e47.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 639613,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/sabikui-bisco-635682eac43e8.jpg"
+    },
+    {
+      "id": "mal:48553",
+      "name": "Akebi's Sailor Uniform",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/akebis-sailor-uniform-635265371631d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48553-baaf94ba1c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48553-baaf94ba1c.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 575737,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/akebis-sailor-uniform-635265371631d.jpg"
+    },
+    {
+      "id": "mal:49721",
+      "name": "Teasing Master Takagi-san 3",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/teasing-master-takagi-san-6225d7270d394.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49721-66f5ff9762.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49721-66f5ff9762.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1001213,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/teasing-master-takagi-san-6225d7270d394.jpg"
+    },
+    {
+      "id": "mal:48997",
+      "name": "Life with an Ordinary Guy who Reincarnated into a Total Fantasy Knockout",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/with-a-fogie-reincarnated-as-a-pretty-fantasy-girl-621dd1985a158.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48997-aeffc6b836.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48997-aeffc6b836.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 589583,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/with-a-fogie-reincarnated-as-a-pretty-fantasy-girl-621dd1985a158.jpg"
+    },
+    {
+      "id": "mal:44516",
+      "name": "Love of Kill",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/love-of-kill-64030e34152d3.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/44516-05d67e0b73.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/44516-05d67e0b73.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 419025,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/love-of-kill-64030e34152d3.jpg"
+    },
+    {
+      "id": "mal:48239",
+      "name": "In the Land of Leadale",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/in-the-land-of-leadale-623ff1fc0e74c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48239-f4e0092bb6.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48239-f4e0092bb6.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 633549,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/in-the-land-of-leadale-623ff1fc0e74c.jpg"
+    },
+    {
+      "id": "mal:42072",
+      "name": "She Professed Herself Pupil of the Wise Man",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/she-professed-herself-pupil-of-the-wise-man-624ac05a27608.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/42072-58a17d62ec.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/42072-58a17d62ec.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 614589,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/she-professed-herself-pupil-of-the-wise-man-624ac05a27608.jpg"
+    },
+    {
+      "id": "mal:42670",
+      "name": "Princess Connect! Re:Dive Season 2",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/princess-connect-redive-638c53aae33dd.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/42670-4f2af42d3a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/42670-4f2af42d3a.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 623363,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/princess-connect-redive-638c53aae33dd.jpg"
+    },
+    {
+      "id": "mal:50185",
+      "name": "Salaryman's Club",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/salarymans-club-66125b3699004.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50185-cf165f509b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50185-cf165f509b.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 783027,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/salarymans-club-66125b3699004.jpg"
+    },
+    {
+      "id": "mal:45425",
+      "name": "Slow Loop",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/slow-loop-6325af8b9c8b3.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/45425-5873030aa5.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/45425-5873030aa5.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 587807,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/slow-loop-6325af8b9c8b3.jpg"
+    },
+    {
+      "id": "mal:46604",
+      "name": "Girls' Frontline",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/dolls-frontline-624ad3fd93674.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/46604-84690887d2.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/46604-84690887d2.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 643857,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/dolls-frontline-624ad3fd93674.jpg"
+    },
+    {
+      "id": "mal:49969",
+      "name": "Tribe Nine",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/tribe-nine-63552f51c8c82.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49969-56108c431c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49969-56108c431c.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 861404,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/tribe-nine-63552f51c8c82.jpg"
+    },
+    {
+      "id": "mal:40488",
+      "name": "Futsal Boys!!!!!",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/futsal-boys-61a83976aa99c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/40488-bebb1c7ff6.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/40488-bebb1c7ff6.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 474378,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/futsal-boys-61a83976aa99c.jpg"
+    },
+    {
+      "id": "mal:43735",
+      "name": "Cue!",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/cue-632465278cdf9.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/43735-ce160a5032.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/43735-ce160a5032.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 782131,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/cue-632465278cdf9.jpg"
+    },
+    {
+      "id": "mal:42808",
+      "name": "Shenmue the Animation",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/shenmue-the-animation-639071f92852c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/42808-11fedceacd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/42808-11fedceacd.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 703712,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/shenmue-the-animation-639071f92852c.jpg"
+    },
+    {
+      "id": "mal:49514",
+      "name": "Fantasia Sango: Realm of Legends",
+      "season": "winter",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/fantasia-sango---realm-of-legends-6354ec48a6877.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49514-8ab5ac6fcc.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49514-8ab5ac6fcc.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 812846,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/fantasia-sango---realm-of-legends-6354ec48a6877.jpg"
+    },
+    {
+      "id": "mal:40356",
+      "name": "The Rising of the Shield Hero Season 2",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-rising-of-the-shield-hero-615844354c7fc.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/40356-2a01f23380.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/40356-2a01f23380.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 840717,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-rising-of-the-shield-hero-615844354c7fc.jpg"
+    },
+    {
+      "id": "mal:47194",
+      "name": "Summer Time Rendering",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/summer-time-rendering-636b2ebe60e7c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/47194-6309c38927.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/47194-6309c38927.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 809557,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/summer-time-rendering-636b2ebe60e7c.jpg"
+    },
+    {
+      "id": "mal:45613",
+      "name": "Shikimori's Not Just a Cutie",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/shikimoris-not-just-a-cutie-6509828a6c830.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/45613-f57611b0b9.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/45613-f57611b0b9.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 651081,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/shikimoris-not-just-a-cutie-6509828a6c830.jpg"
+    },
+    {
+      "id": "mal:50273",
+      "name": "Tomodachi Game",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/tomodachi-game-62aec82c7828f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50273-d98f626680.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50273-d98f626680.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1005652,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/tomodachi-game-62aec82c7828f.jpg"
+    },
+    {
+      "id": "mal:50461",
+      "name": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-fo-6349381324989.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50461-bc2c0e948f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50461-bc2c0e948f.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 604167,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-fo-6349381324989.jpg"
+    },
+    {
+      "id": "mal:50175",
+      "name": "I'm Quitting Heroing",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/im-quitting-heroing-62c420dc32cc8.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50175-633efba0cd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50175-633efba0cd.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 664105,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/im-quitting-heroing-62c420dc32cc8.jpg"
+    },
+    {
+      "id": "mal:48415",
+      "name": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-greatest-demon-lord-is-reborn-as-a-typical-nobody-62bdc075ce08d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48415-a2127c8ba4.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48415-a2127c8ba4.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 558479,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-greatest-demon-lord-is-reborn-as-a-typical-nobody-62bdc075ce08d.jpg"
+    },
+    {
+      "id": "mal:50380",
+      "name": "Ya Boy Kongming!",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/ya-boy-kongming-627c18eaab0e5.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50380-aa98bbb49b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50380-aa98bbb49b.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1481021,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/ya-boy-kongming-627c18eaab0e5.jpg"
+    },
+    {
+      "id": "mal:41461",
+      "name": "Date A Live IV",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/date-a-live-665c578cebca0.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/41461-3cf1450a7c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/41461-3cf1450a7c.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1101330,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/date-a-live-665c578cebca0.jpg"
+    },
+    {
+      "id": "mal:48643",
+      "name": "Love After World Domination",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/love-after-world-domination-654a218d18d45.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48643-7a1de10595.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48643-7a1de10595.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1182944,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/love-after-world-domination-654a218d18d45.jpg"
+    },
+    {
+      "id": "mal:47162",
+      "name": "The Executioner and Her Way of Life",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-executioner-and-her-way-of-life-621e0bca1506a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/47162-f45c5ca7b9.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/47162-f45c5ca7b9.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 626022,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-executioner-and-her-way-of-life-621e0bca1506a.jpg"
+    },
+    {
+      "id": "mal:48842",
+      "name": "The Dawn of the Witch",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-dawn-of-the-witch-62d53289c0b36.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48842-a9cfad78e0.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48842-a9cfad78e0.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 568067,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-dawn-of-the-witch-62d53289c0b36.jpg"
+    },
+    {
+      "id": "mal:43470",
+      "name": "Science Fell in Love, So I Tried to Prove It r=1-sinθ",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/science-fell-in-love-so-i-tried-to-prove-it-634a8a4615a76.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/43470-41ed39ce7e.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/43470-41ed39ce7e.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 657793,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/science-fell-in-love-so-i-tried-to-prove-it-634a8a4615a76.jpg"
+    },
+    {
+      "id": "mal:42745",
+      "name": "The Demon Girl Next Door 2",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-demon-girl-next-door-626fb0612453c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/42745-022bec7323.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/42745-022bec7323.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 671439,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-demon-girl-next-door-626fb0612453c.jpg"
+    },
+    {
+      "id": "mal:48742",
+      "name": "Don't Hurt Me, My Healer!",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/dont-hurt-me-my-healer-636deee25ab3a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48742-f5f887068b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48742-f5f887068b.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 749055,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/dont-hurt-me-my-healer-636deee25ab3a.jpg"
+    },
+    {
+      "id": "mal:50338",
+      "name": "In the Heart of Kunoichi Tsubaki",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/in-the-heart-of-kunoichi-tsubaki-62b09f7fb7087.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50338-8ca6c73242.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50338-8ca6c73242.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 634420,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/in-the-heart-of-kunoichi-tsubaki-62b09f7fb7087.jpg"
+    },
+    {
+      "id": "mal:48363",
+      "name": "RPG Real Estate",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/rpg-real-estate-63469a790daf8.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48363-fcfa081f9d.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48363-fcfa081f9d.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 798268,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/rpg-real-estate-63469a790daf8.jpg"
+    },
+    {
+      "id": "mal:48857",
+      "name": "Healer Girl",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/healer-girl-634fdf15cbf61.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48857-3901124733.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48857-3901124733.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 830574,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/healer-girl-634fdf15cbf61.jpg"
+    },
+    {
+      "id": "mal:49691",
+      "name": "Fanfare of Adolescence",
+      "season": "spring",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/fanfare-of-adolescence-642573c409605.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49691-e1f9b6ffc8.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49691-e1f9b6ffc8.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 525275,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/fanfare-of-adolescence-642573c409605.jpg"
+    },
+    {
+      "id": "mal:51096",
+      "name": "Classroom of the Elite II",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/classroom-of-the-elite-626bc9d8b7110.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51096-d5790fe937.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51096-d5790fe937.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 784507,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/classroom-of-the-elite-626bc9d8b7110.jpg"
+    },
+    {
+      "id": "mal:48895",
+      "name": "Overlord IV",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/overlord-6237ac16db3ac.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48895-a192e1514f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48895-a192e1514f.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 556609,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/overlord-6237ac16db3ac.jpg"
+    },
+    {
+      "id": "mal:50709",
+      "name": "Lycoris Recoil",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/lycoris-recoil-62f3934e3196b.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50709-cc4ee49367.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50709-cc4ee49367.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 723709,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/lycoris-recoil-62f3934e3196b.jpg"
+    },
+    {
+      "id": "mal:41084",
+      "name": "Made in Abyss: The Golden City of the Scorching Sun",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/made-in-abyss-63f3c47a6f359.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/41084-6c7ee818db.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/41084-6c7ee818db.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 718735,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/made-in-abyss-63f3c47a6f359.jpg"
+    },
+    {
+      "id": "mal:49220",
+      "name": "Uncle from Another World",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/uncle-from-another-world-6300a8ab21236.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49220-cdf16d0c2f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49220-cdf16d0c2f.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 750249,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/uncle-from-another-world-6300a8ab21236.jpg"
+    },
+    {
+      "id": "mal:49470",
+      "name": "My Stepmom's Daughter Is My Ex",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/my-stepmoms-daughter-is-my-ex-62f2338837eab.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49470-fd0deb29cb.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49470-fd0deb29cb.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 599212,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/my-stepmoms-daughter-is-my-ex-62f2338837eab.jpg"
+    },
+    {
+      "id": "mal:51213",
+      "name": "Vermeil in Gold",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/vermeil-in-gold-633ffbc526661.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51213-a33ae19ef0.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51213-a33ae19ef0.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 728482,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/vermeil-in-gold-633ffbc526661.jpg"
+    },
+    {
+      "id": "mal:51417",
+      "name": "Engage Kiss",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/engage-kiss-62f76c763fa06.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51417-7c5106dc81.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51417-7c5106dc81.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 685808,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/engage-kiss-62f76c763fa06.jpg"
+    },
+    {
+      "id": "mal:49438",
+      "name": "Parallel World Pharmacy",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/parallel-world-pharmacy-63089614baf9f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49438-3ea5c1f7ea.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49438-3ea5c1f7ea.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 745812,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/parallel-world-pharmacy-63089614baf9f.jpg"
+    },
+    {
+      "id": "mal:49776",
+      "name": "The Yakuza's Guide to Babysitting",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-yakuzas-guide-to-babysitting-6306034e37349.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49776-cc68936063.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49776-cc68936063.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 503339,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-yakuzas-guide-to-babysitting-6306034e37349.jpg"
+    },
+    {
+      "id": "mal:47163",
+      "name": "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/my-isekai-life-63034e144c903.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/47163-79c551c696.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/47163-79c551c696.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 772371,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/my-isekai-life-63034e144c903.jpg"
+    },
+    {
+      "id": "mal:45653",
+      "name": "When Will Ayumu Make His Move?",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/when-will-ayumu-make-his-move-62f79d2664dc4.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/45653-99703efc92.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/45653-99703efc92.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 757227,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/when-will-ayumu-make-his-move-62f79d2664dc4.jpg"
+    },
+    {
+      "id": "mal:51837",
+      "name": "The Maid I Hired Recently Is Mysterious",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-maid-i-hired-recently-is-mysterious-6458a78a5311e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51837-2395978da8.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51837-2395978da8.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 542244,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-maid-i-hired-recently-is-mysterious-6458a78a5311e.jpg"
+    },
+    {
+      "id": "mal:48649",
+      "name": "Fuuto PI",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/fuuto-pi-6309e65fb3f01.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48649-b723e419bc.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48649-b723e419bc.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 514593,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/fuuto-pi-6309e65fb3f01.jpg"
+    },
+    {
+      "id": "mal:50891",
+      "name": "Lucifer and the Biscuit Hammer",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/lucifer-and-the-biscuit-hammer-6304aac08e13f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50891-f25a472ca6.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50891-f25a472ca6.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 746019,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/lucifer-and-the-biscuit-hammer-6304aac08e13f.jpg"
+    },
+    {
+      "id": "mal:51371",
+      "name": "Shine On! Bakumatsu Bad Boys",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/shine-on-bakumatsu-bad-boys-6300b73435861.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51371-61e55ad68d.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51371-61e55ad68d.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 546483,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/shine-on-bakumatsu-bad-boys-6300b73435861.jpg"
+    },
+    {
+      "id": "mal:51923",
+      "name": "Smile of the Arsnotoria the Animation",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/smile-of-the-arsnotoria-the-animation-62fe13f95b09f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51923-39848d8f68.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51923-39848d8f68.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 613175,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/smile-of-the-arsnotoria-the-animation-62fe13f95b09f.jpg"
+    },
+    {
+      "id": "mal:50470",
+      "name": "Phantom of the Idol",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/phantom-of-the-idol-66822d72eaa0f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50470-de738db70e.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50470-de738db70e.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 418177,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/phantom-of-the-idol-66822d72eaa0f.jpg"
+    },
+    {
+      "id": "mal:50379",
+      "name": "Shoot! Goal to the Future",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/shoot-goal-to-the-future-62f6247fc1620.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50379-a3d697d04a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50379-a3d697d04a.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 662127,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/shoot-goal-to-the-future-62f6247fc1620.jpg"
+    },
+    {
+      "id": "mal:50999",
+      "name": "Extreme Hearts",
+      "season": "summer",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/extreme-hearts-638057c3a9c0d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50999-27821e305b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50999-27821e305b.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 689032,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/extreme-hearts-638057c3a9c0d.jpg"
+    },
+    {
+      "id": "mal:44511",
+      "name": "Chainsaw Man",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/chainsaw-man-62e8d1d716c9b.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/44511-f5f18167e8.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/44511-f5f18167e8.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1156487,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/chainsaw-man-62e8d1d716c9b.jpg"
+    },
+    {
+      "id": "mal:50172",
+      "name": "Mob Psycho 100 III",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/mob-psycho-100-6af2e529aebad.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50172-a7e6280723.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50172-a7e6280723.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 992635,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/mob-psycho-100-6af2e529aebad.jpg"
+    },
+    {
+      "id": "mal:47917",
+      "name": "Bocchi the Rock!",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/bocchi-the-rock-63b6954251393.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/47917-05fba8f5f2.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/47917-05fba8f5f2.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 850603,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/bocchi-the-rock-63b6954251393.jpg"
+    },
+    {
+      "id": "mal:50425",
+      "name": "More than a Married Couple, but Not Lovers.",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/more-than-a-married-couple-but-not-lovers-63b3d64f85afe.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50425-d1941cfff3.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50425-d1941cfff3.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 561163,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/more-than-a-married-couple-but-not-lovers-63b3d64f85afe.jpg"
+    },
+    {
+      "id": "mal:49784",
+      "name": "Welcome to Demon School! Iruma-kun Season 3",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/welcome-to-demon-school-iruma-kun-6405724c2b520.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49784-3d032042d1.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49784-3d032042d1.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1424939,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/welcome-to-demon-school-iruma-kun-6405724c2b520.jpg"
+    },
+    {
+      "id": "mal:42962",
+      "name": "Uzaki-chan Wants to Hang Out! Season 2",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/uzaki-chan-wants-to-hang-out-651a820ccd9ca.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/42962-cc6fe4a988.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/42962-cc6fe4a988.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 734464,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/uzaki-chan-wants-to-hang-out-651a820ccd9ca.jpg"
+    },
+    {
+      "id": "mal:52046",
+      "name": "Beast Tamer",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/beast-tamer-631d8b0f48cba.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/52046-f39bffaf50.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/52046-f39bffaf50.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 667486,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/beast-tamer-631d8b0f48cba.jpg"
+    },
+    {
+      "id": "mal:49979",
+      "name": "I'm the Villainess, So I'm Taming the Final Boss",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/im-the-villainess-so-im-taming-the-final-boss-631f0e5550e0f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49979-1e5dad04ff.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49979-1e5dad04ff.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 827425,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/im-the-villainess-so-im-taming-the-final-boss-631f0e5550e0f.jpg"
+    },
+    {
+      "id": "mal:52193",
+      "name": "Akiba Maid War",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/akiba-maid-war-649ab1623b1e3.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/52193-dc1555ff4a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/52193-dc1555ff4a.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 790508,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/akiba-maid-war-649ab1623b1e3.jpg"
+    },
+    {
+      "id": "mal:51403",
+      "name": "Love Flops",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/love-flops-65114bab7e11e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51403-1c00c417cd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51403-1c00c417cd.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 710799,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/love-flops-65114bab7e11e.jpg"
+    },
+    {
+      "id": "mal:51128",
+      "name": "I've Somehow Gotten Stronger When I Improved My Farm-Related Skills",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/ive-somehow-gotten-stronger-when-i-improved-my-farm-related--6370d92ece154.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51128-1ea17a64ea.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51128-1ea17a64ea.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 674293,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/ive-somehow-gotten-stronger-when-i-improved-my-farm-related--6370d92ece154.jpg"
+    },
+    {
+      "id": "mal:51212",
+      "name": "Immoral Guild",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/immoral-guild-64eae452c2a9d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51212-ef9e9b9496.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51212-ef9e9b9496.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 566057,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/immoral-guild-64eae452c2a9d.jpg"
+    },
+    {
+      "id": "mal:50528",
+      "name": "Golden Kamuy Season 4",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/golden-kamuy-649887d034b61.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50528-2474d1e43d.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50528-2474d1e43d.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 805134,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/golden-kamuy-649887d034b61.jpg"
+    },
+    {
+      "id": "mal:48542",
+      "name": "Do It Yourself!!",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/do-it-yourself-636a1ebb168ac.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/48542-c98703dadf.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/48542-c98703dadf.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 593997,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/do-it-yourself-636a1ebb168ac.jpg"
+    },
+    {
+      "id": "mal:49849",
+      "name": "Management of a Novice Alchemist",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/management-of-novice-alchemist-6349da596f575.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49849-9e1c68eb13.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49849-9e1c68eb13.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1056839,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/management-of-novice-alchemist-6349da596f575.jpg"
+    },
+    {
+      "id": "mal:51464",
+      "name": "The Little Lies We All Tell",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/the-little-lies-we-all-tell-64f419d488d2d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51464-63d9249254.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51464-63d9249254.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 916565,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/the-little-lies-we-all-tell-64f419d488d2d.jpg"
+    },
+    {
+      "id": "mal:51306",
+      "name": "Housing Complex C",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/housing-complex-c-634b23da55948.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/51306-0db6b68ea2.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/51306-0db6b68ea2.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 895119,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/housing-complex-c-634b23da55948.jpg"
+    },
+    {
+      "id": "mal:50552",
+      "name": "Yowamushi Pedal: Limit Break",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/yowamushi-pedal-674e94e95c92e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/50552-5d1c103141.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/50552-5d1c103141.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 1152741,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/yowamushi-pedal-674e94e95c92e.jpg"
+    },
+    {
+      "id": "mal:49533",
+      "name": "My Master Has No Tail",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/my-master-has-no-tail-64e83923c08a0.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49533-aaa808ae97.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49533-aaa808ae97.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 535166,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/my-master-has-no-tail-64e83923c08a0.jpg"
+    },
+    {
+      "id": "mal:49304",
+      "name": "Legend of Mana -The Teardrop Crystal-",
+      "season": "fall",
+      "source": "assets.fanart.tv",
+      "sourcePoster": "https://assets.fanart.tv/fanart/legend-of-mana-the-teardrop-crystal-657989d2d4fd9.jpg",
+      "file": "v4/anime-archive-snapshots/posters/2022-native/49304-ca66c485bd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2022-native/49304-ca66c485bd.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "bytes": 782767,
+      "pixelIdentical": true,
+      "reason": "Delivery only; retain existing selected artwork with identical pixels",
+      "originalPoster": "https://assets.fanart.tv/fanart/legend-of-mana-the-teardrop-crystal-657989d2d4fd9.jpg"
+    }
+  ],
+  "retained": [
+    {
+      "id": "mal:48583",
+      "name": "Attack on Titan: Final Season Part 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:49114",
+      "name": "The Case Study of Vanitas Part 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:49930",
+      "name": "How a Realist Hero Rebuilt the Kingdom Part 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:45560",
+      "name": "Orient",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50204",
+      "name": "Tokyo 24th Ward",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:45783",
+      "name": "Saiyuuki Reload: Zeroin",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50267",
+      "name": "Irodorimidori",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:39917",
+      "name": "Rusted Armors",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50285",
+      "name": "On Air Dekinai!",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50495",
+      "name": "Garugaku. II: Lucky Stars",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50522",
+      "name": "Teikou Penguin (TV)",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51132",
+      "name": "Baby in Charge 2nd Season",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51997",
+      "name": "Akachan Honbuchou 3rd Season",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50681",
+      "name": "Baby-Hamitang",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52053",
+      "name": "Encyclopedia of Pitiful Creatures (2022)",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:55048",
+      "name": "Baempaieosonyeo Dalja",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51154",
+      "name": "I Love Me",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:55105",
+      "name": "Jifeng Jingshe",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51755",
+      "name": "Titipo Titipo Season 3",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:53372",
+      "name": "Bread Barbershop 3",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56265",
+      "name": "Super Wings: World Guardians",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56275",
+      "name": "Tea Tea Cherry",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:62142",
+      "name": "Bingqiu Xuanfeng",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:49052",
+      "name": "Aoashi",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:48779",
+      "name": "Deaimon: Recipe for Happiness",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:49160",
+      "name": "Miss Shachiku and the Little Baby Ghost",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:49342",
+      "name": "Shin Ikki Tousen",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50250",
+      "name": "Chiikawa",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50685",
+      "name": "KAGI-NADO",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50438",
+      "name": "Yatogame-chan Kansatsu Nikki 4",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50607",
+      "name": "Yu-Gi-Oh! Go Rush!!",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50060",
+      "name": "Shadowverse Flame",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51685",
+      "name": "My Daughter is a Zombie",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51569",
+      "name": "Mobile Suit Gundam: Iron-Blooded Orphans Special Edition",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51155",
+      "name": "Cap Revolution Bottleman DX",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51636",
+      "name": "Kenda Master Ken (TV)",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51037",
+      "name": "Duel Masters King Max",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50193",
+      "name": "Motto! Majime ni Fumajime Kaiketsu Zorori 3rd Season",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50600",
+      "name": "Insect Land",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52463",
+      "name": "Madtoy Chatty",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50799",
+      "name": "Oshiri Tantei 6th Season",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56132",
+      "name": "Balala the Fairies: Magic Star Fate Castle",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56345",
+      "name": "Dramatic Nounai",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56362",
+      "name": "Robocar Poli 5",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56307",
+      "name": "Hello Carbot Season 12",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:62557",
+      "name": "Koikeya SDGs Theater Suss & Tina Season 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51381",
+      "name": "RWBY: Ice Queendom",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:42994",
+      "name": "Dropkick On My Devil!! X",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50917",
+      "name": "Prima Doll",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50760",
+      "name": "Teppen—!!!!!!!!!!!!!!! Laughing 'til You Cry",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50099",
+      "name": "The Prince of Tennis II: U-17 World Cup",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:35335",
+      "name": "Musasi-no",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51773",
+      "name": "KJ File",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:49819",
+      "name": "Cardfight!! Vanguard: will+Dress",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:49551",
+      "name": "Hanabi-chan: The Girl Who Popped Out of the Game World",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52814",
+      "name": "Nanashi Kaidan",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52162",
+      "name": "5-Okunen Button",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51862",
+      "name": "Xin Weiqi Shaonian",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:58604",
+      "name": "Youkoso Ninchishou Sekai e",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52337",
+      "name": "Sakuretsu! Amabie-hime.",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51839",
+      "name": "Iii Icecrin Double",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52815",
+      "name": "Ganbare! Choushuu-kun",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:53044",
+      "name": "Bo & To's Family 2nd Season",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56480",
+      "name": "DinoPowers",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56357",
+      "name": "Hero Circle 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:62121",
+      "name": "Yoshida Katsuko no Saritote Kurashi SDGs",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:60707",
+      "name": "Pleasant Goat and Big Big Wolf: The Great Rescue",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50602",
+      "name": "Spy x Family Part 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52976",
+      "name": "Berserk: The Golden Age Arc - Memorial Edition",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:30455",
+      "name": "KanColle Season 2: Let's Meet at Sea",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:48491",
+      "name": "Encouragement of Climb: Next Summit",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52381",
+      "name": "My Life After I Became a Dummy Head Mic One Morning",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50638",
+      "name": "Muv-Luv Alternative 2nd Season",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:46654",
+      "name": "IDOLiSH7 Third BEAT! Part 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:51986",
+      "name": "Pui Pui Molcar: Driving School",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:49179",
+      "name": "Reiwa no Di Gi Charat",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:50559",
+      "name": "Megaton Musashi Season 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:53907",
+      "name": "Tom and Jerry",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52460",
+      "name": "Duel Masters Win",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:53011",
+      "name": "Mameko Mamekichi's NEET Everyday Life",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52935",
+      "name": "Punirunes",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52964",
+      "name": "Calico Critters: Freya's Happy Diary",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:53320",
+      "name": "Chickip Dancers 2nd Season",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:52319",
+      "name": "Obake Zukan!",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:55660",
+      "name": "Secret Catch! Teenieping",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:53408",
+      "name": "I Love Me 2nd Season",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56274",
+      "name": "Mecard Ball Mega",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:57130",
+      "name": "Miniforce V Rangers",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:55838",
+      "name": "ZombieDumb 3",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:56411",
+      "name": "Maca and Roni 2",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:62558",
+      "name": "Koikeya SDGs Theater Suss & Tina Season 3",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    },
+    {
+      "id": "mal:62457",
+      "name": "Sigantamheomdae Dinoman",
+      "reason": "Original retained; no confirmed suitable improvement for the exact entry in this review"
+    }
+  ]
+}
