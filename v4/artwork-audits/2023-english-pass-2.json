@@ -1,0 +1,1678 @@
+{
+  "year": 2023,
+  "pass": 2,
+  "entriesReviewed": 173,
+  "replacements": 57,
+  "englishTitleReplacements": 46,
+  "higherResolutionEnglishUpgrades": 11,
+  "qualityPolicy": "Preserve native dimensions and identical decoded pixels. Use lossless WebP only when smaller, otherwise retain original bytes.",
+  "originalBytes": 18610676,
+  "bytes": 17696411,
+  "changes": [
+    {
+      "id": "mal:50608",
+      "name": "Tokyo Revengers: Christmas Showdown",
+      "season": "winter",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2006082/posters/6abfe60b13ac9.jpg",
+      "evidence": "/series/tokyo-revengers/seasons/official/2",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/50608-1505a26b49.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/50608-1505a26b49.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 195767,
+      "bytes": 195767,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1773/132313l.jpg"
+    },
+    {
+      "id": "mal:48417",
+      "name": "The Misfit of Demon King Academy Ⅱ",
+      "season": "winter",
+      "source": "Fanart season",
+      "upstreamPoster": "https://assets.fanart.tv/fanart/the-misfit-of-demon-king-academy-66e3e6899e77a.jpg",
+      "evidence": "English title with matching season/part key art or explicit season/arc label",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/48417-7177a95dff.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/48417-7177a95dff.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 1176978,
+      "bytes": 1176978,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1369/139553l.jpg"
+    },
+    {
+      "id": "mal:51105",
+      "name": "NieR:Automata Ver1.1a",
+      "season": "winter",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/1986726/posters/634e6788b4e7e.jpg",
+      "evidence": "/series/nierautomata/seasons/official/1",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/51105-af14c65546.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/51105-af14c65546.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 194167,
+      "bytes": 194167,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1669/150616l.jpg"
+    },
+    {
+      "id": "mal:52093",
+      "name": "Trigun Stampede",
+      "season": "winter",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2005836/posters/6962d0a8a3548.jpg",
+      "evidence": "/series/trigun-stampede/seasons/official/1",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/52093-7927d211cd.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/52093-7927d211cd.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 162816,
+      "bytes": 162816,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1426/129194l.jpg"
+    },
+    {
+      "id": "mal:50854",
+      "name": "Handyman Saitou in Another World",
+      "season": "winter",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/414845/posters/63bb39e932001.jpg",
+      "evidence": "/series/benriya-saitou-san-isekai-ni-iku",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/50854-084a51083c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/50854-084a51083c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 221352,
+      "bytes": 221352,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1805/132335l.jpg"
+    },
+    {
+      "id": "mal:49980",
+      "name": "Sugar Apple Fairy Tale",
+      "season": "winter",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/415138/posters/63c5d3aa2778e.jpg",
+      "evidence": "/series/sugar-apple-fairy-tale",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/49980-1f429b6a53.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/49980-1f429b6a53.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 194201,
+      "bytes": 194201,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1897/131300l.jpg"
+    },
+    {
+      "id": "mal:49154",
+      "name": "High Card",
+      "season": "winter",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/404525/posters/637dcd9455f66.jpg",
+      "evidence": "/series/high-card",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/49154-0222db5201.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/49154-0222db5201.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 200083,
+      "bytes": 200083,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1803/131345l.jpg"
+    },
+    {
+      "id": "mal:52826",
+      "name": "Tsurune - The Linking Shot -",
+      "season": "winter",
+      "source": "Fanart series",
+      "upstreamPoster": "https://assets.fanart.tv/fanart/tsurune-686bfc46e09db.jpg",
+      "evidence": "English title with matching season/part key art or explicit season/arc label",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/52826-74e7281253.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/52826-74e7281253.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 1418392,
+      "bytes": 1418392,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1803/132337l.jpg"
+    },
+    {
+      "id": "mal:49376",
+      "name": "\"Ippon\" again!",
+      "season": "winter",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/417570/posters/655de7aa8321f.jpg",
+      "evidence": "/series/mou-ippon",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/49376-6aab5184b3.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/49376-6aab5184b3.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 104877,
+      "bytes": 104877,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1039/131684l.jpg"
+    },
+    {
+      "id": "mal:53162",
+      "name": "Sorcerous Stabber Orphen -Chaos in Urbanrama-",
+      "season": "winter",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2035843/posters/643fe5e1c8f1c.jpg",
+      "evidence": "/series/sorcerous-stabber-orphen/seasons/official/3",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53162-016b1d9c8d.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53162-016b1d9c8d.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 197376,
+      "bytes": 197376,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1388/132318l.jpg"
+    },
+    {
+      "id": "mal:50284",
+      "name": "Technoroid: Overmind",
+      "season": "winter",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/412048/posters/63b5c5d557f94.jpg",
+      "evidence": "/series/technoroid",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/50284-83dab8937c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/50284-83dab8937c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 217529,
+      "bytes": 217529,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1439/132756l.jpg"
+    },
+    {
+      "id": "mal:53077",
+      "name": "Nijiyon Animation",
+      "season": "winter",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/425478/posters/662285a47597f.jpg",
+      "evidence": "/series/nijiyon",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53077-62de367511.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53077-62de367511.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 190556,
+      "bytes": 190556,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1977/135538l.jpg"
+    },
+    {
+      "id": "mal:53132",
+      "name": "UniteUp!",
+      "season": "winter",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/426861/posters/63b997b11d949.jpg",
+      "evidence": "/series/uniteup",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53132-7def0f4290.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53132-7def0f4290.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 255218,
+      "bytes": 255218,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1308/130458l.jpg"
+    },
+    {
+      "id": "mal:51940",
+      "name": "Me & Roboco",
+      "season": "winter",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/420682/posters/676950f555f66.jpg",
+      "evidence": "/series/boku-to-roboko",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/51940-a23d0b65da.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/51940-a23d0b65da.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 123547,
+      "bytes": 123547,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1986/134747l.jpg"
+    },
+    {
+      "id": "mal:48549",
+      "name": "Dr. Stone: New World",
+      "season": "spring",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/1913522/posters/647976b4607fa.jpg",
+      "evidence": "/series/dr-stone/seasons/official/3",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/48549-ee5a6f75c1.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/48549-ee5a6f75c1.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 242330,
+      "bytes": 242330,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1316/136268l.jpg"
+    },
+    {
+      "id": "mal:52830",
+      "name": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/423653/posters/641b3dee6615b.jpg",
+      "evidence": "/series/i-got-a-cheat-skill-in-another-world",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/52830-5d881ec914.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/52830-5d881ec914.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 214986,
+      "bytes": 214986,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1316/134327l.jpg"
+    },
+    {
+      "id": "mal:53613",
+      "name": "Dead Mount Death Play",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/427239/posters/642da89c2c1fc.jpg",
+      "evidence": "/series/dead-mount-death-play",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53613-199e253cfb.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53613-199e253cfb.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 232576,
+      "bytes": 232576,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1930/133758l.jpg"
+    },
+    {
+      "id": "mal:52955",
+      "name": "The Ancient Magus' Bride Season 2",
+      "season": "spring",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/1972660/posters/642edd7927a41.jpg",
+      "evidence": "/series/the-ancient-magus-bride/seasons/official/2",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/52955-ae1bc9b680.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/52955-ae1bc9b680.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 149621,
+      "bytes": 149621,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1532/135155l.jpg"
+    },
+    {
+      "id": "mal:52092",
+      "name": "My Home Hero",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/421452/posters/6413b7326aacb.jpg",
+      "evidence": "/series/my-home-hero",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/52092-0e369ed025.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/52092-0e369ed025.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 138893,
+      "bytes": 138893,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1525/132959l.jpg"
+    },
+    {
+      "id": "mal:53199",
+      "name": "Mobile Suit Gundam: The Witch from Mercury Season 2",
+      "season": "spring",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/1992436/posters/6498e40642a87.jpg",
+      "evidence": "/series/mobile-suit-gundam-the-witch-from-mercury/seasons/official/1",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53199-763ffb4a79.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53199-763ffb4a79.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 267451,
+      "bytes": 267451,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1023/134768l.jpg"
+    },
+    {
+      "id": "mal:48981",
+      "name": "Magical Destroyers",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/402893/posters/653adfb8effce.jpg",
+      "evidence": "/series/magical-girl-destroyers",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/48981-2ac7b2b4e9.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/48981-2ac7b2b4e9.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 256731,
+      "bytes": 256731,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1203/134079l.jpg"
+    },
+    {
+      "id": "mal:52081",
+      "name": "Otaku Elf",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/421273/posters/643b7a93d00e4.jpg",
+      "evidence": "/series/edomae-elf",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/52081-17710c8e12.webp",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/52081-17710c8e12.webp",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "lossless WebP",
+      "originalBytes": 1323529,
+      "bytes": 760716,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1171/133777l.jpg"
+    },
+    {
+      "id": "mal:54259",
+      "name": "Rokudo's Bad Girls",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/429895/posters/6441446c90eab.jpg",
+      "evidence": "/series/rokudou-no-onna-tachi",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54259-7920d82767.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54259-7920d82767.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 266348,
+      "bytes": 266348,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1933/134709l.jpg"
+    },
+    {
+      "id": "mal:53163",
+      "name": "Too Cute Crisis",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/425341/posters/643ac1967b710.jpg",
+      "evidence": "/series/kawaisugi-crisis",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53163-e6710f0253.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53163-e6710f0253.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 186414,
+      "bytes": 186414,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1332/134658l.jpg"
+    },
+    {
+      "id": "mal:51139",
+      "name": "Kizuna no Allele",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/427074/posters/653ada1dd0b4e.jpg",
+      "evidence": "/series/kizuna-no-allele",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/51139-f3c1a0413c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/51139-f3c1a0413c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 182765,
+      "bytes": 182765,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1632/133752l.jpg"
+    },
+    {
+      "id": "mal:53097",
+      "name": "Tokyo Mew Mew New ♡ 2nd Season",
+      "season": "spring",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/397280/posters/643ab5d8085f6.jpg",
+      "evidence": "/series/tokyo-mew-mew-new",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53097-26cbd569cf.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53097-26cbd569cf.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 250212,
+      "bytes": 250212,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1274/133807l.jpg"
+    },
+    {
+      "id": "mal:51179",
+      "name": "Mushoku Tensei: Jobless Reincarnation Season 2",
+      "season": "summer",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2065589/posters/6a4c04a1d90f4.jpg",
+      "evidence": "/series/jobless-reincarnation-it-will-be-all-out-if-i-go-to-another-world/seasons/official/2",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/51179-5562af7eb0.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/51179-5562af7eb0.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 296236,
+      "bytes": 296236,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1898/138005l.jpg"
+    },
+    {
+      "id": "mal:51552",
+      "name": "My Happy Marriage",
+      "season": "summer",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/1993671/posters/674ca13f90ca8.jpg",
+      "evidence": "/series/watashi-no-shiawase-na-kekkon/seasons/official/1",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/51552-9ce7d25dfc.webp",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/51552-9ce7d25dfc.webp",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "lossless WebP",
+      "originalBytes": 950950,
+      "bytes": 599498,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1147/122444l.jpg"
+    },
+    {
+      "id": "mal:53050",
+      "name": "Rent-a-Girlfriend Season 3",
+      "season": "summer",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2020252/posters/69934cfebba4d.jpg",
+      "evidence": "/series/rental-girlfriend/seasons/official/3",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53050-4131bfe17b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53050-4131bfe17b.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 180270,
+      "bytes": 180270,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1696/136634l.jpg"
+    },
+    {
+      "id": "mal:54790",
+      "name": "Undead Murder Farce",
+      "season": "summer",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/432748/posters/64ef1a53240db.jpg",
+      "evidence": "/series/undead-girl-murder-farce",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54790-d1016f2c61.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54790-d1016f2c61.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 155333,
+      "bytes": 155333,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1946/136661l.jpg"
+    },
+    {
+      "id": "mal:53200",
+      "name": "The Devil is a Part-Timer! Season 2 Part 2",
+      "season": "summer",
+      "source": "Fanart season",
+      "upstreamPoster": "https://assets.fanart.tv/fanart/the-devil-is-a-part-timer-65055559cb592.jpg",
+      "evidence": "English title with matching season/part key art or explicit season/arc label",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53200-4e3ac8d058.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53200-4e3ac8d058.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 590651,
+      "bytes": 590651,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1392/136670l.jpg"
+    },
+    {
+      "id": "mal:49858",
+      "name": "The Duke of Death and His Maid Season 2",
+      "season": "summer",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/398555/posters/64aba05ef2d2e.jpg",
+      "evidence": "/series/the-duke-of-death-and-his-maid",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/49858-0d7695d50c.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/49858-0d7695d50c.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 151328,
+      "bytes": 151328,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1078/136947l.jpg"
+    },
+    {
+      "id": "mal:53026",
+      "name": "Synduality: Noir",
+      "season": "summer",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/424779/posters/66218fee89f81.jpg",
+      "evidence": "/series/synduality",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53026-9f932ff00e.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53026-9f932ff00e.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 210955,
+      "bytes": 210955,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1464/134806l.jpg"
+    },
+    {
+      "id": "mal:54883",
+      "name": "Malevolent Spirits: Mononogatari 2nd Season",
+      "season": "summer",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/412626/posters/6517e2d353f5b.jpg",
+      "evidence": "/series/mononogatari",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54883-d1151ce40b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54883-d1151ce40b.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 172886,
+      "bytes": 172886,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1111/135927l.jpg"
+    },
+    {
+      "id": "mal:51304",
+      "name": "FLCL: Grunge",
+      "season": "summer",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/1990553/posters/651bb1487f9e4.jpg",
+      "evidence": "/series/flcl/seasons/official/4",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/51304-96d07da091.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/51304-96d07da091.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 201388,
+      "bytes": 201388,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1330/121527l.jpg"
+    },
+    {
+      "id": "mal:55166",
+      "name": "Theatre of Darkness: Yamishibai 11",
+      "season": "summer",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2070439/posters/6a85d7d329eae.jpg",
+      "evidence": "/series/yami-shibai-japanese-ghost-stories/seasons/official/11",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/55166-d7c87fa25b.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/55166-d7c87fa25b.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 523565,
+      "bytes": 523565,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1375/135625l.jpg"
+    },
+    {
+      "id": "mal:54595",
+      "name": "The Eminence in Shadow Season 2",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2048933/posters/653c5458a2f1f.jpg",
+      "evidence": "/series/kage-no-jitsuryokusha-ni-naritakute/seasons/official/2",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54595-08f2075cab.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54595-08f2075cab.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 326343,
+      "bytes": 326343,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1938/138295l.jpg"
+    },
+    {
+      "id": "mal:52347",
+      "name": "Shangri-La Frontier",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2007795/posters/69a083fdb4f4f.jpg",
+      "evidence": "/series/shangri-la-frontier/seasons/official/1",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/52347-c4b5f0826d.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/52347-c4b5f0826d.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 248391,
+      "bytes": 248391,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1500/139931l.jpg"
+    },
+    {
+      "id": "mal:54918",
+      "name": "Tokyo Revengers: Tenjiku Arc",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2056834/posters/6abfe642e8fe6.jpg",
+      "evidence": "/series/tokyo-revengers/seasons/official/3",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54918-53bae0e585.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54918-53bae0e585.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 162788,
+      "bytes": 162788,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1853/139843l.jpg"
+    },
+    {
+      "id": "mal:53439",
+      "name": "Berserk of Gluttony",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/426530/posters/6916669eb8a3b.jpg",
+      "evidence": "/series/boushoku-no-berserk",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53439-90df38e197.png",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53439-90df38e197.png",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 984327,
+      "bytes": 984327,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1951/138462l.jpg"
+    },
+    {
+      "id": "mal:50184",
+      "name": "The Demon Sword Master of Excalibur Academy",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/412076/posters/651bf9aab0744.jpg",
+      "evidence": "/series/seiken-gakuin-no-makentsukai",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/50184-e5bdbf0c76.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/50184-e5bdbf0c76.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 253298,
+      "bytes": 253298,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1506/138529l.jpg"
+    },
+    {
+      "id": "mal:50664",
+      "name": "The Faraway Paladin: The Lord of the Rust Mountains",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2058829/posters/6517e8fc96804.jpg",
+      "evidence": "/series/the-faraway-paladin/seasons/official/2",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/50664-788b2ed5ff.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/50664-788b2ed5ff.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 248872,
+      "bytes": 248872,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1031/138515l.jpg"
+    },
+    {
+      "id": "mal:54743",
+      "name": "Dead Mount Death Play Part 2",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/427239/posters/65243047b48ea.jpg",
+      "evidence": "/series/dead-mount-death-play",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54743-419b479429.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54743-419b479429.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 266756,
+      "bytes": 266756,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1005/139809l.jpg"
+    },
+    {
+      "id": "mal:52934",
+      "name": "I'm Giving the Disgraced Noble Lady I Rescued a Crash Course in Naughtiness",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/424116/posters/652646ac3a739.jpg",
+      "evidence": "/series/konyaku-haki-sareta-reijou-o-hirotta-ore-ga-ikenai-koto-o-oshiekomu",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/52934-7280dcadba.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/52934-7280dcadba.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 221606,
+      "bytes": 221606,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1720/139131l.jpg"
+    },
+    {
+      "id": "mal:53040",
+      "name": "Girlfriend, Girlfriend Season 2",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2020070/posters/64d0f33ac9894.jpg",
+      "evidence": "/series/she-is-also-my-girlfriend/seasons/official/2",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53040-08ffad7d3f.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53040-08ffad7d3f.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 201153,
+      "bytes": 201153,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1063/137100l.jpg"
+    },
+    {
+      "id": "mal:55742",
+      "name": "The Ancient Magus' Bride Season 2 Part 2",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/1972660/posters/6517ec57ef1f1.jpg",
+      "evidence": "/series/the-ancient-magus-bride/seasons/official/2",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/55742-6286f2c6ec.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/55742-6286f2c6ec.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 233071,
+      "bytes": 233071,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1576/153341l.jpg"
+    },
+    {
+      "id": "mal:51794",
+      "name": "The Seven Deadly Sins: Four Knights of the Apocalypse",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/420018/posters/6563b7e430855.jpg",
+      "evidence": "/series/mokushiroku-no-yon-kishi",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/51794-ce7af443ec.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/51794-ce7af443ec.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 633296,
+      "bytes": 633296,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1229/141256l.jpg"
+    },
+    {
+      "id": "mal:53237",
+      "name": "Shy",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/425474/posters/649d7042f323e.jpg",
+      "evidence": "/series/shy",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53237-dd2f432ea1.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53237-dd2f432ea1.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 180739,
+      "bytes": 180739,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1114/136742l.jpg"
+    },
+    {
+      "id": "mal:56425",
+      "name": "After-School Hanako-kun",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/438685/posters/64e7faf6a0959.jpg",
+      "evidence": "/series/after-school-hanako-kun",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/56425-91349515f0.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/56425-91349515f0.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 140905,
+      "bytes": 140905,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1530/138031l.jpg"
+    },
+    {
+      "id": "mal:55310",
+      "name": "My New Boss Is Goofy",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/434982/posters/652e052378cce.jpg",
+      "evidence": "/series/atarashii-joushi-wa-do-tennen",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/55310-0af05a19d6.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/55310-0af05a19d6.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 188245,
+      "bytes": 188245,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1630/138388l.jpg"
+    },
+    {
+      "id": "mal:54301",
+      "name": "Overtake!",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2042627/posters/6584e73beeca8.jpg",
+      "evidence": "/series/overtake/seasons/official/1",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54301-f73f9df085.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54301-f73f9df085.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 172496,
+      "bytes": 172496,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1487/139955l.jpg"
+    },
+    {
+      "id": "mal:53881",
+      "name": "Arknights: Perish in Frost",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/2035304/posters/6446a7ddb65ae.jpg",
+      "evidence": "/series/arknights-prelude-to-dawn/seasons/official/2",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/53881-e51c3cd0fc.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/53881-e51c3cd0fc.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 133979,
+      "bytes": 133979,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1593/138601l.jpg"
+    },
+    {
+      "id": "mal:54616",
+      "name": "I Shall Survive Using Potions!",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/431495/posters/6516c1d7c701c.jpg",
+      "evidence": "/series/potion-danomi-de-ikinobimasu",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54616-094b46a121.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54616-094b46a121.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 169593,
+      "bytes": 169593,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1182/138184l.jpg"
+    },
+    {
+      "id": "mal:51305",
+      "name": "FLCL: Shoegaze",
+      "season": "fall",
+      "source": "TVDB season",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/season/1990554/posters/651db0b10b77b.jpg",
+      "evidence": "/series/flcl/seasons/official/5",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/51305-76d6208a9a.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/51305-76d6208a9a.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 122495,
+      "bytes": 122495,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1540/121528l.jpg"
+    },
+    {
+      "id": "mal:54294",
+      "name": "Dog Signal",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/429985/posters/6542dfb7b16c5.jpg",
+      "evidence": "/series/dog-signal",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/54294-fc24444197.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/54294-fc24444197.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 198191,
+      "bytes": 198191,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1507/139161l.jpg"
+    },
+    {
+      "id": "mal:56566",
+      "name": "Beyblade X",
+      "season": "fall",
+      "source": "TVDB series",
+      "upstreamPoster": "https://artworks.thetvdb.com/banners/v4/series/435020/posters/66e4618a199fe.jpg",
+      "evidence": "/series/beyblade-x",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/56566-24ada429dc.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/56566-24ada429dc.jpg",
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 215174,
+      "bytes": 215174,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1394/145458l.jpg"
+    },
+    {
+      "id": "mal:55775",
+      "name": "Kizuna no Allele Season 2",
+      "season": "fall",
+      "source": "Fanart series",
+      "upstreamPoster": "https://assets.fanart.tv/fanart/kizuna-no-allele-6548bddf77101.jpg",
+      "evidence": "English title with matching season/part key art or explicit season/arc label",
+      "file": "v4/anime-archive-snapshots/posters/2023-native/55775-ef7a367b14.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2023-native/55775-ef7a367b14.jpg",
+      "dimensions": [
+        1000,
+        1426
+      ],
+      "encoding": "original bytes",
+      "originalBytes": 1310681,
+      "bytes": 1310681,
+      "pixelIdentical": true,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1346/138036l.jpg"
+    }
+  ],
+  "retained": [
+    {
+      "id": "mal:50330",
+      "name": "Bungo Stray Dogs 4",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:53111",
+      "name": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:51252",
+      "name": "Spy Classroom",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:51495",
+      "name": "The Fruit of Evolution: Before I Knew It, My Life Had It Made Season 2",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:53179",
+      "name": "Giant Beasts of Ars",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:48441",
+      "name": "The Legend of Heroes: Trails of Cold Steel - Northern War",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:51586",
+      "name": "D4DJ All Mix",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:53716",
+      "name": "Soaring Sky! Pretty Cure",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:49820",
+      "name": "Cardfight!! Vanguard: will+Dress Season 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53424",
+      "name": "Flaglia: Natsuyasumi no Monogatari",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53231",
+      "name": "KJ File 2nd Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53655",
+      "name": "Yomawari Neko",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57185",
+      "name": "Heart Cocktail Colorful: Haru-hen",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56266",
+      "name": "Super Wings: Super Pet Adventures",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56479",
+      "name": "Cricket Pang Season 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56483",
+      "name": "The Curious World of Linda 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56409",
+      "name": "Ppungppungppangppang Bubumaen",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56359",
+      "name": "Nae Chingu Baninbaneo",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:60708",
+      "name": "Pleasant Goat and Big Big Wolf: The Season Towns",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:62449",
+      "name": "Tobot: Daedosiui Yeongungdeul",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:52034",
+      "name": "[Oshi No Ko]",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:45486",
+      "name": "Kuma Kuma Kuma Bear Punch!",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:50002",
+      "name": "Edens Zero Season 2",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:51614",
+      "name": "Ao no Orchestra",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53876",
+      "name": "Pokémon Horizons: The Series",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:51536",
+      "name": "The iDOLM@STER Cinderella Girls: U149",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53698",
+      "name": "Stella of the Theater: World Dai Star",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54738",
+      "name": "Sorcerous Stabber Orphen -Doom of Dragon's Sanctuary-",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:51415",
+      "name": "Opus.COLORs",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:52614",
+      "name": "MIX Season 2",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:54040",
+      "name": "Run For Money: The Great Mission",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54644",
+      "name": "Chibi Godzilla Raids Again",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54933",
+      "name": "Denden no Dennou Densha",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54630",
+      "name": "Bosanimal",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54781",
+      "name": "YouTuNya",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54762",
+      "name": "Duel Masters Win: Duel Wars-hen",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54216",
+      "name": "Gunma-chan Season 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:55305",
+      "name": "Bastions",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57357",
+      "name": "Shuwawan!",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:55047",
+      "name": "Sinbi Apartment: Ghost Ball Zero",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:55020",
+      "name": "Go! Go! Vehicle Zoo",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:55195",
+      "name": "Mameko Mamekichi's NEET Everyday Life 2nd Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54848",
+      "name": "Sakuretsu! Amabie-hime. Season 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53514",
+      "name": "Oshiri Tantei 7th Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56575",
+      "name": "Metal Cardbot",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56358",
+      "name": "Komi Witch Lara",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56267",
+      "name": "Charging Topspinner",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56354",
+      "name": "Code Name X",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56308",
+      "name": "Hello Carbot Season 13",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56475",
+      "name": "Nabiui Moheom",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56476",
+      "name": "Pantie Hero",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:60091",
+      "name": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume\"",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56477",
+      "name": "Yellow Muzi & Friends",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:62177",
+      "name": "Eomma Katuri (TV) 5th Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53998",
+      "name": "Bleach: Thousand-Year Blood War - The Separation",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:54898",
+      "name": "Bungo Stray Dogs 5",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:51498",
+      "name": "Masamune-kun's Revenge R",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:51020",
+      "name": "Helck",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:54842",
+      "name": "Sugar Apple Fairy Tale Part 2",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:54947",
+      "name": "Spy Classroom Season 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53426",
+      "name": "Hyakushou Kizoku",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:52079",
+      "name": "Cardfight!! Vanguard: will+Dress Season 3",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54854",
+      "name": "Shadowverse Flame: Seven Shadows-hen",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56105",
+      "name": "Nanashi Kaidan 2nd Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54847",
+      "name": "Ikimono-san",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57186",
+      "name": "Heart Cocktail Colorful: Natsu-hen",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:55948",
+      "name": "Sylvanian Families: Freya no Go for Dream!",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56674",
+      "name": "Balala The Fairies: Star Fate Butterfly Awakening",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56916",
+      "name": "Rainbow Bubblegem",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57117",
+      "name": "Dinoster",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56909",
+      "name": "Porong Porong Pororo 8",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56481",
+      "name": "Dino Powers 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56572",
+      "name": "Supertrons",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56574",
+      "name": "Space Donguibogam 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:60515",
+      "name": "Bawang Long Lei Qi",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:62559",
+      "name": "Koikeya SDGs Theater Suss & Tina Season 4",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:60709",
+      "name": "Pleasant Goat and Big Big Wolf: Mysterious Ocean Adventure",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:62267",
+      "name": "Color Leon",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:62450",
+      "name": "Tobot: Daedosiui Yeongungdeul Part 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:62458",
+      "name": "Sigantamheomdae Dinoman 2nd Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:55644",
+      "name": "Dr. Stone: New World Part 2",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:52990",
+      "name": "Our Dating Story: The Experienced You and The Inexperienced Me",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53300",
+      "name": "A Girl & Her Guard Dog",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:53526",
+      "name": "Umamusume: Pretty Derby Season 3",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:54798",
+      "name": "KamiErabi GOD.app",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:53633",
+      "name": "Bullbuster",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:54858",
+      "name": "HYPNOSISMIC -Division Rap Battle- Rhyme Anima PLUS",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:42385",
+      "name": "The iDOLM@STER Million Live!",
+      "reason": "Original already has a readable English title"
+    },
+    {
+      "id": "mal:44583",
+      "name": "Rail Romanesque 2",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:54638",
+      "name": "Kawagoe Boys Sing -Now or Never-",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:44081",
+      "name": "B-Project: Passion*Love Call",
+      "reason": "No verified English poster for this exact season/part; keep original"
+    },
+    {
+      "id": "mal:54914",
+      "name": "Bikkurimen",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56588",
+      "name": "Ochibi-san",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56487",
+      "name": "Matsuinu",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56997",
+      "name": "Sumikko Gurashi: Sorairo no Mainichi",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56677",
+      "name": "Saekomdalkom Catch! Tiniping",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56505",
+      "name": "Shinobanai! Crypto Ninja Sakuya",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57436",
+      "name": "Heart Cocktail Colorful: Fuyu-hen",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57132",
+      "name": "Hero Inside",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56504",
+      "name": "Chickip Dancers 3rd Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56986",
+      "name": "Riseman",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57077",
+      "name": "Totonoe! Sakuma-kun by &sauna",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:50995",
+      "name": "Zenryoku Usagi (2023)",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57006",
+      "name": "Sinbi Apartment: Ghost Ball Zero - Du Beonjjae Iyagi",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56485",
+      "name": "Shasha and Milo",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56484",
+      "name": "Cabeon",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:56892",
+      "name": "Kkomimanyeo Lara Season 2",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57131",
+      "name": "Choeganggyeongchal Miniforce",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57106",
+      "name": "Hello Carbot Season 14",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57218",
+      "name": "Geomeongsupeul Jikyeola! Birdy Friends",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57337",
+      "name": "Mythteria 2nd Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57598",
+      "name": "Maca and Roni 3",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:57952",
+      "name": "Hero of Robots 2nd Season",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:60092",
+      "name": "Taka no Tsume Gaiden \"Himitsu Kyuusha: Uma no Hizume - Grand Prix\"",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:61187",
+      "name": "Mice Media: Lessons in Internet Literacy",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    },
+    {
+      "id": "mal:62451",
+      "name": "Tobot: Daedosiui Yeongungdeul Part 3",
+      "reason": "No verified suitable finished English poster found in this pass; keep original"
+    }
+  ]
+}
