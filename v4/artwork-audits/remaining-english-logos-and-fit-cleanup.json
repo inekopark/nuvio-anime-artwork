@@ -1,0 +1,1369 @@
+{
+  "entries": 4973,
+  "reviewed": 46,
+  "blueRowsReviewed": 39,
+  "fitCandidatesReviewed": 9,
+  "fitRecordsAudited": 376,
+  "replacements": 22,
+  "finishedPosters": 16,
+  "logoComposites": 6,
+  "plainTextReplaced": 19,
+  "fitCorrected": 4,
+  "remainingTop100PlainText": 20,
+  "malReplaced": 0,
+  "remainingMAL": 1803,
+  "changes": [
+    {
+      "id": "mal:364",
+      "name": "Gallery Fake",
+      "year": 2005,
+      "season": "winter",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/seasons/173111-1.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2005-english-composites/364-6480d24244.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/364-dfa47f1aed.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/364-dfa47f1aed.jpg",
+      "bytes": 54811,
+      "dimensions": [
+        400,
+        578
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:942",
+      "name": "The Good Witch Of The West",
+      "year": 2006,
+      "season": "spring",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/80445-2.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2006-english-composites/942-72ef9e9389.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/942-4358953ca4.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/942-4358953ca4.jpg",
+      "bytes": 491671,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:2595",
+      "name": "D.C.II: Da Capo II",
+      "year": 2007,
+      "season": "fall",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/seasons/84187-1.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2007-english-composites/2595-1bfeb5f7fc.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/2595-df5c4c3514.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/2595-df5c4c3514.jpg",
+      "bytes": 124196,
+      "dimensions": [
+        400,
+        578
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:5485",
+      "name": "Mazinger Edition Z: The Impact!",
+      "year": 2009,
+      "season": "spring",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/88151-3.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2009-english-composites/5485-c689254c5c.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/5485-d654cba81f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/5485-d654cba81f.jpg",
+      "bytes": 323471,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:36993",
+      "name": "GGO Football",
+      "year": 2010,
+      "season": "summer",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/345917-2.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2010-english-composites/36993-5d5e9120ac.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/36993-53a5624b54.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/36993-53a5624b54.jpg",
+      "bytes": 160328,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:8426",
+      "name": "Wandering Son",
+      "year": 2011,
+      "season": "winter",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/221281-2.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2011-english-composites/8426-7095170ab2.webp",
+      "previousSource": "Kitsu + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/8426-45e94b4b21.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/8426-45e94b4b21.jpg",
+      "bytes": 487032,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:16668",
+      "name": "Valvrave the Liberator",
+      "year": 2013,
+      "season": "spring",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/268289-6.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2013-english-composites/16668-9c0451f1ef.webp",
+      "previousSource": "Kitsu + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/16668-a6b092784a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/16668-a6b092784a.jpg",
+      "bytes": 439410,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:20047",
+      "name": "Sakura Trick",
+      "year": 2014,
+      "season": "winter",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/275576/posters/6073bef37aa2e.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2014-english-composites/20047-d99398e7db.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/20047-25c8e9033f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/20047-25c8e9033f.jpg",
+      "bytes": 143392,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:28249",
+      "name": "The Heroic Legend of Arslan",
+      "year": 2015,
+      "season": "spring",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/seasons/291630-1-2.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2015-english-composites/28249-0b03ef4fb9.webp",
+      "previousSource": "Kitsu + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/28249-f30ba43fc2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/28249-f30ba43fc2.jpg",
+      "bytes": 142679,
+      "dimensions": [
+        400,
+        578
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:28423",
+      "name": "RIN-NE",
+      "year": 2015,
+      "season": "spring",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/289903-1.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2015-english-composites/28423-0f50043940.webp",
+      "previousSource": "Kitsu + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/28423-195d9c56cb.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/28423-195d9c56cb.jpg",
+      "bytes": 369647,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:31821",
+      "name": "The Heroic Legend of Arslan: Dust Storm Dance",
+      "year": 2016,
+      "season": "summer",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/642041/posters/6305488fa94e4.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2016-english-composites/31821-a92270203f.webp",
+      "previousSource": "Kitsu + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/31821-2ec4a43df7.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/31821-2ec4a43df7.jpg",
+      "bytes": 190123,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:36023",
+      "name": "Persona 5 the Animation",
+      "year": 2018,
+      "season": "spring",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/344315-13.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2018-english-composites/36023-773ccb3790.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/36023-baccaa11a5.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/36023-baccaa11a5.jpg",
+      "bytes": 288619,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:40359",
+      "name": "Ikebukuro West Gate Park",
+      "year": 2020,
+      "season": "fall",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/series/381769/posters/5f031c205f91a.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/english-auto-2026-composites/40359-907eba35ea.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/40359-110f17223c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/40359-110f17223c.jpg",
+      "bytes": 420767,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:411",
+      "name": "Gun x Sword",
+      "year": 2005,
+      "season": "summer",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/16073/posters/6a037278bc713.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2026-and-logo-cleanup-composites/411-df1cbe14ea.webp",
+      "previousSource": "AniList + Fanart.tv logo",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/411-76c3e1f3ae.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/411-76c3e1f3ae.jpg",
+      "bytes": 137790,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:15605",
+      "name": "Brothers Conflict",
+      "year": 2013,
+      "season": "summer",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/seasons/270059-1-2.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2013-english-composites/15605-bf6a3f00ea.webp",
+      "previousSource": "AniList + Fanart.tv logo",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/15605-b571b86882.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/15605-b571b86882.jpg",
+      "bytes": 149551,
+      "dimensions": [
+        400,
+        578
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:34176",
+      "name": "Grimoire of Zero",
+      "year": 2017,
+      "season": "spring",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/posters/317828-4.jpg",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2017-english-composites/34176-8f334b851d.webp",
+      "previousSource": "AniList + Fanart.tv logo",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/34176-dd7988e2d2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup/34176-dd7988e2d2.jpg",
+      "bytes": 498215,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Finished English poster visually matched to the correct series and season; portrait framing checked"
+    },
+    {
+      "id": "mal:1316",
+      "name": "Idaten Jump",
+      "year": 2005,
+      "season": "fall",
+      "source": "Kitsu + Fanart.tv logo",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/1180/original.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/idaten-jump-5f6cdccf0c90a.png",
+      "seasonLabel": "",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2005-english-composites/1316-238c06c882.webp",
+      "previousSource": "Kitsu + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/1316-d9b27fca9d.webp",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/1316-d9b27fca9d.webp",
+      "bytes": 295434,
+      "dimensions": [
+        400,
+        600
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Verified base English logo with only the correct sequel/arc label below it"
+    },
+    {
+      "id": "mal:3627",
+      "name": "D.C.II S.S.: Da Capo II Second Season",
+      "year": 2008,
+      "season": "spring",
+      "source": "AniList + Fanart.tv logo",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3627-wbFO19SGqK9e.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/da-capo-5c0da1e0d7774.png",
+      "seasonLabel": "II: Season 2",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2008-english-composites/3627-f562704c95.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/3627-cbd6f9f722.webp",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/3627-cbd6f9f722.webp",
+      "bytes": 286976,
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Verified base English logo with only the correct sequel/arc label below it"
+    },
+    {
+      "id": "mal:8217",
+      "name": "Jewelpet Twinkle☆",
+      "year": 2010,
+      "season": "spring",
+      "source": "AniList + Fanart.tv logo",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx8217-0AdC5k7zWMwu.png",
+      "sourceLogo": "https://assets.fanart.tv/fanart/jewelpet-5cad58a33b3bf.png",
+      "seasonLabel": "Twinkle: Season 2",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2010-english-composites/8217-4f3aff77f7.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/8217-cd7f465208.webp",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/8217-cd7f465208.webp",
+      "bytes": 396812,
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Verified base English logo with only the correct sequel/arc label below it"
+    },
+    {
+      "id": "mal:35843",
+      "name": "Gintama. Slip Arc",
+      "year": 2017,
+      "season": "fall",
+      "source": "AniList + Fanart.tv logo",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99714-0pCKHe4XYIz7.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/gintama-5c75b5152ff67.png",
+      "seasonLabel": "Slip Arc",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2017-english-composites/35843-84d4a5c289.webp",
+      "previousSource": "AniList + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/35843-6e7278cad2.webp",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/35843-6e7278cad2.webp",
+      "bytes": 431588,
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Verified base English logo with only the correct sequel/arc label below it"
+    },
+    {
+      "id": "mal:36838",
+      "name": "Gintama. Silver Soul Arc",
+      "year": 2018,
+      "season": "winter",
+      "source": "Kitsu + Fanart.tv logo",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/14095/original.png",
+      "sourceLogo": "https://assets.fanart.tv/fanart/gintama-5c75b5152ff67.png",
+      "seasonLabel": "Silver Soul Arc: Part 1",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2018-english-composites/36838-65421afafd.webp",
+      "previousSource": "Kitsu + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/36838-8dc8b9129f.webp",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/36838-8dc8b9129f.webp",
+      "bytes": 1136574,
+      "dimensions": [
+        906,
+        1359
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Verified base English logo with only the correct sequel/arc label below it"
+    },
+    {
+      "id": "mal:36999",
+      "name": "Zoku Owarimonogatari",
+      "year": 2019,
+      "season": "spring",
+      "source": "Kitsu + Fanart.tv logo",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/42279/original.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/monogatari-series-5c77ab718083a.png",
+      "seasonLabel": "Zoku Owarimonogatari",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/english-auto-2026-composites/36999-5f9344a1c9.webp",
+      "previousSource": "Kitsu + title text",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/36999-2b09484621.webp",
+      "file": "v4/anime-archive-snapshots/posters/remaining-logo-fit-cleanup-composites/36999-2b09484621.webp",
+      "bytes": 1189842,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Verified base English logo with only the correct sequel/arc label below it"
+    }
+  ],
+  "retained": [
+    {
+      "id": "mal:612",
+      "name": "PetoPeto-san",
+      "year": 2005,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2005-english-composites/612-df36b14b13.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:1454",
+      "name": "Kemonozume",
+      "year": 2006,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2006-english-composites/1454-ca3ee496d3.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:990",
+      "name": "Kamisama Kazoku",
+      "year": 2006,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2006-english-composites/990-21ad200ba4.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:941",
+      "name": "Renkin San-kyuu Magical? Pokaan",
+      "year": 2006,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2006-english-composites/941-eceac66926.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:1516",
+      "name": "Kirarin Revolution",
+      "year": 2006,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2006-english-composites/1516-fe77084bc4.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:2166",
+      "name": "Dojin Work",
+      "year": 2007,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2007-english-composites/2166-a0cce8981d.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:5420",
+      "name": "The Beast Player Erin",
+      "year": 2009,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2009-english-composites/5420-d3751bfaa6.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:4657",
+      "name": "Arad Senki: Slap Up Party",
+      "year": 2009,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2009-english-composites/4657-53cc494eba.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:9346",
+      "name": "Battle Spirits: Brave",
+      "year": 2010,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2010-english-composites/9346-2c6eb785b3.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:7793",
+      "name": "Ring ni Kakero 1: Shadow-hen",
+      "year": 2010,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2010-english-composites/7793-1c0981cb16.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:9330",
+      "name": "Dragon Crisis!",
+      "year": 2011,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2011-english-composites/9330-2d592c0d37.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:9736",
+      "name": "Astarotte's Toy",
+      "year": 2011,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2011-english-composites/9736-59000f49c1.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:9510",
+      "name": "Mitsudomoe Zouryouchuu!",
+      "year": 2011,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2011-english-composites/9510-a193d61f6e.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:13663",
+      "name": "To LOVE Ru Darkness",
+      "year": 2012,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/13663-3e20600c6f.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:12119",
+      "name": "A Summer-Colored Miracle",
+      "year": 2012,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2012-english-composites/12119-ef26f57802.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:15751",
+      "name": "Senyuu.",
+      "year": 2013,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2013-english-composites/15751-094f8a07c2.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:18295",
+      "name": "Valvrave the Liberator 2nd Season",
+      "year": 2013,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2013-english-composites/18295-45ef7297c5.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:24873",
+      "name": "Unlimited Fafnir",
+      "year": 2015,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2015-english-composites/24873-9309b226a2.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:35928",
+      "name": "Devils' Line",
+      "year": 2018,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2018-english-composites/35928-4342ca98ee.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:36864",
+      "name": "My Sweet Tyrant",
+      "year": 2018,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2018-english-composites/36864-5a40c4a133.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:2923",
+      "name": "Shugo Chara!",
+      "year": 2007,
+      "previousSource": "AniList + Fanart.tv logo",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2007-english-composites/2923-f3f7558b8a.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:1932",
+      "name": "Yes! Precure 5",
+      "year": 2007,
+      "previousSource": "AniList + Fanart.tv logo",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2007-english-composites/1932-9aba36100d.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:8277",
+      "name": "Samurai Girls",
+      "year": 2010,
+      "previousSource": "Kitsu + Fanart.tv logo",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2010-english-composites/8277-adefec50f2.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    },
+    {
+      "id": "mal:58929",
+      "name": "The Ghost in the Shell",
+      "year": 2026,
+      "previousSource": "AniList + Fanart.tv logo",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2026-and-logo-cleanup-composites/58929-240ba2c280.webp",
+      "reason": "No sufficiently confident English logo/poster and exact-season improvement found; current poster retained"
+    }
+  ],
+  "summaries": [
+    {
+      "key": "fall_2005",
+      "year": 2005,
+      "season": "fall",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2005.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2006",
+      "year": 2006,
+      "season": "fall",
+      "entries": 58,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2006.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2007",
+      "year": 2007,
+      "season": "fall",
+      "entries": 48,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2007.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2008",
+      "year": 2008,
+      "season": "fall",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2008.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2009",
+      "year": 2009,
+      "season": "fall",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2009.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2010",
+      "year": 2010,
+      "season": "fall",
+      "entries": 41,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2010.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2011",
+      "year": 2011,
+      "season": "fall",
+      "entries": 46,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2011.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2012",
+      "year": 2012,
+      "season": "fall",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2013",
+      "year": 2013,
+      "season": "fall",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2013.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2014",
+      "year": 2014,
+      "season": "fall",
+      "entries": 61,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2015",
+      "year": 2015,
+      "season": "fall",
+      "entries": 71,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2016",
+      "year": 2016,
+      "season": "fall",
+      "entries": 82,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2017",
+      "year": 2017,
+      "season": "fall",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2017.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2018",
+      "year": 2018,
+      "season": "fall",
+      "entries": 70,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2018.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2019",
+      "year": 2019,
+      "season": "fall",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2019.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2020",
+      "year": 2020,
+      "season": "fall",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2020.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2021",
+      "year": 2021,
+      "season": "fall",
+      "entries": 63,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2022",
+      "year": 2022,
+      "season": "fall",
+      "entries": 63,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2022.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2023",
+      "year": 2023,
+      "season": "fall",
+      "entries": 87,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2025",
+      "year": 2025,
+      "season": "fall",
+      "entries": 76,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2026",
+      "year": 2026,
+      "season": "fall",
+      "entries": 76,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2005",
+      "year": 2005,
+      "season": "spring",
+      "entries": 35,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2005.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2006",
+      "year": 2006,
+      "season": "spring",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2006.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2007",
+      "year": 2007,
+      "season": "spring",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2007.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2008",
+      "year": 2008,
+      "season": "spring",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2008.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2009",
+      "year": 2009,
+      "season": "spring",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2009.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2010",
+      "year": 2010,
+      "season": "spring",
+      "entries": 43,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2010.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2011",
+      "year": 2011,
+      "season": "spring",
+      "entries": 72,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2011.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2012",
+      "year": 2012,
+      "season": "spring",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2013",
+      "year": 2013,
+      "season": "spring",
+      "entries": 67,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2013.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2014",
+      "year": 2014,
+      "season": "spring",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2015",
+      "year": 2015,
+      "season": "spring",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2015.json",
+      "replacements": 2
+    },
+    {
+      "key": "spring_2016",
+      "year": 2016,
+      "season": "spring",
+      "entries": 78,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2017",
+      "year": 2017,
+      "season": "spring",
+      "entries": 87,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2017.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2018",
+      "year": 2018,
+      "season": "spring",
+      "entries": 86,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2018.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2019",
+      "year": 2019,
+      "season": "spring",
+      "entries": 60,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2019.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2020",
+      "year": 2020,
+      "season": "spring",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2020.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2021",
+      "year": 2021,
+      "season": "spring",
+      "entries": 70,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2022",
+      "year": 2022,
+      "season": "spring",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2022.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2023",
+      "year": 2023,
+      "season": "spring",
+      "entries": 72,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2025",
+      "year": 2025,
+      "season": "spring",
+      "entries": 80,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2026",
+      "year": 2026,
+      "season": "spring",
+      "entries": 75,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2005",
+      "year": 2005,
+      "season": "summer",
+      "entries": 23,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2005.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2006",
+      "year": 2006,
+      "season": "summer",
+      "entries": 28,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2006.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2007",
+      "year": 2007,
+      "season": "summer",
+      "entries": 25,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2007.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2008",
+      "year": 2008,
+      "season": "summer",
+      "entries": 26,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2008.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2009",
+      "year": 2009,
+      "season": "summer",
+      "entries": 32,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2009.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2010",
+      "year": 2010,
+      "season": "summer",
+      "entries": 31,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2010.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2011",
+      "year": 2011,
+      "season": "summer",
+      "entries": 43,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2011.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2012",
+      "year": 2012,
+      "season": "summer",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2013",
+      "year": 2013,
+      "season": "summer",
+      "entries": 50,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2013.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2014",
+      "year": 2014,
+      "season": "summer",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2015",
+      "year": 2015,
+      "season": "summer",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2016",
+      "year": 2016,
+      "season": "summer",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2016.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2017",
+      "year": 2017,
+      "season": "summer",
+      "entries": 61,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2017.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2018",
+      "year": 2018,
+      "season": "summer",
+      "entries": 65,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2018.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2019",
+      "year": 2019,
+      "season": "summer",
+      "entries": 51,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2019.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2020",
+      "year": 2020,
+      "season": "summer",
+      "entries": 37,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2020.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2021",
+      "year": 2021,
+      "season": "summer",
+      "entries": 42,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2022",
+      "year": 2022,
+      "season": "summer",
+      "entries": 56,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2022.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2023",
+      "year": 2023,
+      "season": "summer",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2025",
+      "year": 2025,
+      "season": "summer",
+      "entries": 79,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2026",
+      "year": 2026,
+      "season": "summer",
+      "entries": 75,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2005",
+      "year": 2005,
+      "season": "winter",
+      "entries": 28,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2005.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2006",
+      "year": 2006,
+      "season": "winter",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2006.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2007",
+      "year": 2007,
+      "season": "winter",
+      "entries": 32,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2007.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2008",
+      "year": 2008,
+      "season": "winter",
+      "entries": 33,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2008.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2009",
+      "year": 2009,
+      "season": "winter",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2009.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2010",
+      "year": 2010,
+      "season": "winter",
+      "entries": 29,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2010.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2011",
+      "year": 2011,
+      "season": "winter",
+      "entries": 29,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2011.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2012",
+      "year": 2012,
+      "season": "winter",
+      "entries": 37,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2013",
+      "year": 2013,
+      "season": "winter",
+      "entries": 48,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2013.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2014",
+      "year": 2014,
+      "season": "winter",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2014.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2015",
+      "year": 2015,
+      "season": "winter",
+      "entries": 44,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2016",
+      "year": 2016,
+      "season": "winter",
+      "entries": 55,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2017",
+      "year": 2017,
+      "season": "winter",
+      "entries": 58,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2017.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2018",
+      "year": 2018,
+      "season": "winter",
+      "entries": 60,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2018.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2019",
+      "year": 2019,
+      "season": "winter",
+      "entries": 57,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2019.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2020",
+      "year": 2020,
+      "season": "winter",
+      "entries": 51,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2020.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2021",
+      "year": 2021,
+      "season": "winter",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2022",
+      "year": 2022,
+      "season": "winter",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2022.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2023",
+      "year": 2023,
+      "season": "winter",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2025",
+      "year": 2025,
+      "season": "winter",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2026",
+      "year": 2026,
+      "season": "winter",
+      "entries": 66,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2024",
+      "year": 2024,
+      "season": "winter",
+      "entries": 66,
+      "file": "v4/winter-2024-fanart-pilot/catalog/anime/winter_2024.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2024",
+      "year": 2024,
+      "season": "spring",
+      "entries": 70,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/spring_2024.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2024",
+      "year": 2024,
+      "season": "summer",
+      "entries": 67,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/summer_2024.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2024",
+      "year": 2024,
+      "season": "fall",
+      "entries": 82,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/fall_2024.json",
+      "replacements": 0
+    }
+  ]
+}
