@@ -1,0 +1,926 @@
+{
+  "entries": 4973,
+  "reviewed": 22,
+  "initialTop100MAL": 77,
+  "initialTop100PlainText": 18,
+  "replacements": 2,
+  "finishedPosters": 1,
+  "logoComposites": 1,
+  "malReplaced": 2,
+  "plainTextReplaced": 0,
+  "remainingTop100MAL": 75,
+  "remainingTop100PlainText": 18,
+  "remainingMAL": 1790,
+  "changes": [
+    {
+      "id": "mal:35434",
+      "name": "Convenience Store Boy Friends",
+      "year": 2017,
+      "season": "summer",
+      "source": "TVDB",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/329993/posters/61986291304e8.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/86243l.jpg",
+      "previousSource": "MAL",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/batch3/35434-5dc2b1491d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/batch3/35434-5dc2b1491d.jpg",
+      "bytes": 166589,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Exact 2017 series, licensed English complete-series poster with all four main characters. Original 680x1000 bytes, no crop or upscale."
+    },
+    {
+      "id": "mal:37525",
+      "name": "Babylon",
+      "year": 2019,
+      "season": "fall",
+      "source": "Fanart.tv + Fanart.tv logo",
+      "sourcePoster": "https://assets.fanart.tv/fanart/babylon-2019-5dd06e4f7af2f.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/babylon-2019-65bc76fda3c5f.png",
+      "seasonLabel": "",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1942/102707l.jpg",
+      "previousSource": "MAL",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/batch3-composites/37525-f262448698.webp",
+      "file": "v4/anime-archive-snapshots/posters/batch3-composites/37525-f262448698.webp",
+      "bytes": 458808,
+      "dimensions": [
+        600,
+        900
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Verified exact 2019 series. Textless Fanart poster, genuine English BABYLON component isolated from original Fanart logo. No generated full-title text, character cropping or upscaling. 600x900 lossless output preserves entire composition; logo kept at native resolution."
+    }
+  ],
+  "retained": [
+    {
+      "id": "mal:28979",
+      "name": "To LOVE Ru Darkness 2",
+      "year": 2015,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/69847l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:35484",
+      "name": "Love is Like a Cocktail",
+      "year": 2017,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1684/108627l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:36864",
+      "name": "My Sweet Tyrant",
+      "year": 2018,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2018-english-composites/36864-5a40c4a133.webp",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:9330",
+      "name": "Dragon Crisis!",
+      "year": 2011,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2011-english-composites/9330-2d592c0d37.webp",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:39456",
+      "name": "Are You Lost?",
+      "year": 2019,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1741/102237l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:24873",
+      "name": "Unlimited Fafnir",
+      "year": 2015,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2015-english-composites/24873-9309b226a2.webp",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:9736",
+      "name": "Astarotte's Toy",
+      "year": 2011,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2011-english-composites/9736-59000f49c1.webp",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:39570",
+      "name": "Hi Score Girl II",
+      "year": 2019,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1560/99904l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:59989",
+      "name": "Tower of God Season 2: Workshop Battle",
+      "year": 2024,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1877/145819.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:59457",
+      "name": "Please Put Them On, Takamine-san",
+      "year": 2025,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1521/148809.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:15751",
+      "name": "Senyuu.",
+      "year": 2013,
+      "previousSource": "AniList + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2013-english-composites/15751-094f8a07c2.webp",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:7627",
+      "name": "Mitsudomoe",
+      "year": 2010,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/53947l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:32977",
+      "name": "Aggretsuko",
+      "year": 2016,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1080/152848l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:15377",
+      "name": "Samurai Bride",
+      "year": 2013,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/45248l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:18295",
+      "name": "Valvrave the Liberator 2nd Season",
+      "year": 2013,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2013-english-composites/18295-45ef7297c5.webp",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:61501",
+      "name": "Mistress Kanan is Devilishly Easy",
+      "year": 2026,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1681/154996.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:5420",
+      "name": "The Beast Player Erin",
+      "year": 2009,
+      "previousSource": "Kitsu + title text",
+      "originalPoster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/2009-english-composites/5420-d3751bfaa6.webp",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:10611",
+      "name": "R-15",
+      "year": 2011,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/33029l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:17082",
+      "name": "Aiura",
+      "year": 2013,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/60699l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    },
+    {
+      "id": "mal:10465",
+      "name": "Manyu Scroll",
+      "year": 2011,
+      "previousSource": "MAL",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/75184l.jpg",
+      "reason": "Unchanged: English-logo, image-quality or exact-entry improvement remained uncertain; difficult unpopular titles retained as requested"
+    }
+  ],
+  "summaries": [
+    {
+      "key": "fall_2005",
+      "year": 2005,
+      "season": "fall",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2005.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2006",
+      "year": 2006,
+      "season": "fall",
+      "entries": 58,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2006.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2007",
+      "year": 2007,
+      "season": "fall",
+      "entries": 48,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2007.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2008",
+      "year": 2008,
+      "season": "fall",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2008.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2009",
+      "year": 2009,
+      "season": "fall",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2009.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2010",
+      "year": 2010,
+      "season": "fall",
+      "entries": 41,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2010.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2011",
+      "year": 2011,
+      "season": "fall",
+      "entries": 46,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2011.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2012",
+      "year": 2012,
+      "season": "fall",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2013",
+      "year": 2013,
+      "season": "fall",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2013.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2014",
+      "year": 2014,
+      "season": "fall",
+      "entries": 61,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2015",
+      "year": 2015,
+      "season": "fall",
+      "entries": 71,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2016",
+      "year": 2016,
+      "season": "fall",
+      "entries": 82,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2017",
+      "year": 2017,
+      "season": "fall",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2017.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2018",
+      "year": 2018,
+      "season": "fall",
+      "entries": 70,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2018.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2019",
+      "year": 2019,
+      "season": "fall",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2019.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2020",
+      "year": 2020,
+      "season": "fall",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2020.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2021",
+      "year": 2021,
+      "season": "fall",
+      "entries": 63,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2022",
+      "year": 2022,
+      "season": "fall",
+      "entries": 63,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2022.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2023",
+      "year": 2023,
+      "season": "fall",
+      "entries": 87,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2025",
+      "year": 2025,
+      "season": "fall",
+      "entries": 76,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2026",
+      "year": 2026,
+      "season": "fall",
+      "entries": 76,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2005",
+      "year": 2005,
+      "season": "spring",
+      "entries": 35,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2005.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2006",
+      "year": 2006,
+      "season": "spring",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2006.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2007",
+      "year": 2007,
+      "season": "spring",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2007.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2008",
+      "year": 2008,
+      "season": "spring",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2008.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2009",
+      "year": 2009,
+      "season": "spring",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2009.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2010",
+      "year": 2010,
+      "season": "spring",
+      "entries": 43,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2010.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2011",
+      "year": 2011,
+      "season": "spring",
+      "entries": 72,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2011.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2012",
+      "year": 2012,
+      "season": "spring",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2013",
+      "year": 2013,
+      "season": "spring",
+      "entries": 67,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2013.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2014",
+      "year": 2014,
+      "season": "spring",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2015",
+      "year": 2015,
+      "season": "spring",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2016",
+      "year": 2016,
+      "season": "spring",
+      "entries": 78,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2017",
+      "year": 2017,
+      "season": "spring",
+      "entries": 87,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2017.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2018",
+      "year": 2018,
+      "season": "spring",
+      "entries": 86,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2018.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2019",
+      "year": 2019,
+      "season": "spring",
+      "entries": 60,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2019.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2020",
+      "year": 2020,
+      "season": "spring",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2020.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2021",
+      "year": 2021,
+      "season": "spring",
+      "entries": 70,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2022",
+      "year": 2022,
+      "season": "spring",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2022.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2023",
+      "year": 2023,
+      "season": "spring",
+      "entries": 72,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2025",
+      "year": 2025,
+      "season": "spring",
+      "entries": 80,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2026",
+      "year": 2026,
+      "season": "spring",
+      "entries": 75,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2005",
+      "year": 2005,
+      "season": "summer",
+      "entries": 23,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2005.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2006",
+      "year": 2006,
+      "season": "summer",
+      "entries": 28,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2006.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2007",
+      "year": 2007,
+      "season": "summer",
+      "entries": 25,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2007.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2008",
+      "year": 2008,
+      "season": "summer",
+      "entries": 26,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2008.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2009",
+      "year": 2009,
+      "season": "summer",
+      "entries": 32,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2009.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2010",
+      "year": 2010,
+      "season": "summer",
+      "entries": 31,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2010.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2011",
+      "year": 2011,
+      "season": "summer",
+      "entries": 43,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2011.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2012",
+      "year": 2012,
+      "season": "summer",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2013",
+      "year": 2013,
+      "season": "summer",
+      "entries": 50,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2013.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2014",
+      "year": 2014,
+      "season": "summer",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2015",
+      "year": 2015,
+      "season": "summer",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2016",
+      "year": 2016,
+      "season": "summer",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2017",
+      "year": 2017,
+      "season": "summer",
+      "entries": 61,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2017.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2018",
+      "year": 2018,
+      "season": "summer",
+      "entries": 65,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2018.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2019",
+      "year": 2019,
+      "season": "summer",
+      "entries": 51,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2019.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2020",
+      "year": 2020,
+      "season": "summer",
+      "entries": 37,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2020.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2021",
+      "year": 2021,
+      "season": "summer",
+      "entries": 42,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2022",
+      "year": 2022,
+      "season": "summer",
+      "entries": 56,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2022.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2023",
+      "year": 2023,
+      "season": "summer",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2025",
+      "year": 2025,
+      "season": "summer",
+      "entries": 79,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2026",
+      "year": 2026,
+      "season": "summer",
+      "entries": 75,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2005",
+      "year": 2005,
+      "season": "winter",
+      "entries": 28,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2005.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2006",
+      "year": 2006,
+      "season": "winter",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2006.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2007",
+      "year": 2007,
+      "season": "winter",
+      "entries": 32,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2007.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2008",
+      "year": 2008,
+      "season": "winter",
+      "entries": 33,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2008.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2009",
+      "year": 2009,
+      "season": "winter",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2009.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2010",
+      "year": 2010,
+      "season": "winter",
+      "entries": 29,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2010.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2011",
+      "year": 2011,
+      "season": "winter",
+      "entries": 29,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2011.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2012",
+      "year": 2012,
+      "season": "winter",
+      "entries": 37,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2013",
+      "year": 2013,
+      "season": "winter",
+      "entries": 48,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2013.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2014",
+      "year": 2014,
+      "season": "winter",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2015",
+      "year": 2015,
+      "season": "winter",
+      "entries": 44,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2016",
+      "year": 2016,
+      "season": "winter",
+      "entries": 55,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2017",
+      "year": 2017,
+      "season": "winter",
+      "entries": 58,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2017.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2018",
+      "year": 2018,
+      "season": "winter",
+      "entries": 60,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2018.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2019",
+      "year": 2019,
+      "season": "winter",
+      "entries": 57,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2019.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2020",
+      "year": 2020,
+      "season": "winter",
+      "entries": 51,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2020.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2021",
+      "year": 2021,
+      "season": "winter",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2022",
+      "year": 2022,
+      "season": "winter",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2022.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2023",
+      "year": 2023,
+      "season": "winter",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2025",
+      "year": 2025,
+      "season": "winter",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2026",
+      "year": 2026,
+      "season": "winter",
+      "entries": 66,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2024",
+      "year": 2024,
+      "season": "winter",
+      "entries": 66,
+      "file": "v4/winter-2024-fanart-pilot/catalog/anime/winter_2024.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2024",
+      "year": 2024,
+      "season": "spring",
+      "entries": 70,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/spring_2024.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2024",
+      "year": 2024,
+      "season": "summer",
+      "entries": 67,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/summer_2024.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2024",
+      "year": 2024,
+      "season": "fall",
+      "entries": 82,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/fall_2024.json",
+      "replacements": 0
+    }
+  ]
+}
