@@ -1,0 +1,3670 @@
+{
+  "entries": 4973,
+  "reviewed": 203,
+  "replacements": 118,
+  "finishedPosters": 107,
+  "logoComposites": 11,
+  "remainingTop100MAL": 85,
+  "remainingMAL": 1890,
+  "alreadyReadableRetained": 10,
+  "changes": [
+    {
+      "id": "mal:1250",
+      "name": "Elemental Gelade",
+      "year": 2005,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/nNbRsvCXFCBKpdz6YI7gwut1sXM.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/79163l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1250-cf2cc9e0ae.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1250-cf2cc9e0ae.jpg",
+      "bytes": 459623,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:487",
+      "name": "Girls Bravo: Second Season",
+      "year": 2005,
+      "season": "winter",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/4o6iasLJ4tXGesyOsMGVuvo0xUJ.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1538/133872l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/487-d1a1a69e7b.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/487-d1a1a69e7b.webp",
+      "bytes": 1471792,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:1532",
+      "name": "Sukisho",
+      "year": 2005,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/sLG01OGGMDCxKhsIyC9XdrJODer.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/85449l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1532-16e65181cb.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1532-16e65181cb.jpg",
+      "bytes": 96701,
+      "dimensions": [
+        576,
+        800
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:1374",
+      "name": "Guyver: The Bioboosted Armor",
+      "year": 2005,
+      "season": "summer",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/khNEbSJEI3XBRu9ESa89SW47fQq.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/3697l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1374-d204737a3e.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1374-d204737a3e.webp",
+      "bytes": 1108216,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:8687",
+      "name": "Doraemon (2005)",
+      "year": 2005,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/9ZN1P32SHviL3SV51qLivxycvcx.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/23935l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/8687-c40d578a7a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/8687-c40d578a7a.jpg",
+      "bytes": 282508,
+      "dimensions": [
+        960,
+        1440
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:456",
+      "name": "Best Student Council",
+      "year": 2005,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/eSq2qnPuGwlouH87yYLn6vx3fAI.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/18714l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/456-64831b2d6b.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/456-64831b2d6b.webp",
+      "bytes": 1908546,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:668",
+      "name": "Koi Koi Seven",
+      "year": 2005,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/yG8pzzL4WFW4ypWZwb7MHriHLPH.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1691/135409l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/668-ad28d3de71.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/668-ad28d3de71.jpg",
+      "bytes": 204652,
+      "dimensions": [
+        640,
+        960
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:712",
+      "name": "Zoids Genesis",
+      "year": 2005,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/ev5JYbSOpoQiSAoH3E43Pn2LvNB.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1906/109746l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/712-0b525e2e11.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/712-0b525e2e11.jpg",
+      "bytes": 269084,
+      "dimensions": [
+        702,
+        1053
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:857",
+      "name": "Air Gear",
+      "year": 2006,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/2L56xOGEgYTasjzYMUylEc29eyb.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/18227l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/857-d238d9992c.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/857-d238d9992c.webp",
+      "bytes": 1272952,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:586",
+      "name": "Ayakashi: Samurai Horror Tales",
+      "year": 2006,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/k2ZxUTQyCvqa3IIJ3oyqPZzKLLz.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/11746l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/586-b80ead8635.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/586-b80ead8635.jpg",
+      "bytes": 285676,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:845",
+      "name": "Kiba",
+      "year": 2006,
+      "season": "spring",
+      "source": "TMDB",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/ceDDfWIH7Yp9DB4zPIQUmaXtuR5.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/kiba-50dc799c7d193.png",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1522/114250l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/845-a392ed7d2e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/845-a392ed7d2e.jpg",
+      "bytes": 164454,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Visually verified readable English title and correct series/season; original-resolution source"
+    },
+    {
+      "id": "mal:558",
+      "name": "Major S2",
+      "year": 2006,
+      "season": "winter",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/jqAlqjsk6lQZoaSQKdGiSwcJqnx.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/73972l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/558-0fff17ad98.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/558-0fff17ad98.webp",
+      "bytes": 1629378,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:1243",
+      "name": "Night Head Genesis",
+      "year": 2006,
+      "season": "summer",
+      "source": "TMDB",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/uVp6ftTL3LNUc0a0qkpu4q33pZb.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/night-head-genesis-5e05a6a0eca57.png",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1208/111006l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1243-fb7ab1f575.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1243-fb7ab1f575.webp",
+      "bytes": 1254226,
+      "dimensions": [
+        1000,
+        1470
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Visually verified readable English title and correct series/season; original-resolution source"
+    },
+    {
+      "id": "mal:1509",
+      "name": "Save Me! Lollipop",
+      "year": 2006,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/jZit3B1XkIlJ897h8YJf4DjXulC.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1/1509l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1509-6f3f2a9184.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1509-6f3f2a9184.jpg",
+      "bytes": 390290,
+      "dimensions": [
+        960,
+        1440
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:6609",
+      "name": "Pucca (TV)",
+      "year": 2006,
+      "season": "fall",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/xQjSUOEQTrCqDoBiEYIrNlajCD.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/15145l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/6609-9a42ee58eb.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/6609-9a42ee58eb.webp",
+      "bytes": 827844,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:1534",
+      "name": "Pretty Cure Splash Star",
+      "year": 2006,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/lA4ZYQ94omDOjyH6Oa775274yYR.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/7534l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1534-fa1595231a.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1534-fa1595231a.webp",
+      "bytes": 1995694,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:2156",
+      "name": "Bakugan Battle Brawlers",
+      "year": 2007,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/vptVwP1uej035bHzirMtEMSndn.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/21568l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/2156-edc006f857.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/2156-edc006f857.webp",
+      "bytes": 2227532,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:1842",
+      "name": "Major S3",
+      "year": 2007,
+      "season": "winter",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/1gbcFqwjuZgVNU9scOY6eJwI1z2.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/73971l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1842-5f5261bebe.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1842-5f5261bebe.webp",
+      "bytes": 1610726,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:2142",
+      "name": "Blue Dragon",
+      "year": 2007,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/9OlYywTIzLlVoSdrwbjTI4MXrFn.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/20597l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/2142-278c1399dc.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/2142-278c1399dc.jpg",
+      "bytes": 147687,
+      "dimensions": [
+        500,
+        750
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:2112",
+      "name": "Over Drive",
+      "year": 2007,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/6SctfcGZx47SlLjxB3032KTPn0B.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/89534l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/2112-d8a2628be9.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/2112-d8a2628be9.jpg",
+      "bytes": 137800,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:1826",
+      "name": "Deltora Quest",
+      "year": 2007,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/yNPeSzSAitFBNae4KkZnLX94CKV.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/88164l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1826-38c2ae27e4.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1826-38c2ae27e4.jpg",
+      "bytes": 238248,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:3576",
+      "name": "Dinosaur King",
+      "year": 2007,
+      "season": "winter",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/vfKxTbd4Xq70s5GEKVBaQJjhY6J.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/75397l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3576-13531d3504.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3576-13531d3504.webp",
+      "bytes": 1728916,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:1607",
+      "name": "Venus Versus Virus",
+      "year": 2007,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/g8NnxLjaNTne96qtKGBL7cFtxbE.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/18842l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1607-f70b12760d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1607-f70b12760d.jpg",
+      "bytes": 319669,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:2152",
+      "name": "Oh! Edo Rocket",
+      "year": 2007,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/hoiJ5wLZDHNGN0tEebMyi7dZ79B.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/75790l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/2152-98c4236afe.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/2152-98c4236afe.webp",
+      "bytes": 1797950,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:1941",
+      "name": "Moonlight Mile 1st Season: Lift Off",
+      "year": 2007,
+      "season": "spring",
+      "source": "Kitsu",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/1750/original.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/moonlight-mile-5c7ff011ae6ef.png",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1543/134894l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/1941-566a0d11cd.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/1941-566a0d11cd.jpg",
+      "bytes": 156226,
+      "dimensions": [
+        810,
+        1133
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Visually verified readable English title and correct series/season; original-resolution source"
+    },
+    {
+      "id": "mal:3000",
+      "name": "You're Under Arrest: Full Throttle",
+      "year": 2007,
+      "season": "fall",
+      "source": "TMDB",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/6gSuafpMX7ioGDjob75zHyd4TQT.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/rWeHqb4XmStmx4HXOuGwVxVUmrH.png",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/21616l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3000-7efa65ecbe.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3000-7efa65ecbe.webp",
+      "bytes": 1271392,
+      "dimensions": [
+        1000,
+        1420
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Visually verified readable English title and correct series/season; original-resolution source"
+    },
+    {
+      "id": "mal:3470",
+      "name": "Special A (S.A)",
+      "year": 2008,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/3U8ku4H36yH0IzfR3C3yfxiEdyX.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/77363l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3470-6743e94c9f.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3470-6743e94c9f.jpg",
+      "bytes": 412829,
+      "dimensions": [
+        950,
+        1425
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:3731",
+      "name": "ItaKiss",
+      "year": 2008,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/oKThrhOLeatww65etb0OBEoo45e.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/19933l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3731-a5ded2db96.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3731-a5ded2db96.jpg",
+      "bytes": 185853,
+      "dimensions": [
+        700,
+        1050
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:4477",
+      "name": "Nodame Cantabile: Paris-hen",
+      "year": 2008,
+      "season": "fall",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/f9LEZ9zuIb7zjr8FQw6rWdHcswr.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1896/147906l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/4477-8b4b8587fb.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/4477-8b4b8587fb.jpg",
+      "bytes": 410703,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:3366",
+      "name": "Persona: Trinity Soul",
+      "year": 2008,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/swbe9407OIOdkEBkamu7CR8klMw.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1231/97049l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3366-939e912186.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3366-939e912186.webp",
+      "bytes": 1253282,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:3226",
+      "name": "Major S4",
+      "year": 2008,
+      "season": "winter",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/vv0JjJrIhwfN652pPnNoMzOxUir.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/75217l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3226-65dd28fcfa.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3226-65dd28fcfa.webp",
+      "bytes": 1587236,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:3841",
+      "name": "Chi's Sweet Home",
+      "year": 2008,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/hJwch8URCiZyHoiEzUY3FkFAOv8.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/7632l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3841-800e327c6b.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3841-800e327c6b.webp",
+      "bytes": 356008,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:3656",
+      "name": "Monochrome Factor",
+      "year": 2008,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/i88IrRPCd25jMMrFUtNlnUO6UY.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/22552l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3656-be05c2dc4a.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3656-be05c2dc4a.webp",
+      "bytes": 684892,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:3166",
+      "name": "Ayakashi",
+      "year": 2008,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/lvXa8IKETArPrP87Jz2meVJP4AS.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/20942l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/3166-24fb281e2d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/3166-24fb281e2d.jpg",
+      "bytes": 166781,
+      "dimensions": [
+        600,
+        842
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:6033",
+      "name": "Dragon Ball Z Kai",
+      "year": 2009,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/qY0M34Z9CYW89EklJ0nPkdfHSdG.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1102/133990l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/6033-bd0b7796bd.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/6033-bd0b7796bd.jpg",
+      "bytes": 250882,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:6201",
+      "name": "Princess Lover!",
+      "year": 2009,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/rCpJWhIezs1HEp7R07eFwiEBNm8.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/75519l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/6201-0f4be6bb7d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/6201-0f4be6bb7d.jpg",
+      "bytes": 323340,
+      "dimensions": [
+        946,
+        1418
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:5941",
+      "name": "Cross Game",
+      "year": 2009,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/bXuDC2e3qrmUUVNZsS9lkb7yihP.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/22103l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/5941-eec5cbd4c5.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/5941-eec5cbd4c5.jpg",
+      "bytes": 129101,
+      "dimensions": [
+        618,
+        927
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:5962",
+      "name": "Beyblade: Metal Fusion",
+      "year": 2009,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/pJXZwM7CAlBg0yGD2UCERrQ6RcY.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/13/21387l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/5962-9bbcd4e131.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/5962-9bbcd4e131.jpg",
+      "bytes": 441382,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:6586",
+      "name": "Yume-iro Pâtissière",
+      "year": 2009,
+      "season": "fall",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/dCKoeh4EcHGUnWtVcoqD5OqFjlV.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1369/154654l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/6586-18c67106c8.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/6586-18c67106c8.jpg",
+      "bytes": 126819,
+      "dimensions": [
+        500,
+        751
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:5028",
+      "name": "Major S5",
+      "year": 2009,
+      "season": "winter",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/4IumDvN7NJxhV4poiieSho5erqx.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/75218l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/5028-5d0b7469b2.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/5028-5d0b7469b2.webp",
+      "bytes": 1513886,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:5226",
+      "name": "Beyond the Heavens",
+      "year": 2009,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/qjLpXtUsBg46Fha9xsleXVTkAsQ.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/13994l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/5226-93c9216aca.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/5226-93c9216aca.jpg",
+      "bytes": 161885,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:8410",
+      "name": "Beyblade: Metal Masters",
+      "year": 2010,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/d2c78zNMznYMy1JetIYvnvxjxO8.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1216/129561l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/8410-141ac3fba9.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/8410-141ac3fba9.webp",
+      "bytes": 2081612,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:8624",
+      "name": "Digimon Fusion",
+      "year": 2010,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/4jX2k06hM9p489ML1byyBQHEKl5.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/24495l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/8624-986e8be6f6.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/8624-986e8be6f6.jpg",
+      "bytes": 187129,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:8206",
+      "name": "Spellbound! Magical Princess Lilpri",
+      "year": 2010,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/M97SqHA8hKHGtDeLnl4gc5WZDx.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/22007l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/8206-c9658d783c.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/8206-c9658d783c.jpg",
+      "bytes": 254302,
+      "dimensions": [
+        640,
+        960
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:10271",
+      "name": "Kaiji: Against All Rules",
+      "year": 2011,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/iulDf0xAVopkRtlbaIRGwQhgYQF.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/30599l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/10271-f098500a06.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/10271-f098500a06.webp",
+      "bytes": 1585114,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:9750",
+      "name": "A Dark Rabbit has Seven Lives",
+      "year": 2011,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/jgP8b9DXfi9xYODSoYr06f7yBeB.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/75197l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/9750-fc5427e17e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/9750-fc5427e17e.jpg",
+      "bytes": 240874,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:10216",
+      "name": "You're Being Summoned, Azazel",
+      "year": 2011,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/gkulREswG2KJOP1GeKlydu2jPVc.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/75284l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/10216-2fb41ecd44.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/10216-2fb41ecd44.jpg",
+      "bytes": 475808,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:10370",
+      "name": "Beyblade: Metal Fury",
+      "year": 2011,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/aGHEX3dCw1rZuyYjpmbfw3lQAUH.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1621/153180l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/10370-384c3107e6.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/10370-384c3107e6.webp",
+      "bytes": 1781798,
+      "dimensions": [
+        1000,
+        1429
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:10308",
+      "name": "Battle Girls: Time Paradox",
+      "year": 2011,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/jsUe42l5b00FTsYmI3CurClo5SH.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1459/133815l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/10308-5e9cc4673a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/10308-5e9cc4673a.jpg",
+      "bytes": 204560,
+      "dimensions": [
+        640,
+        960
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:8241",
+      "name": "Rio - Rainbow Gate!: Reshuffle",
+      "year": 2011,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/wcwqmoc8jmxj3xVDIvt9lpw0gGE.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1718/153287l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/8241-ab113366c0.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/8241-ab113366c0.jpg",
+      "bytes": 271399,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:6920",
+      "name": "Blade",
+      "year": 2011,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/ql9YpFD8J1zeWzLMHHjp4nKKD4n.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1945/103220l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/6920-635a755bb1.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/6920-635a755bb1.webp",
+      "bytes": 1366298,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:9598",
+      "name": "Haiyoru! Nyaruani: Remember My Mr. Lovecraft",
+      "year": 2011,
+      "season": "winter",
+      "source": "TMDB",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/ijduampXpLtYR5Fi51yUCUJPNm5.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/haiyoru-nyaruani-remember-my-mr-lovecraft-5c899ab71b3e2.png",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/27429l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/9598-2cdda7fd24.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/9598-2cdda7fd24.jpg",
+      "bytes": 98119,
+      "dimensions": [
+        500,
+        750
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Visually verified readable English title and correct series/season; original-resolution source"
+    },
+    {
+      "id": "mal:6919",
+      "name": "X-Men",
+      "year": 2011,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/10uohVWJbaeLc2Lzoy9sKXeOuxi.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1472/121994l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/6919-2ed04f5f88.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/6919-2ed04f5f88.webp",
+      "bytes": 1679770,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:6918",
+      "name": "Wolverine",
+      "year": 2011,
+      "season": "winter",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/pdBFWFXwRV7lAIWbiMw4UmNRkl7.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1939/121861l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/6918-5dab4fa5b6.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/6918-5dab4fa5b6.webp",
+      "bytes": 1234842,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:9934",
+      "name": "The Everyday Tales of a Cat God",
+      "year": 2011,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/lwVev8QcodllVDPYEmDdTh0hyCL.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/73476l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/9934-b771230500.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/9934-b771230500.jpg",
+      "bytes": 200815,
+      "dimensions": [
+        718,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:15417",
+      "name": "Gintama: Enchousen",
+      "year": 2012,
+      "season": "fall",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/iMGutANGXAyotLvBcDW0qQY3pVO.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1452/123686l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/15417-bd853c3b73.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/15417-bd853c3b73.jpg",
+      "bytes": 235182,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:12979",
+      "name": "Naruto Spin-Off: Rock Lee & His Ninja Pals",
+      "year": 2012,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/2OTMpFejspg3fYnRbiuVuLsZtaq.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/13/36475l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/12979-b6c0097752.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/12979-b6c0097752.webp",
+      "bytes": 1567812,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:12815",
+      "name": "Polar Bear Cafe",
+      "year": 2012,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/hbbeiV0BH6BFQ3VFvOIj0rXOup4.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/75649l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/12815-288aa3e0d7.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/12815-288aa3e0d7.webp",
+      "bytes": 618744,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:14093",
+      "name": "Pokémon: Black & White: Rival Destinies",
+      "year": 2012,
+      "season": "summer",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/87N3UhDUIBSm2WtmqbJuPMzUDNx.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1904/140254l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/14093-6d22dd76c2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/14093-6d22dd76c2.jpg",
+      "bytes": 230695,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:16894",
+      "name": "Kuroko's Basketball 2",
+      "year": 2013,
+      "season": "fall",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/bQxX2ZDkwrTMxC1XUGl4uNlZv7r.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/56155l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/16894-cab5469c9d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/16894-cab5469c9d.jpg",
+      "bytes": 311415,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:18507",
+      "name": "Free! - Iwatobi Swim Club",
+      "year": 2013,
+      "season": "summer",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/fCLnvknobNsz9LF850UO2XE64AI.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/51107l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/18507-9e2d1f1758.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/18507-9e2d1f1758.jpg",
+      "bytes": 268678,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:16035",
+      "name": "Karneval",
+      "year": 2013,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/cqF3hlMdBb8KTEt4QTMHfxjdNaY.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/46639l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/16035-d88cd84947.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/16035-d88cd84947.jpg",
+      "bytes": 418247,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:17909",
+      "name": "The Eccentric Family",
+      "year": 2013,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/jDq0Q9OoeFOqJGCaV9sdn1cmJNy.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/85433l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/17909-570ff0c9f0.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/17909-570ff0c9f0.jpg",
+      "bytes": 129394,
+      "dimensions": [
+        600,
+        853
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:19383",
+      "name": "Theatre of Darkness: Yamishibai",
+      "year": 2013,
+      "season": "summer",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/season/524995/posters/6a85d8a4c1172.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/51995l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/19383-b7ceb40783.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/19383-b7ceb40783.jpg",
+      "bytes": 445365,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:19815",
+      "name": "No Game, No Life",
+      "year": 2014,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/pOKKy6ofj0iJbQcEOW6eDrBQnHb.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1074/111944l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/19815-cad4cdbc3e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/19815-cad4cdbc3e.jpg",
+      "bytes": 207183,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:21939",
+      "name": "Mushi-shi: Next Passage Part 1",
+      "year": 2014,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/mep12WSpeIsXK4uLChg6I98AKaY.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/13/58533l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/21939-cda7c7392e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/21939-cda7c7392e.jpg",
+      "bytes": 112727,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:17827",
+      "name": "A Good Librarian Like a Good Shepherd",
+      "year": 2014,
+      "season": "fall",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/aP3hk0nBcmtTMGDhvEodcueVOav.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/75230l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/17827-3dadd76510.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/17827-3dadd76510.webp",
+      "bytes": 1644042,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:28819",
+      "name": "My Wife is the Student Council President!",
+      "year": 2015,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/tcd7hgNMeK8Fv8TWvtb9uHks4lh.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/75012l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/28819-6233c48776.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/28819-6233c48776.webp",
+      "bytes": 1011144,
+      "dimensions": [
+        1000,
+        1471
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:31592",
+      "name": "Pokémon the Series: XYZ",
+      "year": 2015,
+      "season": "fall",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/rLGQTEL8bcrZEkl30S3Z9uoca4u.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1627/140267l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/31592-8218f277a2.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/31592-8218f277a2.webp",
+      "bytes": 2062890,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:32494",
+      "name": "Days",
+      "year": 2016,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/usqHOY0QdFgRETQIzqXwTaJ5WVN.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/88507l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/32494-9e60645367.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/32494-9e60645367.jpg",
+      "bytes": 260487,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:33377",
+      "name": "Trickster",
+      "year": 2016,
+      "season": "fall",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/qPosMKw0qUryfNtVA8AHjj3CFpB.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/81133l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/33377-b4374fa2fa.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/33377-b4374fa2fa.webp",
+      "bytes": 1973156,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:33203",
+      "name": "Anonymous Noise",
+      "year": 2017,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/nA36mSp08P9w9yr6HXY7j520AJR.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/85350l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/33203-5679c9efa2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/33203-5679c9efa2.jpg",
+      "bytes": 149909,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:32032",
+      "name": "KADO: The Right Answer",
+      "year": 2017,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/br6zPIskINk8eN4MsvXw7WYT92L.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/85255l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/32032-b889b6e888.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/32032-b889b6e888.jpg",
+      "bytes": 307071,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:35015",
+      "name": "Take My Brother Away",
+      "year": 2017,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/zCBGfrrCMu3axBk2UgCuEBAFrPn.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1896/129202l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/35015-cb760601a9.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/35015-cb760601a9.jpg",
+      "bytes": 131024,
+      "dimensions": [
+        720,
+        1080
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:35905",
+      "name": "The Ryuo's Work is Never Done!",
+      "year": 2018,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/lbHY3xFcffIQddcldG9WaEVWWhn.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/89979l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/35905-15bb2e6ab1.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/35905-15bb2e6ab1.jpg",
+      "bytes": 159066,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:36906",
+      "name": "Dropkick On My Devil!",
+      "year": 2018,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/a3cpB2Nd8XEsuZdY2cwUXx77H7p.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1892/93420l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/36906-5401082e61.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/36906-5401082e61.jpg",
+      "bytes": 269020,
+      "dimensions": [
+        949,
+        1423
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:38080",
+      "name": "Kono Oto Tomare!: Sounds of Life",
+      "year": 2019,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/8bNorJPqAmDXeg81EPMyip6eDgx.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1464/99881l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/38080-bdf9aabf35.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/38080-bdf9aabf35.webp",
+      "bytes": 1529278,
+      "dimensions": [
+        1000,
+        1470
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:37956",
+      "name": "Real Girl Season 2",
+      "year": 2019,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/6u26NKBhLV0reWT0TkLMUTQ50U1.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1237/113435l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/37956-f7edd85bc7.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/37956-f7edd85bc7.webp",
+      "bytes": 1366198,
+      "dimensions": [
+        1000,
+        1471
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:38889",
+      "name": "Kono Oto Tomare!: Sounds of Life Season 2",
+      "year": 2019,
+      "season": "fall",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/y26m1dohYn5Rq09FgLxgju7bKei.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1422/111621l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/38889-b3a86bdc45.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/38889-b3a86bdc45.webp",
+      "bytes": 1645850,
+      "dimensions": [
+        1000,
+        1470
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:37926",
+      "name": "The Ones Within",
+      "year": 2019,
+      "season": "summer",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/ph5hctLY9Iw3R0a4o8uRd304y7y.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1725/102251l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/37926-6f54f8493e.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/37926-6f54f8493e.jpg",
+      "bytes": 310780,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:37426",
+      "name": "Sarazanmai",
+      "year": 2019,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/fRWF8xDA9ZGuvbFE8NLGZoBRuqK.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1159/100455l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/37426-e56b2c19d7.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/37426-e56b2c19d7.webp",
+      "bytes": 2238590,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:38814",
+      "name": "Nobunaga Teacher's Young Bride",
+      "year": 2019,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/fOLj9HLvk11RZ80tHIB8XHkWnXX.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1524/97286l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/38814-ad48af81a3.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/38814-ad48af81a3.webp",
+      "bytes": 1384040,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:38161",
+      "name": "Case File nº221: Kabukicho",
+      "year": 2019,
+      "season": "fall",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/a3IN3jazd0GtDjSPuPuf9WTqR56.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1657/111622l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/38161-39a43ef836.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/38161-39a43ef836.webp",
+      "bytes": 1199554,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:37964",
+      "name": "Midnight Occult Civil Servants",
+      "year": 2019,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/cFCPAtDwiL3zrysqxGeVH5MsMW0.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1859/100448l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/37964-9d4a47bdfb.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/37964-9d4a47bdfb.webp",
+      "bytes": 1136230,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:36587",
+      "name": "Granblue Fantasy: The Animation Season 2",
+      "year": 2019,
+      "season": "fall",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/dsgYIRPvjrwQ4e0VfpS7Vjal6sT.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1948/103308l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/36587-c7dfffceb2.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/36587-c7dfffceb2.jpg",
+      "bytes": 315662,
+      "dimensions": [
+        980,
+        1401
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:37952",
+      "name": "Afterlost",
+      "year": 2019,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/v7rHqk0UVHoRUcwJVFFMU1rW4Ab.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1411/111363l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/37952-974e82dabe.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/37952-974e82dabe.webp",
+      "bytes": 1433802,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:40540",
+      "name": "Sword Art Online: Alicization - War of Underworld Part 2",
+      "year": 2020,
+      "season": "summer",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/i86Z8hcSHPRrplRgbNUGjmUbjEZ.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1438/105106l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/40540-d4e26a97bd.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/40540-d4e26a97bd.webp",
+      "bytes": 2073722,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:40060",
+      "name": "BNA: Brand New Animal",
+      "year": 2020,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/fwFYXaQz0mrY8v1HDky2wJsYa7t.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1139/106986l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/40060-92beeb4f42.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/40060-92beeb4f42.webp",
+      "bytes": 1087470,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:40483",
+      "name": "Seton Academy: Join the Pack!",
+      "year": 2020,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/yXSH5BYOhYt26S5x7Aqz2VXj6P1.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1558/104666l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/40483-fd50586f71.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/40483-fd50586f71.jpg",
+      "bytes": 173530,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:38924",
+      "name": "Nekopara",
+      "year": 2020,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/42r41IMXpMhMtTKyJIJORf6L994.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1716/104880l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/38924-81effeb5b1.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/38924-81effeb5b1.jpg",
+      "bytes": 200518,
+      "dimensions": [
+        727,
+        1024
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:39049",
+      "name": "Dropkick on My Devil!! Dash",
+      "year": 2020,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/a3cpB2Nd8XEsuZdY2cwUXx77H7p.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1646/111421l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/39049-5401082e61.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/39049-5401082e61.jpg",
+      "bytes": 269020,
+      "dimensions": [
+        949,
+        1423
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:42205",
+      "name": "Shaman King (2021)",
+      "year": 2021,
+      "season": "spring",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/498r7J8c9TpspMWuoSvY5gUwy1N.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1416/113270l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/42205-c78e4393bc.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/42205-c78e4393bc.webp",
+      "bytes": 1103208,
+      "dimensions": [
+        1000,
+        1356
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:44940",
+      "name": "World Trigger 3rd Season",
+      "year": 2021,
+      "season": "fall",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/lchqxvVvOeSfkpuvVAIxaDm8Mth.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1617/117474l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/44940-dc1894947a.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/44940-dc1894947a.webp",
+      "bytes": 991252,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:40679",
+      "name": "2.43: Seiin High School Boys Volleyball Team",
+      "year": 2021,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/utYAqKUQdUOVVQlM2FJBTWdONf9.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1907/110083l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/40679-7fe765eedf.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/40679-7fe765eedf.webp",
+      "bytes": 869530,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:50602",
+      "name": "Spy x Family Part 2",
+      "year": 2022,
+      "season": "fall",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/wOUQyedckozbFQITC3fjvSc0dyN.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1111/127508l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/50602-4f2c4bf71f.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/50602-4f2c4bf71f.webp",
+      "bytes": 1853562,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:49114",
+      "name": "The Case Study of Vanitas Part 2",
+      "year": 2022,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/aiKu0vlOWvww2RKfM5hBOCwoVUo.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1247/120579l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/49114-36d6b9de3d.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/49114-36d6b9de3d.webp",
+      "bytes": 1726926,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:49052",
+      "name": "Aoashi",
+      "year": 2022,
+      "season": "spring",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/54g8OJGJTbFZje6dLlFybe8tX6u.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1731/120871l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/49052-8949ec3817.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/49052-8949ec3817.webp",
+      "bytes": 1967948,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:45560",
+      "name": "Orient",
+      "year": 2022,
+      "season": "winter",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/A3RDL3OvYQzpzcFqOjs4CFcLgEi.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1576/119361l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/45560-b7f80bcec9.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/45560-b7f80bcec9.jpg",
+      "bytes": 144590,
+      "dimensions": [
+        640,
+        960
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:51381",
+      "name": "RWBY: Ice Queendom",
+      "year": 2022,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/ovxsx3Kv35t5GnTXmhrQpTI0GXc.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1356/121832l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/51381-6138a6f128.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/51381-6138a6f128.jpg",
+      "bytes": 152589,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:50204",
+      "name": "Tokyo 24th Ward",
+      "year": 2022,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/3NYB8HfKALKQ4cHGx8Rx4Dhd0YE.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1442/120112l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/50204-319067c3fc.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/50204-319067c3fc.webp",
+      "bytes": 1517094,
+      "dimensions": [
+        1000,
+        1417
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:55644",
+      "name": "Dr. Stone: New World Part 2",
+      "year": 2023,
+      "season": "fall",
+      "source": "TMDB season",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/viAM23pmS4wi4u8oyGLZoR2jJPP.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1236/138696l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/55644-5c2d88919a.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/55644-5c2d88919a.webp",
+      "bytes": 1455964,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:54898",
+      "name": "Bungo Stray Dogs 5",
+      "year": 2023,
+      "season": "summer",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/6AQmGhkYwAqW2OevjXbsh7tZnNO.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1161/136691l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/54898-c0fbeb3188.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/54898-c0fbeb3188.webp",
+      "bytes": 1898356,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:52990",
+      "name": "Our Dating Story: The Experienced You and The Inexperienced Me",
+      "year": 2023,
+      "season": "fall",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/xaetnad274SyIVgaAW5kY0RRaeH.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1848/140019l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/52990-0bbc52a3c8.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/52990-0bbc52a3c8.webp",
+      "bytes": 1254604,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:56285",
+      "name": "Ninja Kamui",
+      "year": 2024,
+      "season": "winter",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/3dl7QFrpvtu9My4L6K7KtUMP8p1.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1142/141351.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/56285-3b29c0d5f7.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/56285-3b29c0d5f7.webp",
+      "bytes": 859368,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:55358",
+      "name": "Bucchigiri?!",
+      "year": 2024,
+      "season": "winter",
+      "source": "TVDB season",
+      "sourcePoster": "https://artworks.thetvdb.com/banners/v4/series/435158/posters/65a47f8d7ad5b.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1885/139871.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/55358-c2d942b92a.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/55358-c2d942b92a.jpg",
+      "bytes": 250371,
+      "dimensions": [
+        680,
+        1000
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "English title and season/part checked in batch visual review"
+    },
+    {
+      "id": "mal:61322",
+      "name": "Dr. Stone: Science Future Part 2",
+      "year": 2025,
+      "season": "summer",
+      "source": "Kitsu",
+      "sourcePoster": "https://media.kitsu.app/anime/49751/poster_image/85e5f4e0a4289662360f93d85496e1ca.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/hnCHjH1xvqDDGLrt7vL7Ur0oy5c.png",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1785/151710.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/61322-b45dc6751d.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/61322-b45dc6751d.jpg",
+      "bytes": 116030,
+      "dimensions": [
+        460,
+        650
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Visually verified readable English title and correct series/season; original-resolution source"
+    },
+    {
+      "id": "mal:60619",
+      "name": "Let This Grieving Soul Retire Part 2",
+      "year": 2025,
+      "season": "fall",
+      "source": "TMDB series",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/raKONm8mjDANbDpiZ7cMm1WWvmE.jpg",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1651/152063.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025/60619-9af6269d42.jpg",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025/60619-9af6269d42.jpg",
+      "bytes": 275932,
+      "dimensions": [
+        870,
+        1300
+      ],
+      "encoding": "original bytes",
+      "pixelIdenticalToPrepared": true,
+      "review": "Alternate English poster visually matched to the MAL season/part artwork"
+    },
+    {
+      "id": "mal:969",
+      "name": "Tsubasa RESERVoir CHRoNiCLE Season Two",
+      "year": 2006,
+      "season": "spring",
+      "source": "TMDB + TMDB logo",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/2wlKSp0MFOKJqNjqxlCMWm2hkAb.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/hJJrDltSIDfZhQDF2GFKacGXPY.png",
+      "seasonLabel": "Season Two",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/6554l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/969-81bc3dfc2b.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/969-81bc3dfc2b.webp",
+      "bytes": 680794,
+      "dimensions": [
+        700,
+        1050
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:886",
+      "name": "Ah My Buddha Katsu",
+      "year": 2006,
+      "season": "winter",
+      "source": "TMDB + TMDB logo",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/hQt7ygUDOFQRCmmwCAXUKDVwZKv.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/jWi0ROz4GYdjO0b4Gyfj5ALwLZj.png",
+      "seasonLabel": "Katsu! • Season Two",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1686/153268l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/886-ea723ee9df.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/886-ea723ee9df.webp",
+      "bytes": 455826,
+      "dimensions": [
+        500,
+        750
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:7079",
+      "name": "Okamikakushi: Masque of the Wolf",
+      "year": 2010,
+      "season": "winter",
+      "source": "TMDB + Fanart.tv logo",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/s0ZnZ5UuFiI2FcMeRCke0gYx2Zm.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/ookami-kakushi-5cbf61ee92ae1.png",
+      "seasonLabel": "",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/21784l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/7079-2049f38043.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/7079-2049f38043.webp",
+      "bytes": 446068,
+      "dimensions": [
+        600,
+        900
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:11385",
+      "name": "Digimon Fusion",
+      "year": 2011,
+      "season": "fall",
+      "source": "TMDB + TMDB logo",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/6fLRKYr9kgA57e39mlYgatWWngu.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/kQyl4dbYPP3cRqu777Id1O9E8NG.png",
+      "seasonLabel": "The Young Hunters Who Leapt Through Time",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1292/97430l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/11385-ccae335c94.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/11385-ccae335c94.webp",
+      "bytes": 1302730,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:34096",
+      "name": "Gintama Season 5",
+      "year": 2017,
+      "season": "winter",
+      "source": "AniList + Fanart.tv logo",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97889-ytqHdmus9wQi.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/gintama-5c75b5152ff67.png",
+      "seasonLabel": "Season Five",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/83528l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/34096-492e5550f2.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/34096-492e5550f2.webp",
+      "bytes": 318986,
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:34383",
+      "name": "Netsuzou Trap -NTR-",
+      "year": 2017,
+      "season": "summer",
+      "source": "TMDB + TMDB logo",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/bxvYwyE7Lr4RdtnQqWgIJ2IUoWv.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/tB6g79wiYzh7CwoKleSpTgynuga.png",
+      "seasonLabel": "",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/86667l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/34383-385695ae2b.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/34383-385695ae2b.webp",
+      "bytes": 438632,
+      "dimensions": [
+        750,
+        1125
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:37491",
+      "name": "Gintama. Silver Soul Arc - Second Half War",
+      "year": 2018,
+      "season": "summer",
+      "source": "TMDB + Fanart.tv logo",
+      "sourcePoster": "https://image.tmdb.org/t/p/original/8VDK5soimklYb6xzuUzTTy11RTZ.jpg",
+      "sourceLogo": "https://assets.fanart.tv/fanart/gintama-5c75b5152ff67.png",
+      "seasonLabel": "Silver Soul Arc • Part Two",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1776/96566l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/37491-a0d4111de9.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/37491-a0d4111de9.webp",
+      "bytes": 1244488,
+      "dimensions": [
+        1000,
+        1500
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:38524",
+      "name": "Attack on Titan Season 3 Part 2",
+      "year": 2019,
+      "season": "spring",
+      "source": "Kitsu + TMDB logo",
+      "sourcePoster": "https://media.kitsu.app/anime/poster_images/41982/original.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/eHMfVTIwen9anB4HuvQlFRGZFms.png",
+      "seasonLabel": "Season Three • Part Two",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1517/100633l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/38524-e4f9050ab2.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/38524-e4f9050ab2.webp",
+      "bytes": 752882,
+      "dimensions": [
+        640,
+        960
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:38003",
+      "name": "Bungo Stray Dogs 3",
+      "year": 2019,
+      "season": "spring",
+      "source": "AniList + TMDB logo",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx103223-bfdnnKWxE4YE.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/8eAseEGBalNf4x7EazLoyuGrr9P.png",
+      "seasonLabel": "Season Three",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1037/100463l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/38003-9c9919d05e.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/38003-9c9919d05e.webp",
+      "bytes": 363882,
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:40776",
+      "name": "Haikyu!! To the Top 2nd-cour",
+      "year": 2020,
+      "season": "fall",
+      "source": "AniList + TMDB logo",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113538-tHVE8j5mOPLu.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/p5FxSYg0sOqnOQqfT8LLFxDyfI6.png",
+      "seasonLabel": "To the Top • Part Two",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1453/106768l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/40776-214170331c.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/40776-214170331c.webp",
+      "bytes": 405392,
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    },
+    {
+      "id": "mal:48583",
+      "name": "Attack on Titan: Final Season Part 2",
+      "year": 2022,
+      "season": "winter",
+      "source": "AniList + TMDB logo",
+      "sourcePoster": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131681-5ooUqvqNtee1.jpg",
+      "sourceLogo": "https://image.tmdb.org/t/p/original/eHMfVTIwen9anB4HuvQlFRGZFms.png",
+      "seasonLabel": "The Final Season • Part Two",
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1948/120625l.jpg",
+      "poster": "https://raw.githack.com/inekopark/nuvio-anime-artwork/main/v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/48583-62a1f12615.webp",
+      "file": "v4/anime-archive-snapshots/posters/top100-english-2005-2025-composites/48583-62a1f12615.webp",
+      "bytes": 393908,
+      "dimensions": [
+        460,
+        690
+      ],
+      "encoding": "lossless WebP",
+      "pixelIdenticalToRender": true,
+      "review": "Clean artwork visually matched to the exact season/part; English logo and season label reviewed"
+    }
+  ],
+  "retained": [
+    {
+      "id": "mal:3270",
+      "name": "IGPX: Immortal Grand Prix",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/5176l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:2489",
+      "name": "Onegai My Melody",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/23590l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:485",
+      "name": "Damekko Doubutsu",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1515/151281l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:614",
+      "name": "Madam is a Magical Girl",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1887/135071l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:706",
+      "name": "Comic Party: Revolution",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1100/130425l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:1196",
+      "name": "Masuda Kousuke Gekijou: Gag Manga Biyori",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/3537l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:2110",
+      "name": "Rockman.EXE Beast",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1358/98824l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:913",
+      "name": "Fighting Beauty Wulong",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/2768l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:2308",
+      "name": "Lime-iro Ryuukitan X",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/75504l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:4667",
+      "name": "Battle B-Daman: Fire Spirits!",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1905/131807l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:1778",
+      "name": "Dae Jang Geum: Jang Geum's Dream",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1/1778l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:754",
+      "name": "The Snow Queen",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/26180l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:1035",
+      "name": "Patalliro Saiyuuki!",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/3887l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:4416",
+      "name": "King of Braves GaoGaiGar Final Grand Glorious Gathering",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/50385l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:4050",
+      "name": "Mushiking: The Guardians of the Forest",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1366/97806l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:280",
+      "name": "Animal Lane",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1393/147234l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:7395",
+      "name": "Mix Master: King of Cards",
+      "year": 2005,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1999/133010l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:916",
+      "name": "Tokko",
+      "year": 2006,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/8/18280l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:1214",
+      "name": "Binbou Shimai Monogatari",
+      "year": 2006,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1959/108682l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:1219",
+      "name": "Chocotto Sister",
+      "year": 2006,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/16825l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:1198",
+      "name": "Tsuyokiss",
+      "year": 2006,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/14108l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:750",
+      "name": "Binchou-tan",
+      "year": 2006,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/61143l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:798",
+      "name": "Yomigaeru Sora: Rescue Wings",
+      "year": 2006,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1255/120063l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:1956",
+      "name": "Ikkitousen: Dragon Destiny",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/85202l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:3001",
+      "name": "Moyashimon",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/37533l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:1836",
+      "name": "Shuffle! Memories",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/19624l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:2608",
+      "name": "Wangan Midnight",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/86159l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:1810",
+      "name": "Shattered Angels",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1050/149537l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:2602",
+      "name": "Kenkou Zenrakei Suiei-bu Umishou",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/73477l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:2367",
+      "name": "Moetan",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/21540l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:2105",
+      "name": "Toka Gettan: The Moonlight Lady Returns",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/75452l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:10870",
+      "name": "Ghost in the Shell: Stand Alone Complex: Tachikomatic Days",
+      "year": 2007,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/30022l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:3389",
+      "name": "Bus Gamer",
+      "year": 2008,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/75210l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:5005",
+      "name": "Tentai Senshi Sunred",
+      "year": 2008,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/11740l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:3859",
+      "name": "Top Secret: The Revelation",
+      "year": 2008,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1670/106318l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:4197",
+      "name": "Blue Dragon: Trials of the Seven Shadows",
+      "year": 2008,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/21147l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:6165",
+      "name": "White Album Season 2",
+      "year": 2009,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1528/152025l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:6712",
+      "name": "Summer Storm! Open for Business",
+      "year": 2009,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/16864l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:6425",
+      "name": "Weiß Survive",
+      "year": 2009,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/17261l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:6008",
+      "name": "Jewelpet",
+      "year": 2009,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1905/155309l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:5945",
+      "name": "Element Hunters",
+      "year": 2009,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1059/133878l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:7627",
+      "name": "Mitsudomoe",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/53947l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:6645",
+      "name": "Chu-Bra!!",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1130/91352l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:9441",
+      "name": "Yume-iro Pâtissière SP Professional",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/27794l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:7463",
+      "name": "Weiß Survive R",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/7/24032l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:8287",
+      "name": "SD Gundam Sangokuden Brave Battle Warriors",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/6/21471l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:7561",
+      "name": "Phantom Thief Reinya",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/75516l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:8961",
+      "name": "Tono to Issho: Ippunkan Gekijou",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1577/153487l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:8538",
+      "name": "The Best!! Extremely Cool Student Council President Second Collection",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/23149l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:7761",
+      "name": "Masuda Kousuke Gekijou: Gag Manga Biyori +",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/13/18805l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:6902",
+      "name": "The Legend of the Strongest General: Romance of the Three Kingdoms",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1156/126909l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:9799",
+      "name": "Shin-Men",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/27158l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:9561",
+      "name": "Shokupan Mimi",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/12/78816l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:9013",
+      "name": "Kuruneko 2nd Season",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/13/24952l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:9627",
+      "name": "Kakko Kawaii Sengen!",
+      "year": 2010,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/26662l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:10611",
+      "name": "R-15",
+      "year": 2011,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/33029l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:10465",
+      "name": "Manyu Scroll",
+      "year": 2011,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/9/75184l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:10572",
+      "name": "Ro-Kyu-Bu ~ Fast Break!",
+      "year": 2011,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/32643l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:9624",
+      "name": "A Thirty-Year Old's Health and Physical Education",
+      "year": 2011,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/2/81172l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:9996",
+      "name": "Hyouge Mono",
+      "year": 2011,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/3/77282l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:10444",
+      "name": "Digimon Fusion",
+      "year": 2011,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/28688l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:10790",
+      "name": "Is This a Zombie? of the Dead",
+      "year": 2012,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/37451l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:11491",
+      "name": "Recorder and Randsell",
+      "year": 2012,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/13/33003l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:12367",
+      "name": "Shining Hearts: Shiawase no Pan",
+      "year": 2012,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/38329l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:16353",
+      "name": "Love Lab",
+      "year": 2013,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1900/147887l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:19291",
+      "name": "Pokémon the Series: XY",
+      "year": 2013,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1759/140263l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:15377",
+      "name": "Samurai Bride",
+      "year": 2013,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/45248l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:17082",
+      "name": "Aiura",
+      "year": 2013,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/60699l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:18055",
+      "name": "Hakkenden -Eight Dogs of the East- Season 2",
+      "year": 2013,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/10/50885l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:22777",
+      "name": "Dragon Ball Z Kai: The Final Chapters",
+      "year": 2014,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1333/149169l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:28979",
+      "name": "To LOVE Ru Darkness 2",
+      "year": 2015,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/5/69847l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:34034",
+      "name": "Pokémon the Series: Sun & Moon",
+      "year": 2016,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/11/84673l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:32977",
+      "name": "Aggretsuko",
+      "year": 2016,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1080/152848l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:35484",
+      "name": "Love is Like a Cocktail",
+      "year": 2017,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1684/108627l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:35434",
+      "name": "Convenience Store Boy Friends",
+      "year": 2017,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/4/86243l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:39456",
+      "name": "Are You Lost?",
+      "year": 2019,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1741/102237l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:37525",
+      "name": "Babylon",
+      "year": 2019,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1942/102707l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:39570",
+      "name": "Hi Score Girl II",
+      "year": 2019,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1560/99904l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:40351",
+      "name": "Pokémon Journeys: The Series",
+      "year": 2019,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1689/105554l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:38295",
+      "name": "Joshi Kausei",
+      "year": 2019,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1748/111393l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:38476",
+      "name": "Room Camp",
+      "year": 2020,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1228/104364l.jpg",
+      "status": "uncertain",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:42571",
+      "name": "Dogeza: I Tried Asking While Kowtowing.",
+      "year": 2020,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1634/109387l.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:41372",
+      "name": "Warlords of Sigrdrifa",
+      "year": 2020,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1576/109007l.jpg",
+      "status": "english",
+      "reason": "Readable Latin title already present; no clearly better verified replacement"
+    },
+    {
+      "id": "mal:59989",
+      "name": "Tower of God Season 2: Workshop Battle",
+      "year": 2024,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1877/145819.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    },
+    {
+      "id": "mal:59457",
+      "name": "Please Put Them On, Takamine-san",
+      "year": 2025,
+      "originalPoster": "https://cdn.myanimelist.net/images/anime/1521/148809.jpg",
+      "status": "needs-english",
+      "reason": "No sufficiently confident English artwork and exact-season match passed visual review"
+    }
+  ],
+  "summaries": [
+    {
+      "key": "fall_2005",
+      "year": 2005,
+      "season": "fall",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2005.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2006",
+      "year": 2006,
+      "season": "fall",
+      "entries": 58,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2006.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2007",
+      "year": 2007,
+      "season": "fall",
+      "entries": 48,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2007.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2008",
+      "year": 2008,
+      "season": "fall",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2008.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2009",
+      "year": 2009,
+      "season": "fall",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2009.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2010",
+      "year": 2010,
+      "season": "fall",
+      "entries": 41,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2010.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2011",
+      "year": 2011,
+      "season": "fall",
+      "entries": 46,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2011.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2012",
+      "year": 2012,
+      "season": "fall",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2012.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2013",
+      "year": 2013,
+      "season": "fall",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2013.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2014",
+      "year": 2014,
+      "season": "fall",
+      "entries": 61,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2014.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2015",
+      "year": 2015,
+      "season": "fall",
+      "entries": 71,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2015.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2016",
+      "year": 2016,
+      "season": "fall",
+      "entries": 82,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2016.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2017",
+      "year": 2017,
+      "season": "fall",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2017.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2018",
+      "year": 2018,
+      "season": "fall",
+      "entries": 70,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2018.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2019",
+      "year": 2019,
+      "season": "fall",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2019.json",
+      "replacements": 3
+    },
+    {
+      "key": "fall_2020",
+      "year": 2020,
+      "season": "fall",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2020.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2021",
+      "year": 2021,
+      "season": "fall",
+      "entries": 63,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2021.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2022",
+      "year": 2022,
+      "season": "fall",
+      "entries": 63,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2022.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2023",
+      "year": 2023,
+      "season": "fall",
+      "entries": 87,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2023.json",
+      "replacements": 2
+    },
+    {
+      "key": "fall_2025",
+      "year": 2025,
+      "season": "fall",
+      "entries": 76,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2025.json",
+      "replacements": 1
+    },
+    {
+      "key": "fall_2026",
+      "year": 2026,
+      "season": "fall",
+      "entries": 76,
+      "file": "v4/anime-archive-snapshots/catalog/anime/fall_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2005",
+      "year": 2005,
+      "season": "spring",
+      "entries": 35,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2005.json",
+      "replacements": 5
+    },
+    {
+      "key": "spring_2006",
+      "year": 2006,
+      "season": "spring",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2006.json",
+      "replacements": 3
+    },
+    {
+      "key": "spring_2007",
+      "year": 2007,
+      "season": "spring",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2007.json",
+      "replacements": 5
+    },
+    {
+      "key": "spring_2008",
+      "year": 2008,
+      "season": "spring",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2008.json",
+      "replacements": 4
+    },
+    {
+      "key": "spring_2009",
+      "year": 2009,
+      "season": "spring",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2009.json",
+      "replacements": 4
+    },
+    {
+      "key": "spring_2010",
+      "year": 2010,
+      "season": "spring",
+      "entries": 43,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2010.json",
+      "replacements": 2
+    },
+    {
+      "key": "spring_2011",
+      "year": 2011,
+      "season": "spring",
+      "entries": 72,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2011.json",
+      "replacements": 5
+    },
+    {
+      "key": "spring_2012",
+      "year": 2012,
+      "season": "spring",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2012.json",
+      "replacements": 2
+    },
+    {
+      "key": "spring_2013",
+      "year": 2013,
+      "season": "spring",
+      "entries": 67,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2013.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2014",
+      "year": 2014,
+      "season": "spring",
+      "entries": 74,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2014.json",
+      "replacements": 2
+    },
+    {
+      "key": "spring_2015",
+      "year": 2015,
+      "season": "spring",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2016",
+      "year": 2016,
+      "season": "spring",
+      "entries": 78,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2017",
+      "year": 2017,
+      "season": "spring",
+      "entries": 87,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2017.json",
+      "replacements": 3
+    },
+    {
+      "key": "spring_2018",
+      "year": 2018,
+      "season": "spring",
+      "entries": 86,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2018.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2019",
+      "year": 2019,
+      "season": "spring",
+      "entries": 60,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2019.json",
+      "replacements": 7
+    },
+    {
+      "key": "spring_2020",
+      "year": 2020,
+      "season": "spring",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2020.json",
+      "replacements": 2
+    },
+    {
+      "key": "spring_2021",
+      "year": 2021,
+      "season": "spring",
+      "entries": 70,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2021.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2022",
+      "year": 2022,
+      "season": "spring",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2022.json",
+      "replacements": 1
+    },
+    {
+      "key": "spring_2023",
+      "year": 2023,
+      "season": "spring",
+      "entries": 72,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2025",
+      "year": 2025,
+      "season": "spring",
+      "entries": 80,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "spring_2026",
+      "year": 2026,
+      "season": "spring",
+      "entries": 75,
+      "file": "v4/anime-archive-snapshots/catalog/anime/spring_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2005",
+      "year": 2005,
+      "season": "summer",
+      "entries": 23,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2005.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2006",
+      "year": 2006,
+      "season": "summer",
+      "entries": 28,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2006.json",
+      "replacements": 2
+    },
+    {
+      "key": "summer_2007",
+      "year": 2007,
+      "season": "summer",
+      "entries": 25,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2007.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2008",
+      "year": 2008,
+      "season": "summer",
+      "entries": 26,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2008.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2009",
+      "year": 2009,
+      "season": "summer",
+      "entries": 32,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2009.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2010",
+      "year": 2010,
+      "season": "summer",
+      "entries": 31,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2010.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2011",
+      "year": 2011,
+      "season": "summer",
+      "entries": 43,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2011.json",
+      "replacements": 3
+    },
+    {
+      "key": "summer_2012",
+      "year": 2012,
+      "season": "summer",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2012.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2013",
+      "year": 2013,
+      "season": "summer",
+      "entries": 50,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2013.json",
+      "replacements": 3
+    },
+    {
+      "key": "summer_2014",
+      "year": 2014,
+      "season": "summer",
+      "entries": 49,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2015",
+      "year": 2015,
+      "season": "summer",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2015.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2016",
+      "year": 2016,
+      "season": "summer",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2016.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2017",
+      "year": 2017,
+      "season": "summer",
+      "entries": 61,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2017.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2018",
+      "year": 2018,
+      "season": "summer",
+      "entries": 65,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2018.json",
+      "replacements": 2
+    },
+    {
+      "key": "summer_2019",
+      "year": 2019,
+      "season": "summer",
+      "entries": 51,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2019.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2020",
+      "year": 2020,
+      "season": "summer",
+      "entries": 37,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2020.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2021",
+      "year": 2021,
+      "season": "summer",
+      "entries": 42,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2021.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2022",
+      "year": 2022,
+      "season": "summer",
+      "entries": 56,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2022.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2023",
+      "year": 2023,
+      "season": "summer",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2023.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2025",
+      "year": 2025,
+      "season": "summer",
+      "entries": 79,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2025.json",
+      "replacements": 1
+    },
+    {
+      "key": "summer_2026",
+      "year": 2026,
+      "season": "summer",
+      "entries": 75,
+      "file": "v4/anime-archive-snapshots/catalog/anime/summer_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2005",
+      "year": 2005,
+      "season": "winter",
+      "entries": 28,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2005.json",
+      "replacements": 2
+    },
+    {
+      "key": "winter_2006",
+      "year": 2006,
+      "season": "winter",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2006.json",
+      "replacements": 4
+    },
+    {
+      "key": "winter_2007",
+      "year": 2007,
+      "season": "winter",
+      "entries": 32,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2007.json",
+      "replacements": 4
+    },
+    {
+      "key": "winter_2008",
+      "year": 2008,
+      "season": "winter",
+      "entries": 33,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2008.json",
+      "replacements": 3
+    },
+    {
+      "key": "winter_2009",
+      "year": 2009,
+      "season": "winter",
+      "entries": 34,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2009.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2010",
+      "year": 2010,
+      "season": "winter",
+      "entries": 29,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2010.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2011",
+      "year": 2011,
+      "season": "winter",
+      "entries": 29,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2011.json",
+      "replacements": 3
+    },
+    {
+      "key": "winter_2012",
+      "year": 2012,
+      "season": "winter",
+      "entries": 37,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2012.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2013",
+      "year": 2013,
+      "season": "winter",
+      "entries": 48,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2013.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2014",
+      "year": 2014,
+      "season": "winter",
+      "entries": 59,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2014.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2015",
+      "year": 2015,
+      "season": "winter",
+      "entries": 44,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2015.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2016",
+      "year": 2016,
+      "season": "winter",
+      "entries": 55,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2016.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2017",
+      "year": 2017,
+      "season": "winter",
+      "entries": 58,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2017.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2018",
+      "year": 2018,
+      "season": "winter",
+      "entries": 60,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2018.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2019",
+      "year": 2019,
+      "season": "winter",
+      "entries": 57,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2019.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2020",
+      "year": 2020,
+      "season": "winter",
+      "entries": 51,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2020.json",
+      "replacements": 2
+    },
+    {
+      "key": "winter_2021",
+      "year": 2021,
+      "season": "winter",
+      "entries": 69,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2021.json",
+      "replacements": 1
+    },
+    {
+      "key": "winter_2022",
+      "year": 2022,
+      "season": "winter",
+      "entries": 53,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2022.json",
+      "replacements": 4
+    },
+    {
+      "key": "winter_2023",
+      "year": 2023,
+      "season": "winter",
+      "entries": 64,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2023.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2025",
+      "year": 2025,
+      "season": "winter",
+      "entries": 62,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2025.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2026",
+      "year": 2026,
+      "season": "winter",
+      "entries": 66,
+      "file": "v4/anime-archive-snapshots/catalog/anime/winter_2026.json",
+      "replacements": 0
+    },
+    {
+      "key": "winter_2024",
+      "year": 2024,
+      "season": "winter",
+      "entries": 66,
+      "file": "v4/winter-2024-fanart-pilot/catalog/anime/winter_2024.json",
+      "replacements": 2
+    },
+    {
+      "key": "spring_2024",
+      "year": 2024,
+      "season": "spring",
+      "entries": 70,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/spring_2024.json",
+      "replacements": 0
+    },
+    {
+      "key": "summer_2024",
+      "year": 2024,
+      "season": "summer",
+      "entries": 67,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/summer_2024.json",
+      "replacements": 0
+    },
+    {
+      "key": "fall_2024",
+      "year": 2024,
+      "season": "fall",
+      "entries": 82,
+      "file": "v4/anime-archive-2024-pilot/catalog/anime/fall_2024.json",
+      "replacements": 0
+    }
+  ]
+}
